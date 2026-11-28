@@ -331,3 +331,112 @@ SUPPORT_GROUPS = {
         ]),
     ],
 }
+
+
+# The app's terms of use (2026-11-28 draft, to be reviewed before publishing). The website's own /terms/
+# covers the website; these cover the app, including what Apple asks of an app's own licence agreement
+# (Apple's "minimum terms": the store, support, warranty, claims, third parties, Apple as a beneficiary).
+TERMS_UPDATED = {'ja': '2026年11月28日', 'en': 'November 28, 2026'}
+
+TERMS_LEAD = {
+    'ja': 'この利用規約（以下「本規約」）は、Quests Bay Pte. Ltd.（以下「当社」）が提供するスマートフォン向けアプリ「Pickle Up」（以下「本アプリ」）の利用条件を定めるものです。本アプリを利用するには、本規約と<a href="../privacy/">プライバシーポリシー</a>に同意していただく必要があります。',
+    'en': 'These terms of use (“the terms”) set out the conditions for using Pickle Up, the smartphone app provided by Quests Bay Pte. Ltd. (“we”, “us”). To use the app, you need to agree to these terms and to the <a href="../privacy/">privacy policy</a>.',
+}
+
+TERMS_SECTIONS = {
+    'ja': [
+        ('agreement', '1. 規約への同意', '''<p>本アプリを利用した時点で、本規約に同意したものとみなします。未成年の方は、親権者など法定代理人の同意を得てから利用してください。</p>
+<p>本アプリを App Store または Google Play から入手した場合は、本規約に加えて、それぞれのストアの利用条件も適用されます。</p>'''),
+        ('service', '2. 本アプリの内容', '''<p>本アプリは、ピックルボールの試合や練習を撮った動画から、スコアの自動カウントと読み上げ、ラリーの区切り、打球の分析などを行い、AI コーチの助言を表示するアプリです。</p>
+<p>撮った動画はお使いのスマートフォンの中だけに保存し、解析もスマートフォンの中で行います。情報の取り扱いは<a href="../privacy/">プライバシーポリシー</a>に定めます。</p>'''),
+        ('license', '3. 利用の許諾', '''<p>当社は、本規約に従うことを条件に、ご自身が所有または管理するスマートフォンで、個人的かつ非商用の目的で本アプリを利用する、譲渡できない非独占的な権利を許諾します。ただし、コーチが受講者の動画を解析するなど、本アプリの機能の範囲での利用はこの限りではありません。</p>'''),
+        ('account', '4. アカウント', '''<p>AI コーチ、購入、記録のバックアップなどを初めて使うとき、本アプリが匿名のアカウントを自動で作ります。メールアドレスなどで任意にアカウントを作ることもできます。</p>
+<p>アカウントとログインの手段は、ご自身の責任で管理してください。アカウントは、設定 › アカウントの「アカウントを削除」からいつでも削除できます。削除すると、アカウントに保存した記録は元に戻せません。</p>'''),
+        ('premium', '5. 有料プラン（Pickle Up プレミアム）', '''<ul>
+<li>有料プランは、App Store または Google Play のアプリ内課金（自動更新のサブスクリプション）として、各ストアを通じて購入します。代金はストアのアカウントに請求されます。</li>
+<li>料金と期間（月額・年額）は、購入の画面に表示します。</li>
+<li>サブスクリプションは、期間の終わりの24時間前までに解約しないかぎり、同じ条件で自動的に更新されます。解約と自動更新の停止は、各ストアのアカウントの設定から行えます。アプリを削除しても解約にはなりません。</li>
+<li>解約しても、支払い済みの期間の終わりまでは有料プランを使えます。期間の途中での解約による日割りの返金はありません。</li>
+<li>返金は、各ストアの規定に従ってストアが判断します。当社は返金の手続きを行えません。</li>
+<li>無料プランの利用回数や、有料プランの内容は、変わることがあります。有料プランの内容を利用者に不利に変えるときは、事前にお知らせします。</li>
+</ul>'''),
+        ('ai', '6. AI コーチと解析の結果', '''<p>スコア、ラリーの区切り、打球の位置、AI コーチの助言などは、動画や数値から自動で推定したもので、正確さや完全さを保証するものではありません。撮る位置や明るさなどによって、結果が外れることがあります。</p>
+<p>AI コーチの助言は、上達の参考となる一般的な情報です。医療、けがの予防・治療、安全に関する専門的な助言ではありません。体の不調や痛みがあるときは、運動をやめ、専門家に相談してください。練習や試合は、ご自身の判断と責任で、安全に配慮して行ってください。</p>'''),
+        ('recording', '7. 撮影について', '''<p>他の人が映る動画を撮るときは、その人の同意を得て、施設や大会の決まりに従ってください。撮った動画や書き出したハイライトを共有するときは、映っている人の権利（肖像権やプライバシー）を尊重してください。撮影と共有によって生じた問題は、撮影・共有した方の責任で解決していただきます。</p>'''),
+        ('prohibited', '8. 禁止事項', '''<p>本アプリの利用にあたり、次のことをしてはなりません。</p>
+<ul>
+<li>法令や公序良俗に反すること、他人の権利（著作権、肖像権、プライバシーなど）を侵害すること</li>
+<li>本アプリやサーバーに不正にアクセスすること、過度の負荷をかけること、利用回数などの制限を不正に避けること</li>
+<li>本アプリを複製、改変、逆アセンブル、リバースエンジニアリングすること（法令で認められる場合を除きます）</li>
+<li>本アプリを再販売、貸与、配布すること</li>
+<li>その他、当社が不適切と合理的に判断すること</li>
+</ul>'''),
+        ('ip', '9. 知的財産権', '''<p>本アプリとその内容（プログラム、デザイン、文章、音声、画像など）に関する知的財産権は、当社または正当な権利者に帰属します。ご自身で撮った動画や入力した記録の権利は、ご自身に帰属します。</p>'''),
+        ('changes-service', '10. 本アプリの変更・停止・終了', '''<p>当社は、本アプリの機能を変更し、または保守や障害のために一時的に停止することがあります。本アプリの提供を終了するときは、相当の期間をおいて事前にお知らせします。</p>'''),
+        ('disclaimer', '11. 免責と責任の制限', '''<p>本アプリは現状のまま提供します。当社は、適用される法令で認められる範囲で、本アプリが特定の目的に適うこと、不具合がないこと、常に使えることを保証しません。</p>
+<p>当社の責任は、当社の故意または重大な過失による場合を除き、適用される法令で認められる範囲で、その原因となった有料プランについて利用者が直近12か月に支払った金額を上限とします。ただし、お住まいの国の消費者保護の法令で、この制限が認められない場合は、その法令に従います。</p>'''),
+        ('changes-terms', '12. 規約の変更', '''<p>当社は、必要に応じて本規約を変更することがあります。重要な変更をするときは、本アプリやウェブサイトで事前にお知らせし、本アプリで改めて同意をお願いすることがあります。変更後に本アプリを利用した場合は、変更後の規約に同意したものとみなします。</p>'''),
+        ('law', '13. 準拠法と管轄', '''<p>本規約はシンガポール法に準拠します。本規約または本アプリに関する紛争は、シンガポールの裁判所を専属的合意管轄裁判所とします。ただし、お住まいの国の消費者保護の法令の強行規定が適用される場合は、その規定に従います。</p>'''),
+        ('apple', '14. App Store から入手した場合の条件', '''<p>本アプリを Apple の App Store から入手した場合は、次の条件も適用されます。</p>
+<ul>
+<li>本規約は利用者と当社との間のものであり、Apple Inc.（以下「Apple」）との間のものではありません。本アプリとその内容の責任は、Apple ではなく当社が負います。</li>
+<li>本アプリの利用の許諾は、App Store の利用規約の「使用規則」に従い、利用者が所有または管理する Apple ブランドの製品での利用に限られます。</li>
+<li>本アプリの保守とサポートは当社が行います。Apple はこれらの義務を負いません。</li>
+<li>本アプリが保証に適合しない場合は、Apple に通知すれば、Apple は購入代金（ある場合）を返金します。それ以外に、適用される法令で認められる範囲で、Apple は本アプリに関する保証の義務を負いません。</li>
+<li>本アプリに関する請求（製造物責任、法令や規制への不適合、消費者保護の法令に基づく請求などを含みます）への対応は、Apple ではなく当社が行います。</li>
+<li>本アプリが第三者の知的財産権を侵害するとの請求があった場合、その調査、防御、和解、解決は、Apple ではなく当社が行います。</li>
+<li>利用者は、米国政府の禁輸国にいないこと、米国政府の取引禁止の対象者でないことを表明します。</li>
+<li>本アプリの利用には、通信事業者などの第三者の利用条件も適用されることがあります。</li>
+<li>Apple と Apple の子会社は本規約の第三受益者であり、利用者が本規約に同意した時点で、Apple は第三受益者として利用者に対して本規約を行使する権利を持ちます。</li>
+</ul>'''),
+        ('contact', '15. お問い合わせ', '''<p>本規約や本アプリについてのお問い合わせは、<a href="../support/#contact">サポートのお問い合わせフォーム</a>からご連絡ください。</p>
+<div class="contact"><p><strong>Quests Bay Pte. Ltd.</strong><br>68 Circular Road, #02-01, Singapore 049422（シンガポール）</p></div>'''),
+    ],
+    'en': [
+        ('agreement', '1. Agreeing to the terms', '''<p>By using the app, you agree to these terms. If you are a minor, use the app only with the consent of a parent or guardian.</p>
+<p>If you got the app from the App Store or Google Play, that store’s terms apply too.</p>'''),
+        ('service', '2. What the app does', '''<p>The app keeps and calls the score, cuts your pickleball games and practice into rallies, analyses your shots from the videos you film, and shows advice from an AI coach.</p>
+<p>Your videos are stored only on your phone, and they are analysed on your phone. How we handle information is set out in the <a href="../privacy/">privacy policy</a>.</p>'''),
+        ('license', '3. Your licence to use the app', '''<p>Subject to these terms, we grant you a non-transferable, non-exclusive right to use the app on phones you own or control, for personal, non-commercial purposes. Using the app’s features as intended, such as a coach analysing a student’s videos, is allowed.</p>'''),
+        ('account', '4. Your account', '''<p>When you first use a feature that needs our servers (the AI coach, purchases, backing up your records), the app creates an anonymous account for you. You can also create an account with your email address or another sign-in method.</p>
+<p>You are responsible for keeping your account and sign-in methods safe. You can delete your account at any time from Settings › Account › Delete account. Records saved to a deleted account cannot be recovered.</p>'''),
+        ('premium', '5. Paid plan (Pickle Up Premium)', '''<ul>
+<li>The paid plan is an auto-renewing subscription bought in the app through the App Store or Google Play, and charged to your store account.</li>
+<li>The price and period (monthly or yearly) are shown on the purchase screen.</li>
+<li>The subscription renews automatically on the same terms unless you cancel at least 24 hours before the end of the current period. You can cancel and turn off auto-renewal in your store account settings. Deleting the app does not cancel the subscription.</li>
+<li>After you cancel, you keep the paid plan until the end of the period you have paid for. There are no partial refunds for cancelling mid-period.</li>
+<li>Refunds are decided by the store under its own rules; we cannot process them.</li>
+<li>Free-plan limits and what the paid plan includes may change. We will tell you in advance before changing the paid plan in a way that is worse for you.</li>
+</ul>'''),
+        ('ai', '6. The AI coach and analysis results', '''<p>Scores, rally cuts, shot positions and the AI coach’s advice are estimated automatically from videos and numbers, and we do not guarantee that they are accurate or complete. Where you film from, the light and other conditions can make them wrong.</p>
+<p>The AI coach’s advice is general information to help you improve. It is not medical, injury-prevention, treatment or safety advice. If you feel unwell or in pain, stop and talk to a professional. You play and practise at your own judgement and risk; please take care of your safety.</p>'''),
+        ('recording', '7. Filming', '''<p>When other people appear in your videos, get their consent and follow the rules of the venue or event. When you share videos or exported highlights, respect the rights of the people in them (their image and privacy). You are responsible for resolving any issue that comes from what you film or share.</p>'''),
+        ('prohibited', '8. Things you must not do', '''<ul>
+<li>Break the law, or infringe anyone’s rights (copyright, image rights, privacy and so on)</li>
+<li>Access the app or our servers without permission, overload them, or get around usage limits</li>
+<li>Copy, modify, disassemble or reverse engineer the app, except where the law allows it</li>
+<li>Resell, rent out or distribute the app</li>
+<li>Anything else we reasonably consider inappropriate</li>
+</ul>'''),
+        ('ip', '9. Intellectual property', '''<p>The app and its content (software, design, text, audio, images and so on) belong to us or to their rightful owners. The videos you film and the records you enter belong to you.</p>'''),
+        ('changes-service', '10. Changes to the app, and ending it', '''<p>We may change the app’s features, or pause it for maintenance or because of a fault. If we stop providing the app, we will tell you a reasonable time in advance.</p>'''),
+        ('disclaimer', '11. Disclaimer and limits on our liability', '''<p>The app is provided as is. To the extent the law allows, we do not guarantee that it is fit for any particular purpose, free of faults or always available.</p>
+<p>Except where we acted intentionally or with gross negligence, and to the extent the law allows, our liability is limited to the amount you paid for the paid plan concerned in the 12 months before the claim. If the consumer protection laws of your country do not allow this limit, those laws apply.</p>'''),
+        ('changes-terms', '12. Changes to the terms', '''<p>We may change these terms when needed. Before an important change, we will tell you in the app or on our website, and we may ask you to agree again in the app. If you keep using the app after a change, you agree to the changed terms.</p>'''),
+        ('law', '13. Governing law and jurisdiction', '''<p>These terms are governed by the laws of Singapore, and the courts of Singapore have exclusive jurisdiction over any dispute about them or the app. Mandatory consumer protection laws of your country still apply where they do.</p>'''),
+        ('apple', '14. If you got the app from the App Store', '''<p>If you got the app from Apple’s App Store, the following also apply.</p>
+<ul>
+<li>These terms are between you and us, not Apple Inc. (“Apple”). We, not Apple, are responsible for the app and its content.</li>
+<li>Your licence to use the app is limited to Apple-branded products that you own or control, as permitted by the Usage Rules in the App Store Terms of Service.</li>
+<li>We are responsible for maintaining and supporting the app. Apple has no obligation to do so.</li>
+<li>If the app fails to conform to any warranty, you may notify Apple, and Apple will refund the purchase price (if any). To the extent the law allows, Apple has no other warranty obligation for the app.</li>
+<li>We, not Apple, are responsible for addressing any claims about the app, including product liability claims, claims that the app fails to meet legal or regulatory requirements, and claims under consumer protection laws.</li>
+<li>If anyone claims that the app infringes their intellectual property rights, we, not Apple, are responsible for investigating, defending, settling and discharging that claim.</li>
+<li>You confirm that you are not in a country subject to a U.S. Government embargo, and that you are not on any U.S. Government list of prohibited or restricted parties.</li>
+<li>Third-party terms, such as your mobile carrier’s, may apply when you use the app.</li>
+<li>Apple and its subsidiaries are third-party beneficiaries of these terms, and once you accept them, Apple has the right to enforce them against you as a third-party beneficiary.</li>
+</ul>'''),
+        ('contact', '15. Contact', '''<p>For questions about these terms or the app, use the <a href="../support/#contact">contact form on the support page</a>.</p>
+<div class="contact"><p><strong>Quests Bay Pte. Ltd.</strong><br>68 Circular Road, #02-01, Singapore 049422</p></div>'''),
+    ],
+}
