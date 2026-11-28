@@ -14,6 +14,8 @@ if (!['ja', 'en'].includes(lang) || !out) throw new Error('usage: node card_imag
 const VIEW = { width: 1536, height: 864 };
 const CLIP_HEIGHT = 612;
 const CLIP_WIDTH = CLIP_HEIGHT * 16 / 9;
+// How much bigger the three number cards are drawn in the card's picture.
+const CARD_SCALE = 1.4;
 
 const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
 try {
@@ -23,7 +25,15 @@ try {
     *{animation:none!important;transition:none!important}
     .hero-copy{visibility:hidden!important}
     .app-header,.site-header,header{visibility:hidden!important}
+    /* The card shows the picture at about a third of its size: the number cards are made bigger so their
+       words stay readable there (only in the card's picture, not on the page). Each grows away from the
+       phone, so it does not cover it. */
+    .hero-stat{transform:scale(var(--card-scale));}
+    .hero-stat-1{transform-origin:right center}
+    .hero-stat-3{transform-origin:right bottom}
+    .hero-stat-2{transform-origin:left center}
   ` });
+  await page.evaluate((scale) => document.documentElement.style.setProperty('--card-scale', String(scale)), CARD_SCALE);
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(500);
   const hero = await page.locator('.hero').boundingBox();
