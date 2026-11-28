@@ -105,7 +105,7 @@ PRIVACY_SECTIONS = {
 <ul>
 <li>サーバーのデータは、削除を受け付けたあと、まもなく削除します。</li>
 <li>解約の傾向などを分析するため、個人を特定できない形にした利用データを2年間保持します。保持するのは、試合と練習の数値、プランと利用回数などです。名前、メモ、入力した文章、メールアドレス、各種の ID は保持しません。同じメールアドレスなどで登録し直しても、新しいアカウントになり、保持したデータとは結び付きません。</li>
-<li>削除したアカウントにデータを書き戻さないよう、削除したアカウントの ID と日時だけを約400日残します。</li>
+<li>アカウントを削除したという記録（アカウントの番号と削除した日時だけ。名前やメールアドレスは含みません）を約400日残します。削除のあとに、ほかの端末からの同期や、解約していない有料プランの更新の知らせが届いても、削除したアカウントにデータが作り直されないようにするためです。</li>
 <li>有料プランは自動では解約されません。App Store または Google Play で解約してください。</li>
 <li>RevenueCat にある購入の記録の削除を希望する場合は、お問い合わせください。</li>
 </ul>
@@ -204,7 +204,7 @@ PRIVACY_SECTIONS = {
 <ul>
 <li>Your data on our servers is deleted shortly after we receive the request.</li>
 <li>To understand why people stop using the app, we keep usage data that can’t be traced to you for 2 years: match and practice figures, plan and usage counts and so on. We don’t keep names, notes, anything you typed, email addresses or IDs. If you sign up again, even with the same email address, you get a new account that isn’t linked to this data.</li>
-<li>So that nothing is written back to a deleted account, we keep only its ID and the deletion date for about 400 days.</li>
+<li>We keep a record that the account was deleted (only its number and the time of deletion, with no name or email address) for about 400 days. This stops data from being created again for the deleted account if a sync from another phone, or a renewal notice for a paid plan that wasn’t cancelled, arrives after the deletion.</li>
 <li>A paid plan is not cancelled automatically. Cancel it in the App Store or Google Play.</li>
 <li>To have your purchase records deleted from RevenueCat, please contact us.</li>
 </ul>
@@ -468,7 +468,7 @@ DELETE_SECTIONS = {
 <tr><th>すぐに削除するもの</th><td>アカウント、記録のバックアップ（動画の情報、解析の結果、試合と練習の記録など）、プロフィール、AI コーチの答え、AI コーチの利用回数、プランの状態</td></tr>
 <tr><th>一定の期間だけ残るもの</th><td>
 <ul>
-<li>削除したアカウントにデータが書き戻されないよう、アカウントの ID と削除した日だけを約 400 日</li>
+<li>アカウントを削除したという記録（アカウントの番号と削除した日時だけ。名前やメールアドレスは含みません）を約 400 日。削除のあとに、ほかの端末からの同期や、解約していない有料プランの更新の知らせが届いても、削除したアカウントにデータが作り直されないようにするためです</li>
 <li>障害に備えたバックアップに含まれる分は、最長 35 日で消えます</li>
 <li>アプリをやめる理由を知るため、誰のものか分からない形にした利用のデータ（試合と練習の数値、プランと利用の回数など。名前、メモ、入力した文章、メールアドレス、ID は含みません）を 2 年</li>
 </ul></td></tr>
@@ -494,7 +494,7 @@ DELETE_SECTIONS = {
 <tr><th>Deleted at once</th><td>Your account, record backups (video details, analysis results, match and practice records and so on), profile, AI coach answers, AI coach usage and plan status</td></tr>
 <tr><th>Kept for a while</th><td>
 <ul>
-<li>Only the account’s ID and the deletion date, for about 400 days, so that nothing is written back to the deleted account</li>
+<li>A record that the account was deleted (only its number and the time of deletion, with no name or email address), for about 400 days. It stops data from being created again for the deleted account if a sync from another phone, or a renewal notice for a paid plan that wasn’t cancelled, arrives after the deletion</li>
 <li>Copies in our disaster-recovery backups, which are gone within 35 days</li>
 <li>Usage data that can’t be traced to you, for 2 years, to understand why people stop using the app (match and practice figures, plan and usage counts and so on; no names, notes, anything you typed, email addresses or IDs)</li>
 </ul></td></tr>
