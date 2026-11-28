@@ -13,6 +13,7 @@ STORES = {
 }
 UPDATED = legal.UPDATED
 TERMS_UPDATED = legal.TERMS_UPDATED
+DELETE_UPDATED = legal.DELETE_UPDATED
 
 # Screens (images/apps/pickle-up/screens/<name>-<lang>.webp), each 900 x 2000, shown at 300 px wide. Taken from
 # the app's sample match (made-up data, nobody real in it) and its Practice tab, in each language.
@@ -112,7 +113,7 @@ JA = {
     'footer': {
         'app': 'アプリ',
         'company': '開発元',
-        'links': {'support': 'サポート', 'contact': 'お問い合わせ', 'privacy': 'プライバシーポリシー', 'terms': '利用規約'},
+        'links': {'support': 'サポート', 'contact': 'お問い合わせ', 'privacy': 'プライバシーポリシー', 'terms': '利用規約', 'delete': 'アカウントの削除'},
         'companyLinks': {'home': 'Quests について', 'apps': 'Quests のアプリ'},
         'trademarks': 'Apple および Apple ロゴは、米国その他の国で登録された Apple Inc. の商標です。App Store は Apple Inc. のサービスマークです。Google Play および Google Play ロゴは Google LLC の商標です。',
     },
@@ -169,6 +170,15 @@ JA = {
         'updated': '最終更新日',
         'lead': legal.TERMS_LEAD['ja'],
         'sections': legal.TERMS_SECTIONS['ja'],
+    },
+    'deletePage': {
+        'title': 'アカウントの削除 | Pickle Up',
+        'description': 'Pickle Up のアカウントとデータを削除する方法。アプリを削除したあとの申し込み方も。',
+        'eyebrow': 'Pickle Up',
+        'h1': 'アカウントとデータの削除',
+        'updated': '最終更新日',
+        'lead': legal.DELETE_LEAD['ja'],
+        'sections': legal.DELETE_SECTIONS['ja'],
     },
 }
 
@@ -260,7 +270,7 @@ EN = {
     'footer': {
         'app': 'App',
         'company': 'Made by',
-        'links': {'support': 'Support', 'contact': 'Contact', 'privacy': 'Privacy policy', 'terms': 'Terms of use'},
+        'links': {'support': 'Support', 'contact': 'Contact', 'privacy': 'Privacy policy', 'terms': 'Terms of use', 'delete': 'Delete your account'},
         'companyLinks': {'home': 'About Quests', 'apps': 'Apps by Quests'},
         'trademarks': 'Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.',
     },
@@ -317,6 +327,15 @@ EN = {
         'updated': 'Last updated',
         'lead': legal.TERMS_LEAD['en'],
         'sections': legal.TERMS_SECTIONS['en'],
+    },
+    'deletePage': {
+        'title': 'Delete your account | Pickle Up',
+        'description': 'How to delete your Pickle Up account and data, also after removing the app.',
+        'eyebrow': 'Pickle Up',
+        'h1': 'Delete your account and data',
+        'updated': 'Last updated',
+        'lead': legal.DELETE_LEAD['en'],
+        'sections': legal.DELETE_SECTIONS['en'],
     },
 }
 

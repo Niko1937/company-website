@@ -101,7 +101,7 @@ PRIVACY_SECTIONS = {
 <h3>すべてのデータ</h3>
 <p>設定 › プライバシーとデータの「すべてのデータを削除」で、この端末の動画、記録、設定をすべて削除できます。ログインしている場合、アカウントに保存した記録は消えず、次の同期でこの端末に戻ります。サーバーのデータも消すには、アカウントを削除してください。写真アプリに保存した動画は残ります。</p>
 <h3>アカウント</h3>
-<p>設定 › アカウントの「アカウントを削除」で、アカウントと、サーバーの記録、AI コーチの結果、残りの回数を削除できます。自動で作った匿名のアカウントも、同じように削除できます。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。</p>
+<p>設定 › アカウントの「アカウントを削除」で、アカウントと、サーバーの記録、AI コーチの結果、残りの回数を削除できます。自動で作った匿名のアカウントも、同じように削除できます。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。アプリを削除したあとでも、<a href="../delete-account/">アカウントの削除のページ</a>から申し込めます。</p>
 <ul>
 <li>サーバーのデータは、削除を受け付けたあと、まもなく削除します。</li>
 <li>解約の傾向などを分析するため、個人を特定できない形にした利用データを2年間保持します。保持するのは、試合と練習の数値、プランと利用回数などです。名前、メモ、入力した文章、メールアドレス、各種の ID は保持しません。同じメールアドレスなどで登録し直しても、新しいアカウントになり、保持したデータとは結び付きません。</li>
@@ -200,7 +200,7 @@ PRIVACY_SECTIONS = {
 <h3>All data</h3>
 <p>Delete all data, in Settings › Privacy and data, removes every video, record and setting from this phone. If you are signed in, the records saved to your account are not deleted and come back at the next sync. To delete them from our servers too, delete your account. Videos saved to your Photos app stay there.</p>
 <h3>Your account</h3>
-<p>Delete account, in Settings › Account, deletes your account with its records, AI coach results and remaining sessions on our servers. The anonymous account the app created for you can be deleted the same way. This account’s videos, records and settings on this phone are deleted too.</p>
+<p>Delete account, in Settings › Account, deletes your account with its records, AI coach results and remaining sessions on our servers. The anonymous account the app created for you can be deleted the same way. This account’s videos, records and settings on this phone are deleted too. After removing the app, you can still ask us on the <a href="../delete-account/">account deletion page</a>.</p>
 <ul>
 <li>Your data on our servers is deleted shortly after we receive the request.</li>
 <li>To understand why people stop using the app, we keep usage data that can’t be traced to you for 2 years: match and practice figures, plan and usage counts and so on. We don’t keep names, notes, anything you typed, email addresses or IDs. If you sign up again, even with the same email address, you get a new account that isn’t linked to this data.</li>
@@ -271,7 +271,7 @@ SUPPORT_GROUPS = {
             ('動画を削除するには？', '動画の画面から1本ずつ削除できます。動画ライブラリやフォルダの「選択」で、まとめて削除もできます。分析のある動画は「動画だけ削除」を選ぶと、骨格や打球を動画なしで見られます。'),
             ('フォルダを削除すると、中の動画も消えますか？', '選べます。「フォルダだけ削除（動画は残す）」なら、中の動画は残ります。「フォルダと中の動画を削除」なら、動画も削除します。'),
             ('すべてのデータを消すには？', '設定 › プライバシーとデータの「すべてのデータを削除」を使ってください。この端末の動画・記録・設定を削除します。ログイン中は、アカウントの記録は消えず、次の同期で戻ります。'),
-            ('アカウントを削除するには？', '設定 › アカウントの「アカウントを削除」を使ってください。サーバーの記録も削除します。有料プランは自動では解約されないので、App Store または Google Play で解約してください。'),
+            ('アカウントを削除するには？', '設定 › アカウントの「アカウントを削除」を使ってください。サーバーの記録も削除します。アプリを削除したあとでも、ページ下の「アカウントの削除」から申し込めます。有料プランは自動では解約されないので、App Store または Google Play で解約してください。'),
             ('使い方の統計を止めたい', '設定 › プライバシーとデータの「使い方の統計を送る」をオフにしてください。送るのは、機能ごとの1日の利用回数などの匿名の数だけです。個人を特定できる情報は送りません。'),
             ('共有する動画の顔をぼかせますか？', 'はい。共有するときは、ほかの人の顔に自動でぼかしが入ります。自分の顔もぼかしたいときは、設定 › プライバシーとデータの「自分の顔もぼかす」をオンにしてください。小さく映った人など、ぼかされないことがあるので、共有の前にご確認ください。'),
             ('パドルを登録できますか？', 'できます。設定タブの「パドル」から、メーカー・モデル・重さ・形・購入日を登録できます。新しく撮った動画や、練習・試合の記録に、使ったパドルが付きます。'),
@@ -318,7 +318,7 @@ SUPPORT_GROUPS = {
             ('How do I delete videos?', 'Delete one from its screen, or tap Select in the video library or a folder to delete several at once. For a video with analysis, choose Delete video only to keep its skeletons and shots without the video.'),
             ('Does deleting a folder delete its videos?', 'You choose. Delete folder only (keep videos) leaves the videos. Deleting the folder and its videos removes them too.'),
             ('How do I delete all my data?', 'Use Delete all data in Settings › Privacy and data. It removes every video, record and setting from this phone. If you’re signed in, your account’s records are kept and come back at the next sync.'),
-            ('How do I delete my account?', 'Use Delete account in Settings › Account. Your records on our servers are deleted too. A paid plan isn’t cancelled automatically, so cancel it in the App Store or Google Play.'),
+            ('How do I delete my account?', 'Use Delete account in Settings › Account. Your records on our servers are deleted too. After removing the app, you can still ask us through “Delete your account” at the bottom of the page. A paid plan isn’t cancelled automatically, so cancel it in the App Store or Google Play.'),
             ('How do I stop usage statistics?', 'Turn off Send usage statistics in Settings › Privacy and data. Only anonymous counts are sent, such as how many times a day each feature is used. Nothing that identifies you is sent.'),
             ('Can I blur faces in videos I share?', 'Yes. When you share, other people’s faces are blurred automatically. To blur your own face too, turn on Blur my face too in Settings › Privacy and data. Some faces, such as people far away, may not be blurred, so please check before you share.'),
             ('Can I add my paddles?', 'Yes. Add the maker, model, weight, shape and purchase date under Paddles in the Settings tab. Your paddle is then added to new videos and to practice and match records.'),
@@ -438,5 +438,69 @@ TERMS_SECTIONS = {
 </ul>'''),
         ('contact', '15. Contact', '''<p>For questions about these terms or the app, use the <a href="../support/#contact">contact form on the support page</a>.</p>
 <div class="contact"><p><strong>Quests Bay Pte. Ltd.</strong><br>68 Circular Road, #02-01, Singapore 049422</p></div>'''),
+    ],
+}
+
+# Deleting the account and its data, also from outside the app (Google Play's account deletion URL: the
+# web page where people can ask for their account and data to be deleted, even after removing the app).
+DELETE_UPDATED = {'ja': '2026年11月28日', 'en': 'November 28, 2026'}
+
+DELETE_LEAD = {
+    'ja': 'Pickle Up（提供: Quests Bay Pte. Ltd.）のアカウントと、そのデータを削除する方法です。アプリから削除できるほか、アプリを削除したあとでも、このページから削除をお申し込みいただけます。',
+    'en': 'How to delete your Pickle Up account (by Quests Bay Pte. Ltd.) and its data. You can delete it in the app, or ask us here, even after you have removed the app.',
+}
+
+DELETE_SECTIONS = {
+    'ja': [
+        ('in-app', '1. アプリから削除する（すぐに削除されます）', '''<ol>
+<li>Pickle Up を開き、設定 › アカウントを開きます。</li>
+<li>「アカウントを削除」を選び、確認の画面で削除します。</li>
+</ol>
+<p>アカウントと、サーバーに保存した記録・AI コーチの結果・残りの回数を削除します。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。ログインせずに使っていた場合（アプリが自動で作った匿名のアカウント）も、同じ手順で削除できます。</p>'''),
+        ('request', '2. アプリを削除したあとに申し込む', '''<p>アプリを削除してしまった場合や、アプリを開けない場合は、<a href="../support/#contact">サポートページのお問い合わせフォーム</a>で「アカウントとデータ」を選び、「アカウントの削除を希望」と書いてお送りください。ご本人の確認のため、次のどれかを書いてください。</p>
+<ul>
+<li>アカウントに登録したメールアドレス</li>
+<li>Apple または Google でログインしていた場合は、その Apple ID または Google アカウントのメールアドレス</li>
+</ul>
+<p>確認ができしだい、通常 30 日以内に削除し、メールでお知らせします。</p>
+<p>ログインせずに使っていた場合（匿名のアカウント）は、どなたのアカウントかを確かめる手段がないため、このページからは削除できません。アプリを入れ直してもそのアカウントには戻れません。匿名のアカウントのデータは、名前やメールアドレスを含みません。動画のファイルはサーバーに送っていません。</p>'''),
+        ('what', '3. 削除されるデータと、残るデータ', '''<div class="table-wrap"><table>
+<tr><th>すぐに削除するもの</th><td>アカウント、記録のバックアップ（動画の情報、解析の結果、試合と練習の記録など）、プロフィール、AI コーチの答え、AI コーチの利用回数、プランの状態</td></tr>
+<tr><th>一定の期間だけ残るもの</th><td>
+<ul>
+<li>削除したアカウントにデータが書き戻されないよう、アカウントの ID と削除した日だけを約 400 日</li>
+<li>障害に備えたバックアップに含まれる分は、最長 35 日で消えます</li>
+<li>アプリをやめる理由を知るため、誰のものか分からない形にした利用のデータ（試合と練習の数値、プランと利用の回数など。名前、メモ、入力した文章、メールアドレス、ID は含みません）を 2 年</li>
+</ul></td></tr>
+<tr><th>削除しないもの</th><td>端末の写真アプリに保存した動画。購入の記録（RevenueCat 社が管理）は、お問い合わせいただければ削除を依頼します。</td></tr>
+</table></div>
+<p>有料プランは、アカウントを削除しても自動では解約されません。App Store または Google Play で解約してください。</p>
+<p>詳しくは<a href="../privacy/#delete">プライバシーポリシーの9章</a>をご覧ください。</p>'''),
+    ],
+    'en': [
+        ('in-app', '1. Delete it in the app (deleted at once)', '''<ol>
+<li>Open Pickle Up and go to Settings › Account.</li>
+<li>Choose Delete account and confirm.</li>
+</ol>
+<p>This deletes your account and the records, AI coach results and remaining sessions on our servers, and this account’s videos, records and settings on the phone. If you used the app without signing in (the anonymous account the app made for you), you can delete it the same way.</p>'''),
+        ('request', '2. Ask us after removing the app', '''<p>If you have removed the app or can’t open it, use the <a href="../support/#contact">contact form on the support page</a>, choose “Account and data” and ask for your account to be deleted. So that we can check it’s you, include one of these:</p>
+<ul>
+<li>the email address of your account</li>
+<li>if you signed in with Apple or Google, the email address of that Apple ID or Google account</li>
+</ul>
+<p>Once we have checked, we delete it, usually within 30 days, and let you know by email.</p>
+<p>If you used the app without signing in (an anonymous account), we have no way to tell whose account it is, so it can’t be deleted from this page, and reinstalling the app doesn’t bring you back to it. Anonymous accounts hold no name or email address, and video files are never sent to our servers.</p>'''),
+        ('what', '3. What is deleted and what is kept', '''<div class="table-wrap"><table>
+<tr><th>Deleted at once</th><td>Your account, record backups (video details, analysis results, match and practice records and so on), profile, AI coach answers, AI coach usage and plan status</td></tr>
+<tr><th>Kept for a while</th><td>
+<ul>
+<li>Only the account’s ID and the deletion date, for about 400 days, so that nothing is written back to the deleted account</li>
+<li>Copies in our disaster-recovery backups, which are gone within 35 days</li>
+<li>Usage data that can’t be traced to you, for 2 years, to understand why people stop using the app (match and practice figures, plan and usage counts and so on; no names, notes, anything you typed, email addresses or IDs)</li>
+</ul></td></tr>
+<tr><th>Not deleted</th><td>Videos you saved to your Photos app. For purchase records (kept by RevenueCat), contact us and we will ask for them to be deleted.</td></tr>
+</table></div>
+<p>A paid plan is not cancelled when you delete your account. Cancel it in the App Store or Google Play.</p>
+<p>For more, see <a href="../privacy/#delete">section 9 of the privacy policy</a>.</p>'''),
     ],
 }

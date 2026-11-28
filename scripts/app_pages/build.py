@@ -188,6 +188,7 @@ class App:
 <li><a href="/{lang}/{self.base}support/#contact">{e(f['links']['contact'])}</a></li>
 <li><a href="/{lang}/{self.base}privacy/">{e(f['links']['privacy'])}</a></li>
 <li><a href="/{lang}/{self.base}terms/">{e(f['links']['terms'])}</a></li>
+<li><a href="/{lang}/{self.base}delete-account/">{e(f['links']['delete'])}</a></li>
 </ul>
 </div>
 <div>
@@ -463,6 +464,18 @@ class App:
 {sections}'''
         return self.document(lang, 'terms/', p, inner)
 
+    def delete_account(self, lang):
+        # How to delete the account and its data, also from outside the app (Google Play's account deletion
+        # URL), laid out as the privacy policy.
+        p = self.text(lang)['deletePage']
+        sections = ''.join(f'<section class="doc-section" id="{sid}"><h2>{e(title)}</h2>{body}</section>' for sid, title, body in p['sections'])
+        inner = f'''<p class="eyebrow" lang="en">{e(p['eyebrow'])}</p>
+<h1>{e(p['h1'])}</h1>
+<p class="updated">{e(p['updated'])}: {e(self.m.DELETE_UPDATED[lang])}</p>
+<p class="lead">{p['lead']}</p>
+{sections}'''
+        return self.document(lang, 'delete-account/', p, inner)
+
 
 def hero_court_svg(side=5.0, back=-3.0, up=6.5, x0=900, y0=240, scale=920, shots=None, with_shots=True):
     # The hero's picture: a big court at the app's 3D angle (up behind the near right corner, looking at the
@@ -653,9 +666,10 @@ def main():
             write(f'{lang}/{a.base}support/index.html', a.support(lang))
             write(f'{lang}/{a.base}privacy/index.html', a.privacy(lang))
             write(f'{lang}/{a.base}terms/index.html', a.terms(lang))
+            write(f'{lang}/{a.base}delete-account/index.html', a.delete_account(lang))
     write('apps/index.html', redirect_page('apps/'))
     for a in apps:
-        for sub in ('', 'support/', 'privacy/', 'terms/'):
+        for sub in ('', 'support/', 'privacy/', 'terms/', 'delete-account/'):
             write(f'{a.base}{sub}index.html', redirect_page(a.base + sub))
 
 
