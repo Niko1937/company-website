@@ -16,6 +16,8 @@ const CLIP_HEIGHT = 612;
 const CLIP_WIDTH = CLIP_HEIGHT * 16 / 9;
 // How much bigger the three number cards are drawn in the card's picture.
 const CARD_SCALE = 1.4;
+// How far the net card moves down, as a share of the phone's height.
+const NET_DROP = 0.06;
 
 const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
 try {
@@ -32,10 +34,23 @@ try {
     .hero-stat-1{transform-origin:right center}
     .hero-stat-3{transform-origin:right bottom}
     .hero-stat-2{transform-origin:left center}
+    /* The net card's first phrase ("Height over the net") on one line; only "(median)" may wrap. */
+    .hero-stat-2{width:max-content;max-width:none}
+    .hero-stat-2 .phrase{white-space:nowrap}
   ` });
   await page.evaluate((scale) => document.documentElement.style.setProperty('--card-scale', String(scale)), CARD_SCALE);
   await page.evaluate(() => document.fonts.ready);
-  await page.waitForTimeout(500);
+  await page.waitForTimeout(300);
+  // Use the picture's empty space: the in-rate card moves up level with the phone's top, and the net card a
+  // little down (NET_DROP of the phone's height).
+  await page.evaluate(({ scale, netDrop }) => {
+    const phone = document.querySelector('.hero-media .phone').getBoundingClientRect();
+    const move = (el, dy) => { el.style.transform = `translateY(${dy}px) scale(${scale})`; };
+    const inCard = document.querySelector('.hero-stat-1');
+    move(inCard, phone.top - inCard.getBoundingClientRect().top);
+    move(document.querySelector('.hero-stat-2'), phone.height * netDrop);
+  }, { scale: CARD_SCALE, netDrop: NET_DROP });
+  await page.waitForTimeout(200);
   const hero = await page.locator('.hero').boundingBox();
   const phone = await page.locator('.hero-media .phone').boundingBox();
   const middle = phone.x + phone.width / 2;
