@@ -469,7 +469,7 @@ DELETE_SECTIONS = {
 <tr><th>一定の期間だけ残るもの</th><td>
 <ul>
 <li>障害に備えたバックアップに含まれる分は、最長 35 日で消えます</li>
-<li>アプリをやめる理由を分析するため、誰のものか分からない形にした利用データ（試合と練習の数値、プランとアプリの利用回数）を 2 年。※ 名前、メモ、入力した文章、メールアドレス、ID は残りません</li>
+<li>アプリをやめる理由を分析するため、誰のものか分からない形にした利用データ（試合と練習の数値、プランとアプリの利用回数）を 2 年。<br>※ 名前、メモ、入力した文章、メールアドレス、ID は残りません</li>
 </ul></td></tr>
 <tr><th>削除しないもの</th><td>端末の写真アプリに保存した動画。購入の記録（RevenueCat 社が管理）は、お問い合わせいただければ削除を依頼します。</td></tr>
 </table></div>
@@ -494,7 +494,7 @@ DELETE_SECTIONS = {
 <tr><th>Kept for a while</th><td>
 <ul>
 <li>Copies in our disaster-recovery backups, which are gone within 35 days</li>
-<li>Usage data that can’t be traced to you (match and practice figures, plan and app usage counts), for 2 years, to analyse why people stop using the app. * No names, notes, anything you typed, email addresses or IDs are kept</li>
+<li>Usage data that can’t be traced to you (match and practice figures, plan and app usage counts), for 2 years, to analyse why people stop using the app.<br>* No names, notes, anything you typed, email addresses or IDs are kept</li>
 </ul></td></tr>
 <tr><th>Not deleted</th><td>Videos you saved to your Photos app. For purchase records (kept by RevenueCat), contact us and we will ask for them to be deleted.</td></tr>
 </table></div>
