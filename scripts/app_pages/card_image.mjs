@@ -16,8 +16,11 @@ const CLIP_HEIGHT = 612;
 const CLIP_WIDTH = CLIP_HEIGHT * 16 / 9;
 // How much bigger the three number cards are drawn in the card's picture.
 const CARD_SCALE = 1.4;
-// How far the net card moves down, as a share of the phone's height.
-const NET_DROP = 0.06;
+// Where the clip starts above the phone, and where the net card's top goes (a share of the clip's height):
+// just below the landing marker in the kitchen, so it neither covers the marker nor leaves a sliver of the net
+// showing above it.
+const CLIP_ABOVE_PHONE = 42;
+const NET_TOP = 0.455;
 
 const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
 try {
@@ -41,21 +44,22 @@ try {
   await page.evaluate((scale) => document.documentElement.style.setProperty('--card-scale', String(scale)), CARD_SCALE);
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(300);
-  // Use the picture's empty space: the in-rate card moves up level with the phone's top, and the net card a
-  // little down (NET_DROP of the phone's height).
-  await page.evaluate(({ scale, netDrop }) => {
+  // Use the picture's empty space: the in-rate card moves up level with the phone's top, and the net card to
+  // NET_TOP of the clip.
+  await page.evaluate(({ scale, netTop }) => {
     const phone = document.querySelector('.hero-media .phone').getBoundingClientRect();
-    const move = (el, dy) => { el.style.transform = `translateY(${dy}px) scale(${scale})`; };
-    const inCard = document.querySelector('.hero-stat-1');
-    move(inCard, phone.top - inCard.getBoundingClientRect().top);
-    move(document.querySelector('.hero-stat-2'), phone.height * netDrop);
-  }, { scale: CARD_SCALE, netDrop: NET_DROP });
+    const move = (el, top) => {
+      el.style.transform = `translateY(${top - el.getBoundingClientRect().top}px) scale(${scale})`;
+    };
+    move(document.querySelector('.hero-stat-1'), phone.top);
+    move(document.querySelector('.hero-stat-2'), phone.top + netTop);
+  }, { scale: CARD_SCALE, netTop: NET_TOP * CLIP_HEIGHT - CLIP_ABOVE_PHONE });
   await page.waitForTimeout(200);
   const hero = await page.locator('.hero').boundingBox();
   const phone = await page.locator('.hero-media .phone').boundingBox();
   const middle = phone.x + phone.width / 2;
   const x = Math.min(Math.max(middle - CLIP_WIDTH / 2, hero.x), hero.x + hero.width - CLIP_WIDTH);
-  await page.screenshot({ path: out, clip: { x, y: phone.y - 42, width: CLIP_WIDTH, height: CLIP_HEIGHT } });
+  await page.screenshot({ path: out, clip: { x, y: phone.y - CLIP_ABOVE_PHONE, width: CLIP_WIDTH, height: CLIP_HEIGHT } });
 } finally {
   await browser.close();
 }
