@@ -6,8 +6,8 @@
 UPDATED = {'ja': '2026年11月28日', 'en': 'November 28, 2026'}
 
 PRIVACY_LEAD = {
-    'ja': 'Quests Bay Pte. Ltd.（以下「当社」）は、スマートフォン向けアプリ「Pickle Up」（以下「本アプリ」）で扱う情報について、以下のとおり定めます。当社全体の個人情報の取り扱いは、<a href="/ja/privacy/">当社のプライバシーポリシー</a>をご覧ください。',
-    'en': 'This policy explains how Quests Bay Pte. Ltd. (“we”) handles information in the Pickle Up app for smartphones (“the app”). For how we handle personal data in general, see <a href="/en/privacy/">our privacy policy</a>.',
+    'ja': 'Quests Bay Pte. Ltd.（以下「当社」）は、スマートフォン向けアプリ「Pickle Up」（以下「本アプリ」）で扱う情報について、以下のとおり定めます。',
+    'en': 'This policy explains how Quests Bay Pte. Ltd. (“we”) handles information in the Pickle Up app for smartphones (“the app”).',
 }
 
 SUPPORT_LEAD = {
@@ -101,7 +101,7 @@ PRIVACY_SECTIONS = {
 <h3>すべてのデータ</h3>
 <p>設定 › プライバシーとデータの「すべてのデータを削除」で、この端末の動画、記録、設定をすべて削除できます。ログインしている場合、アカウントに保存した記録は消えず、次の同期でこの端末に戻ります。サーバーのデータも消すには、アカウントを削除してください。写真アプリに保存した動画は残ります。</p>
 <h3>アカウント</h3>
-<p>設定 › アカウントの「アカウントを削除」で、アカウントと、サーバーの記録、AI コーチの結果、残りの回数を削除できます。自動で作った匿名のアカウントも、同じように削除できます。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。アプリを削除したあとでも、<a href="../delete-account/">アカウントの削除のページ</a>から申し込めます。</p>
+<p>設定 › アカウントの「アカウントを削除」で、アカウントと、サーバーの記録、AI コーチの結果、残りの回数を削除できます。自動で作った匿名のアカウントも、同じように削除できます。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。アプリを削除したあとでも、<a href="../delete-account/">アカウントとデータの削除</a>から申し込めます。</p>
 <ul>
 <li>サーバーのデータは、削除を受け付けたあと、まもなく削除します。</li>
 <li>解約の傾向などを分析するため、個人を特定できない形にした利用データを2年間保持します。保持するのは、試合と練習の数値、プランと利用回数などです。名前、メモ、入力した文章、メールアドレス、各種の ID は保持しません。同じメールアドレスなどで登録し直しても、新しいアカウントになり、保持したデータとは結び付きません。</li>
@@ -200,7 +200,7 @@ PRIVACY_SECTIONS = {
 <h3>All data</h3>
 <p>Delete all data, in Settings › Privacy and data, removes every video, record and setting from this phone. If you are signed in, the records saved to your account are not deleted and come back at the next sync. To delete them from our servers too, delete your account. Videos saved to your Photos app stay there.</p>
 <h3>Your account</h3>
-<p>Delete account, in Settings › Account, deletes your account with its records, AI coach results and remaining sessions on our servers. The anonymous account the app created for you can be deleted the same way. This account’s videos, records and settings on this phone are deleted too. After removing the app, you can still ask us on the <a href="../delete-account/">account deletion page</a>.</p>
+<p>Delete account, in Settings › Account, deletes your account with its records, AI coach results and remaining sessions on our servers. The anonymous account the app created for you can be deleted the same way. This account’s videos, records and settings on this phone are deleted too. After removing the app, you can still ask us through <a href="../delete-account/">Delete your account and data</a>.</p>
 <ul>
 <li>Your data on our servers is deleted shortly after we receive the request.</li>
 <li>To understand why people stop using the app, we keep usage data that can’t be traced to you for 2 years: match and practice figures, plan and usage counts and so on. We don’t keep names, notes, anything you typed, email addresses or IDs. If you sign up again, even with the same email address, you get a new account that isn’t linked to this data.</li>
