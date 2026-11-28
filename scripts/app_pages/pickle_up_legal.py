@@ -3,7 +3,7 @@
 # them together when the app changes how it handles information.
 
 
-UPDATED = {'ja': '2026年11月27日', 'en': 'November 27, 2026'}
+UPDATED = {'ja': '2026年11月28日', 'en': 'November 28, 2026'}
 
 PRIVACY_LEAD = {
     'ja': 'Quests Bay Pte. Ltd.（以下「当社」）は、スマートフォン向けアプリ「Pickle Up」（以下「本アプリ」）で扱う情報について、以下のとおり定めます。当社全体の個人情報の取り扱いは、<a href="/ja/privacy/">当社のプライバシーポリシー</a>をご覧ください。',
@@ -51,7 +51,7 @@ PRIVACY_SECTIONS = {
 <p>AI コーチのボタンを押したときだけ、端末で計算した数値（スコアや打球・ラリーのまとめなど）と、レベル・利き手・表示言語などの選択肢を送ります。動画や画像は送りません。</p>
 <p>アドバイスの作成には、Amazon Web Services（AWS）の Amazon Bedrock を通じて、Anthropic 社の AI モデル「Claude」を使います。</p>
 <h3>購入</h3>
-<p>「Pickle Up プレミアム」と「AI コーチ 10回分」は、App Store または Google Play で購入します。支払いの情報（カード番号など）を当社が受け取ることはありません。購入の状態は RevenueCat 社のサービスで管理し、当社はアカウントごとのプランと残りの回数を保存します。RevenueCat には、当社が付けたアカウントの ID と購入の記録が渡ります。</p>
+<p>「Pickle Up プレミアム」は、App Store または Google Play で購入します。支払いの情報（カード番号など）を当社が受け取ることはありません。購入の状態は RevenueCat 社のサービスで管理し、当社はアカウントごとのプランと AI コーチの使った回数を保存します。RevenueCat には、当社が付けたアカウントの ID と購入の記録が渡ります。</p>
 <h3>利用状況の統計</h3>
 <p>どの機能がどれくらい使われているかを、利用者全体でまとめて見て、アプリの改善に役立てるために、匿名の統計を送ります。送るのは、決まった機能（録画の開始、動画の読み込み、練習の記録など）の1日ごとの利用回数と、アプリのバージョン、OS の種類、表示言語、日付（時刻なし）だけです。画面の案を比べる試験をするときは、その案の名前も送ります。</p>
 <p>名前、メールアドレス、アカウント ID、端末 ID、広告 ID、位置情報、動画、記録の内容、入力した文章は送りません。統計をアカウントや端末と結び付けることもありません。</p>
@@ -150,7 +150,7 @@ PRIVACY_SECTIONS = {
 <p>Only when you tap the AI coach button, the app sends numbers worked out on your phone (score, shot and rally summaries and so on) with your level, dominant hand and app language. No videos or images are sent.</p>
 <p>The advice is written by Claude, an AI model from Anthropic, through Amazon Bedrock on Amazon Web Services (AWS).</p>
 <h3>Purchases</h3>
-<p>Pickle Up Premium and 10 AI Coach sessions are bought through the App Store or Google Play. We never receive your payment details, such as card numbers. Purchases are managed with RevenueCat, and we keep each account’s plan and remaining sessions. RevenueCat receives the account ID we assign and the purchase records.</p>
+<p>Pickle Up Premium is bought through the App Store or Google Play. We never receive your payment details, such as card numbers. Purchases are managed with RevenueCat, and we keep each account’s plan and how many AI Coach sessions it has used. RevenueCat receives the account ID we assign and the purchase records.</p>
 <h3>Usage statistics</h3>
 <p>To see which features are used across all players, and so decide what to improve, the app sends anonymous statistics. We send only how many times a day a fixed set of features was used (such as starting a recording, importing a video or logging practice), with the app version, the operating system, the app language and the date (without the time). When we test two versions of a screen, the name of the version you see is sent too.</p>
 <p>We never send your name, email address, account ID, device ID, advertising ID, location, videos, the content of your records or anything you type. We don’t link the statistics to your account or your phone.</p>
