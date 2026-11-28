@@ -185,10 +185,8 @@ class App:
 <h2>{e(f['app'])}</h2>
 <ul>
 <li><a href="/{lang}/{self.base}support/">{e(f['links']['support'])}</a></li>
-<li><a href="/{lang}/{self.base}support/#contact">{e(f['links']['contact'])}</a></li>
 <li><a href="/{lang}/{self.base}privacy/">{e(f['links']['privacy'])}</a></li>
 <li><a href="/{lang}/{self.base}terms/">{e(f['links']['terms'])}</a></li>
-<li><a href="/{lang}/{self.base}delete-account/">{e(f['links']['delete'])}</a></li>
 </ul>
 </div>
 <div>
@@ -398,6 +396,7 @@ class App:
             groups.append(f'<section class="doc-section"><h2>{e(name)}</h2><div class="faq">{qa}</div></section>')
         inner = f'''<h1>{e(s['h1'])}</h1>
 <p class="lead">{e(s['lead'])}</p>
+<p>{e(s['delete'][0])}<a href="/{lang}/{self.base}delete-account/">{e(s['delete'][1])}</a>{e(s['delete'][2])}</p>
 {''.join(groups)}
 {self.contact_form(lang)}'''
         return self.document(lang, 'support/', s, inner)

@@ -271,7 +271,7 @@ SUPPORT_GROUPS = {
             ('動画を削除するには？', '動画の画面から1本ずつ削除できます。動画ライブラリやフォルダの「選択」で、まとめて削除もできます。分析のある動画は「動画だけ削除」を選ぶと、骨格や打球を動画なしで見られます。'),
             ('フォルダを削除すると、中の動画も消えますか？', '選べます。「フォルダだけ削除（動画は残す）」なら、中の動画は残ります。「フォルダと中の動画を削除」なら、動画も削除します。'),
             ('すべてのデータを消すには？', '設定 › プライバシーとデータの「すべてのデータを削除」を使ってください。この端末の動画・記録・設定を削除します。ログイン中は、アカウントの記録は消えず、次の同期で戻ります。'),
-            ('アカウントを削除するには？', '設定 › アカウントの「アカウントを削除」を使ってください。サーバーの記録も削除します。アプリを削除したあとでも、ページ下の「アカウントの削除」から申し込めます。有料プランは自動では解約されないので、App Store または Google Play で解約してください。'),
+            ('アカウントを削除するには？', '設定 › アカウントの「アカウントを削除」を使ってください。サーバーの記録も削除します。アプリを削除したあとでも、このページの上にある「アカウントとデータの削除」のページから申し込めます。有料プランは自動では解約されないので、App Store または Google Play で解約してください。'),
             ('使い方の統計を止めたい', '設定 › プライバシーとデータの「使い方の統計を送る」をオフにしてください。送るのは、機能ごとの1日の利用回数などの匿名の数だけです。個人を特定できる情報は送りません。'),
             ('共有する動画の顔をぼかせますか？', 'はい。共有するときは、ほかの人の顔に自動でぼかしが入ります。自分の顔もぼかしたいときは、設定 › プライバシーとデータの「自分の顔もぼかす」をオンにしてください。小さく映った人など、ぼかされないことがあるので、共有の前にご確認ください。'),
             ('パドルを登録できますか？', 'できます。設定タブの「パドル」から、メーカー・モデル・重さ・形・購入日を登録できます。新しく撮った動画や、練習・試合の記録に、使ったパドルが付きます。'),
@@ -318,7 +318,7 @@ SUPPORT_GROUPS = {
             ('How do I delete videos?', 'Delete one from its screen, or tap Select in the video library or a folder to delete several at once. For a video with analysis, choose Delete video only to keep its skeletons and shots without the video.'),
             ('Does deleting a folder delete its videos?', 'You choose. Delete folder only (keep videos) leaves the videos. Deleting the folder and its videos removes them too.'),
             ('How do I delete all my data?', 'Use Delete all data in Settings › Privacy and data. It removes every video, record and setting from this phone. If you’re signed in, your account’s records are kept and come back at the next sync.'),
-            ('How do I delete my account?', 'Use Delete account in Settings › Account. Your records on our servers are deleted too. After removing the app, you can still ask us through “Delete your account” at the bottom of the page. A paid plan isn’t cancelled automatically, so cancel it in the App Store or Google Play.'),
+            ('How do I delete my account?', 'Use Delete account in Settings › Account. Your records on our servers are deleted too. After removing the app, you can still ask us through “Delete your account and data” at the top of this page. A paid plan isn’t cancelled automatically, so cancel it in the App Store or Google Play.'),
             ('How do I stop usage statistics?', 'Turn off Send usage statistics in Settings › Privacy and data. Only anonymous counts are sent, such as how many times a day each feature is used. Nothing that identifies you is sent.'),
             ('Can I blur faces in videos I share?', 'Yes. When you share, other people’s faces are blurred automatically. To blur your own face too, turn on Blur my face too in Settings › Privacy and data. Some faces, such as people far away, may not be blurred, so please check before you share.'),
             ('Can I add my paddles?', 'Yes. Add the maker, model, weight, shape and purchase date under Paddles in the Settings tab. Your paddle is then added to new videos and to practice and match records.'),
@@ -462,7 +462,7 @@ DELETE_SECTIONS = {
 <li>アカウントに登録したメールアドレス</li>
 <li>Apple または Google でログインしていた場合は、その Apple ID または Google アカウントのメールアドレス</li>
 </ul>
-<p>確認ができしだい、通常 30 日以内に削除し、メールでお知らせします。</p>
+<p>確認ができ次第、通常 30 日以内に削除し、メールでお知らせします。</p>
 <p>ログインせずに使っていた場合（匿名のアカウント）は、どなたのアカウントかを確かめる手段がないため、このページからは削除できません。アプリを入れ直してもそのアカウントには戻れません。匿名のアカウントのデータは、名前やメールアドレスを含みません。動画のファイルはサーバーに送っていません。</p>'''),
         ('what', '3. 削除されるデータと、残るデータ', '''<div class="table-wrap"><table>
 <tr><th>すぐに削除するもの</th><td>アカウント、記録のバックアップ（動画の情報、解析の結果、試合と練習の記録など）、プロフィール、AI コーチの答え、AI コーチの利用回数、プランの状態</td></tr>

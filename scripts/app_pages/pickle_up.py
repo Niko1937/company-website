@@ -123,6 +123,7 @@ JA = {
         'eyebrow': 'サポート',
         'h1': 'Pickle Up のサポート',
         'lead': legal.SUPPORT_LEAD['ja'],
+        'delete': ('アカウントとデータを削除したいときは、', 'アカウントとデータの削除', 'をご覧ください（アプリを削除したあとでも申し込めます）。'),
         'groups': legal.SUPPORT_GROUPS['ja'],
         'contact': {
             'title': 'お問い合わせ',
@@ -280,6 +281,7 @@ EN = {
         'eyebrow': 'Support',
         'h1': 'Pickle Up support',
         'lead': legal.SUPPORT_LEAD['en'],
+        'delete': ('To delete your account and data, see ', 'Delete your account and data', ' (you can ask even after removing the app).'),
         'groups': legal.SUPPORT_GROUPS['en'],
         'contact': {
             'title': 'Contact us',
