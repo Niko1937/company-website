@@ -3,7 +3,7 @@
 # them together when the app changes how it handles information.
 
 
-UPDATED = {'ja': '2026年11月28日', 'en': 'November 28, 2026'}
+UPDATED = {'ja': '2026年12月12日', 'en': 'December 12, 2026'}
 
 PRIVACY_LEAD = {
     'ja': 'Quests Bay Pte. Ltd.（以下「当社」）は、スマートフォン向けアプリ「Pickle Up」（以下「本アプリ」）で扱う情報について、以下のとおり定めます。',
@@ -34,7 +34,8 @@ PRIVACY_SECTIONS = {
 <li>端末ごとの設定（画面の明るさ、言語、単位、通知、振動など）</li>
 </ul>
 <p>解析では、選手を見分けるために、映っている人の位置や服の色を使います。顔を認識したり、誰なのかを特定したりはしません。</p>
-<p>録画を声で始めたり止めたりする機能（「スタート」「ストップ」）は、声をこの端末の中だけで聞き取ります。声を外部に送ったり、録音したりはしません。</p>'''),
+<p>録画を声で始めたり止めたりする機能（「スタート」「ストップ」）は、声をこの端末の中だけで聞き取ります。声を外部に送ったり、録音したりはしません。</p>
+<p>試合の録画中は、点数のコール（英語の数字、「Correction」「Undo」）を、この端末の中だけで聞き取ります。聞き取った音声や文字は保存も送信もせず、読み取った点数だけを試合の記録に使います。設定でオフにできます。</p>'''),
         ('server', '3. サーバーに送る情報と、その目的', '''<h3>アカウント</h3>
 <p>AI コーチ、購入、記録のバックアップなど、サーバーが必要な機能を初めて使うとき、本アプリが匿名のアカウントを自動で作ります。名前やメールアドレスは要りません。ログインに使う鍵は、端末のキーチェーン（キーストア）にだけ保存します。iPhone では、アプリを削除してもこの鍵が残り、入れ直すと同じアカウントを使います。</p>
 <p>設定 › アカウントの「アカウントを作成／ログイン」から、メールアドレス、Google、Apple、パスキーのいずれかで、いつでも任意にアカウントを作れます。そのとき、メールアドレスなど、ログインに必要な情報を受け取ります。メールアドレスは、確認コードやログインのために使います。</p>
@@ -81,7 +82,7 @@ PRIVACY_SECTIONS = {
 <p>アカウントを削除したときの扱いは、9章をご覧ください。</p>'''),
         ('permissions', '6. 端末の機能へのアクセス', '''<div class="table-wrap"><table>
 <tr><th>カメラ</th><td>試合や練習を撮影するため</td></tr>
-<tr><th>マイク</th><td>動画に音声を記録するため、打球音を聞き取るため、「スタート」「ストップ」の声の操作と、ボイスオーバーの録音のため</td></tr>
+<tr><th>マイク</th><td>動画に音声を記録するため、打球音を聞き取るため、「スタート」「ストップ」の声の操作、試合中の点数のコールの聞き取り、ボイスオーバーの録音のため</td></tr>
 <tr><th>音声認識</th><td>「スタート」「ストップ」の声を、端末の中で聞き取るため（使う場合だけ）</td></tr>
 <tr><th>写真</th><td>アプリの外で撮った動画を取り込むため、また選んだ動画を写真アプリ（ギャラリー）に保存するため</td></tr>
 <tr><th>通知</th><td>練習のリマインダーと、分析が終わったときのお知らせを表示するため</td></tr>
@@ -133,7 +134,8 @@ PRIVACY_SECTIONS = {
 <li>Settings for this phone (appearance, language, units, notifications, haptics and so on)</li>
 </ul>
 <p>To tell players apart, the analysis uses where people stand and the colours of their clothes. It does not recognise faces or identify anyone.</p>
-<p>When you start or stop recording by voice (“Start” and “Stop”), your voice is recognised on this phone only. It is never sent anywhere or recorded.</p>'''),
+<p>When you start or stop recording by voice (“Start” and “Stop”), your voice is recognised on this phone only. It is never sent anywhere or recorded.</p>
+<p>While a match is being recorded, score calls (English numbers, “Correction” and “Undo”) are recognised on this phone only. The audio and the words heard are never stored or sent anywhere; only the score read from them is used in the match record. You can turn this off in settings.</p>'''),
         ('server', '3. What we send, and why', '''<h3>Your account</h3>
 <p>The first time you use a feature that needs our servers, such as the AI coach, a purchase or backing up your records, the app quietly creates an anonymous account. No name or email address is needed. The key used to sign in is kept only in your phone’s keychain (keystore). On iPhone, the key stays even if you delete the app, so reinstalling picks up the same account.</p>
 <p>You can create a full account at any time, if you wish, with email, Google, Apple or a passkey: go to Settings › Account › Create account / Sign in. We then receive what is needed to sign you in, such as your email address. We use your email address for verification codes and signing in.</p>
@@ -180,7 +182,7 @@ PRIVACY_SECTIONS = {
 <p>For what happens when you delete your account, see section 9.</p>'''),
         ('permissions', '6. Access to your phone’s features', '''<div class="table-wrap"><table>
 <tr><th>Camera</th><td>To film matches and practice</td></tr>
-<tr><th>Microphone</th><td>To record sound with your videos, hear paddle hits, listen for “Start” and “Stop”, and record voice-overs</td></tr>
+<tr><th>Microphone</th><td>To record sound with your videos, hear paddle hits, listen for “Start” and “Stop”, hear score calls during a match, and record voice-overs</td></tr>
 <tr><th>Speech recognition</th><td>To recognise “Start” and “Stop” on the phone itself (only if you use it)</td></tr>
 <tr><th>Photos</th><td>To bring in videos filmed outside the app, and to save videos you choose to your Photos app or gallery</td></tr>
 <tr><th>Notifications</th><td>To show practice reminders and let you know when analysis has finished</td></tr>
