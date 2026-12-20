@@ -3,7 +3,7 @@
 # them together when the app changes how it handles information.
 
 
-UPDATED = {'ja': '2026年12月12日', 'en': 'December 12, 2026'}
+UPDATED = {'ja': '2026年12月21日', 'en': 'December 21, 2026'}
 
 PRIVACY_LEAD = {
     'ja': 'Quests Bay Pte. Ltd.（以下「当社」）は、スマートフォン向けアプリ「Pickle Up」（以下「本アプリ」）で扱う情報について、以下のとおり定めます。',
@@ -29,23 +29,21 @@ PRIVACY_SECTIONS = {
 <ul>
 <li>撮った動画と、その音声</li>
 <li>動画のサムネイル</li>
-<li>骨格とボールの解析ファイル（動画なしで骨格を再生するためのもの）</li>
-<li>ボイスオーバーの音声</li>
+<li>骨格とボールの解析ファイル</li>
 <li>端末ごとの設定（画面の明るさ、言語、単位、通知、振動など）</li>
 </ul>
 <p>解析では、選手を見分けるために、映っている人の位置や服の色を使います。顔を認識したり、誰なのかを特定したりはしません。</p>
-<p>録画を声で始めたり止めたりする機能（「スタート」「ストップ」）は、声をこの端末の中だけで聞き取ります。声を外部に送ったり、録音したりはしません。</p>
-<p>試合の録画中は、点数のコール（英語の数字、「Correction」「Undo」）を、この端末の中だけで聞き取ります。聞き取った音声や文字は保存も送信もせず、読み取った点数だけを試合の記録に使います。設定でオフにできます。</p>'''),
+<p>試合の録画中は、点数のコールと声の操作（英語の数字、「Correction」「Undo」「Switch sides」「What’s the score?」）を、この端末の中だけで聞き取ります。聞き取った音声や文字は保存も送信もせず、読み取った点数だけを試合の記録に使います。設定でオフにできます。</p>'''),
         ('server', '3. サーバーに送る情報と、その目的', '''<h3>アカウント</h3>
 <p>AI コーチ、購入、記録のバックアップなど、サーバーが必要な機能を初めて使うとき、本アプリが匿名のアカウントを自動で作ります。名前やメールアドレスは要りません。ログインに使う鍵は、端末のキーチェーン（キーストア）にだけ保存します。iPhone では、アプリを削除してもこの鍵が残り、入れ直すと同じアカウントを使います。</p>
 <p>設定 › アカウントの「アカウントを作成／ログイン」から、メールアドレス、Google、Apple、パスキーのいずれかで、いつでも任意にアカウントを作れます。そのとき、メールアドレスなど、ログインに必要な情報を受け取ります。メールアドレスは、確認コードやログインのために使います。</p>
 <h3>記録のバックアップと引き継ぎ</h3>
 <p>記録と解析の結果をアカウントに保存します。アカウントを作ってログインすれば、新しいスマートフォンにも引き継げます。保存するのは次の情報です。</p>
 <ul>
-<li>動画の情報（撮影日、長さ、メモ、お気に入り、使ったパドル、コートの四隅の位置など）。動画のファイルそのものは送りません</li>
+<li>動画の情報（撮影日、長さ、メモ、お気に入り、コートの四隅の位置など）。動画のファイルそのものは送りません</li>
 <li>解析の結果（ラリーの区切り、スコア、打球の位置と高さ、自分として選んだ人）</li>
 <li>試合と練習の記録、場面メモ、描き込み、手で付けた着地点、タグとフォルダ</li>
-<li>プロフィール（呼び名、レベル、利き手、目標など）、週の目標、登録したパドル（メーカー、モデル、重さ、形、購入日）</li>
+<li>プロフィール（呼び名、レベル、利き手、目標など）</li>
 <li>AI コーチの答え</li>
 </ul>
 <h3>AI コーチ</h3>
@@ -82,8 +80,7 @@ PRIVACY_SECTIONS = {
 <p>アカウントを削除したときの扱いは、9章をご覧ください。</p>'''),
         ('permissions', '6. 端末の機能へのアクセス', '''<div class="table-wrap"><table>
 <tr><th>カメラ</th><td>試合や練習を撮影するため</td></tr>
-<tr><th>マイク</th><td>動画に音声を記録するため、打球音を聞き取るため、「スタート」「ストップ」の声の操作、試合中の点数のコールの聞き取り、ボイスオーバーの録音のため</td></tr>
-<tr><th>音声認識</th><td>「スタート」「ストップ」の声を、端末の中で聞き取るため（使う場合だけ）</td></tr>
+<tr><th>マイク</th><td>動画に音声を記録するため、打球音を聞き取るため、試合中の点数のコールと声の操作（“Correction” など）を端末の中で聞き取るため（声はサーバーに送りません）</td></tr>
 <tr><th>写真</th><td>アプリの外で撮った動画を取り込むため、また選んだ動画を写真アプリ（ギャラリー）に保存するため</td></tr>
 <tr><th>通知</th><td>練習のリマインダーと、分析が終わったときのお知らせを表示するため</td></tr>
 </table></div>
@@ -94,13 +91,11 @@ PRIVACY_SECTIONS = {
 <p>当社は、本アプリの情報を売ることはありません。広告やトラッキングにも使いません。本アプリには、広告や行動の追跡のための外部のツールを組み込んでいません。4章の委託先のほかに、本アプリの情報を第三者に提供することはありません。ただし、法令に基づいて求められた場合を除きます。</p>'''),
         ('delete', '9. 情報の削除', '''<h3>動画</h3>
 <ul>
-<li>1本ずつ: 動画の画面から削除できます。分析のある動画は「動画だけ削除」を選ぶと、動画のファイルだけを消して、骨格や打球を動画なしで見られます。</li>
-<li>まとめて: 動画ライブラリやフォルダの「選択」で、複数の動画をまとめて削除できます。</li>
-<li>容量を空ける: 設定 › プライバシーとデータの「容量を空ける」で、大きい動画や古い動画を選んで削除できます。分析のある動画は動画のファイルだけを消して、分析と記録を残します。分析のない動画は、記録ごと消えます。</li>
+<li>1本ずつ: 動画の画面から削除できます。分析のある動画は、動画のファイルを消しても、分析の結果と記録が残ります。</li>
+<li>まとめて: 分析タブの一覧やフォルダの「選択」で、複数の動画をまとめて削除できます。</li>
+<li>容量を空ける: 設定 › プライバシーとデータ › ストレージの「容量を空ける」で、大きい動画や古い動画を選んで削除できます。分析のある動画は動画のファイルだけを消して、分析と記録を残します。分析のない動画は、記録ごと消えます。</li>
 <li>フォルダ: フォルダを削除するとき、「フォルダだけ削除（動画は残す）」か「フォルダと中の動画を削除」を選べます。</li>
 </ul>
-<h3>すべてのデータ</h3>
-<p>設定 › プライバシーとデータの「すべてのデータを削除」で、この端末の動画、記録、設定をすべて削除できます。ログインしている場合、アカウントに保存した記録は消えず、次の同期でこの端末に戻ります。サーバーのデータも消すには、アカウントを削除してください。写真アプリに保存した動画は残ります。</p>
 <h3>アカウント</h3>
 <p>設定 › アカウントの「アカウントを削除」で、アカウントと、サーバーの記録、AI コーチの結果、残りの回数を削除できます。自動で作った匿名のアカウントも、同じように削除できます。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。アプリを削除したあとでも、<a href="../delete-account/">アカウントとデータの削除</a>から申し込めます。</p>
 <ul>
@@ -129,23 +124,21 @@ PRIVACY_SECTIONS = {
 <ul>
 <li>The videos you film, with their sound</li>
 <li>Video thumbnails</li>
-<li>Skeleton and ball analysis files (used to replay skeletons without the video)</li>
-<li>Voice-over recordings</li>
+<li>Skeleton and ball analysis files</li>
 <li>Settings for this phone (appearance, language, units, notifications, haptics and so on)</li>
 </ul>
 <p>To tell players apart, the analysis uses where people stand and the colours of their clothes. It does not recognise faces or identify anyone.</p>
-<p>When you start or stop recording by voice (“Start” and “Stop”), your voice is recognised on this phone only. It is never sent anywhere or recorded.</p>
-<p>While a match is being recorded, score calls (English numbers, “Correction” and “Undo”) are recognised on this phone only. The audio and the words heard are never stored or sent anywhere; only the score read from them is used in the match record. You can turn this off in settings.</p>'''),
+<p>While a match is being recorded, score calls and voice commands (English numbers, “Correction”, “Undo”, “Switch sides” and “What’s the score?”) are recognised on this phone only. The audio and the words heard are never stored or sent anywhere; only the score read from them is used in the match record. You can turn this off in settings.</p>'''),
         ('server', '3. What we send, and why', '''<h3>Your account</h3>
 <p>The first time you use a feature that needs our servers, such as the AI coach, a purchase or backing up your records, the app quietly creates an anonymous account. No name or email address is needed. The key used to sign in is kept only in your phone’s keychain (keystore). On iPhone, the key stays even if you delete the app, so reinstalling picks up the same account.</p>
 <p>You can create a full account at any time, if you wish, with email, Google, Apple or a passkey: go to Settings › Account › Create account / Sign in. We then receive what is needed to sign you in, such as your email address. We use your email address for verification codes and signing in.</p>
 <h3>Backing up your records</h3>
 <p>Your records and analysis results are saved to your account. Create an account and sign in, and they move to a new phone with you. We save:</p>
 <ul>
-<li>Video details (date, length, notes, favourites, the paddle used, court corner positions and so on). The video files themselves are never sent</li>
+<li>Video details (date, length, notes, favourites, court corner positions and so on). The video files themselves are never sent</li>
 <li>Analysis results (rallies, the score, shot positions and heights, and which player is you)</li>
 <li>Match and practice records, scene notes, drawings, landing spots you tagged, tags and folders</li>
-<li>Your profile (name, level, dominant hand, goals and so on), weekly goals, and your paddles (maker, model, weight, shape and purchase date)</li>
+<li>Your profile (name, level, dominant hand, goals and so on)</li>
 <li>AI coach answers</li>
 </ul>
 <h3>AI coach</h3>
@@ -182,8 +175,7 @@ PRIVACY_SECTIONS = {
 <p>For what happens when you delete your account, see section 9.</p>'''),
         ('permissions', '6. Access to your phone’s features', '''<div class="table-wrap"><table>
 <tr><th>Camera</th><td>To film matches and practice</td></tr>
-<tr><th>Microphone</th><td>To record sound with your videos, hear paddle hits, listen for “Start” and “Stop”, hear score calls during a match, and record voice-overs</td></tr>
-<tr><th>Speech recognition</th><td>To recognise “Start” and “Stop” on the phone itself (only if you use it)</td></tr>
+<tr><th>Microphone</th><td>To record sound with your videos, hear paddle hits, and hear score calls and voice commands (such as “Correction”) during a match, on the phone itself (your voice is never sent to our servers)</td></tr>
 <tr><th>Photos</th><td>To bring in videos filmed outside the app, and to save videos you choose to your Photos app or gallery</td></tr>
 <tr><th>Notifications</th><td>To show practice reminders and let you know when analysis has finished</td></tr>
 </table></div>
@@ -194,13 +186,11 @@ PRIVACY_SECTIONS = {
 <p>We never sell information from the app, and we never use it for advertising or tracking. The app contains no third-party tools for advertising or for tracking what you do. Apart from the providers in section 4, we don’t give information from the app to anyone, unless the law requires us to.</p>'''),
         ('delete', '9. Deleting your information', '''<h3>Videos</h3>
 <ul>
-<li>One at a time: delete a video from its screen. For a video with analysis, choose Delete video only to remove just the video file and keep watching its skeletons and shots without the video.</li>
-<li>Several at once: tap Select in the video library or a folder, then delete the videos you pick.</li>
-<li>Free up space: in Settings › Privacy and data, choose Free up space and pick large or old videos to delete. Videos with analysis lose only the video file; their analysis and records stay. Videos without analysis are deleted with their record.</li>
+<li>One at a time: delete a video from its screen. For a video with analysis, the analysis results and records stay after the video file is deleted.</li>
+<li>Several at once: tap Select in the Insights tab’s list or in a folder, then delete the videos you pick.</li>
+<li>Free up space: in Settings › Privacy and data › Storage, choose Free up space and pick large or old videos to delete. Videos with analysis lose only the video file; their analysis and records stay. Videos without analysis are deleted with their record.</li>
 <li>Folders: when you delete a folder, choose Delete folder only (keep videos), or delete the folder and the videos in it.</li>
 </ul>
-<h3>All data</h3>
-<p>Delete all data, in Settings › Privacy and data, removes every video, record and setting from this phone. If you are signed in, the records saved to your account are not deleted and come back at the next sync. To delete them from our servers too, delete your account. Videos saved to your Photos app stay there.</p>
 <h3>Your account</h3>
 <p>Delete account, in Settings › Account, deletes your account with its records, AI coach results and remaining sessions on our servers. The anonymous account the app created for you can be deleted the same way. This account’s videos, records and settings on this phone are deleted too. After removing the app, you can still ask us through <a href="../delete-account/">Delete your account and data</a>.</p>
 <ul>
