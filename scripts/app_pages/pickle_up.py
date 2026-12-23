@@ -53,9 +53,11 @@ JA = {
         'items': [
             {
                 'title': '打った球を|コート上に描いて分析',
-                'body': '打球の軌道と着地点を、1本ずつコートに描きます。ショットの種類ごとに、得意な球と失点につながる球が数字で分かります。',
+                'body': '打球の軌道と着地点を、1本ずつコートに描きます。ショットの種類ごとに、得意な球と失点につながる球が数字で分かります。パートナーや相手の球にも切り替えられます。',
                 'slides': [
-                    ('3d-all', '70本の打球の軌道を立体のコートに描いた画面。球種・バウンド・結果で絞り込め、イン率は86%'),
+                    ('3d-me', '自分を選んだ立体の画面。70本の打球の軌道を立体のコートに描き、球種・バウンド・結果で絞り込める'),
+                    ('3d-partner', 'パートナーを選んだ立体の画面。パートナーの82本の打球の軌道'),
+                    ('3d-opp', '相手①を選んだ立体の画面。相手①の75本の打球の軌道'),
                     ('flat-all', '70本の打球を上から見たコートに描いた画面。アウトとネットのミスがオレンジの×で表示されている'),
                     ('3d-drop', 'ドロップだけを表示した立体の画面。7本のうち6本がネットを越えてキッチンに落ちている'),
                     ('3d-volley', 'ノーバウンドで打った球だけを表示した立体の画面。ネットにかかった3本がオレンジの×で表示され、イン率63%'),
@@ -233,9 +235,11 @@ EN = {
         'items': [
             {
                 'title': 'Every shot you hit, analysed on the court',
-                'body': 'See the path and landing spot of every shot. Filter by shot to find the ones you win with, and the ones that cost you points.',
+                'body': 'See the path and landing spot of every shot. Filter by shot to find the ones you win with, and the ones that cost you points. Switch to your partner’s or opponents’ shots too.',
                 'slides': [
-                    ('3d-all', 'The paths of 70 shots on a 3D court, filtered by shot type, bounce and result, 86% in'),
+                    ('3d-me', 'You selected, in 3D: the paths of your 70 shots, filtered by shot type, bounce and result'),
+                    ('3d-partner', 'Partner selected, in 3D: the paths of your partner’s 82 shots'),
+                    ('3d-opp', 'Opponent 1 selected, in 3D: the paths of their 75 shots'),
                     ('flat-all', '70 shots drawn on the court from above, with outs and nets marked with orange ×s'),
                     ('3d-drop', 'Drops only, in 3D: 6 of 7 cleared the net and landed in the kitchen'),
                     ('3d-volley', 'Volleys only, in 3D: three shots into the net marked with orange ×s, 63% in'),
