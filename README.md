@@ -259,7 +259,7 @@ Quests が出すアプリのページ。URL は言語を先頭に付ける（サ
 | `/ja/apps/<アプリ>/privacy/` | アプリのプライバシーポリシー。ストアの「プライバシーポリシー URL」 |
 | `/apps/...`（言語なし） | 保存された言語（`preferredLang`）→ ブラウザの言語の順で `/ja/` か `/en/` に振り分ける（`assets/js/lang-redirect.js`） |
 
-- 文面・ストアのリンクは `scripts/app_pages/<アプリ>.py`、見た目は `assets/css/apps/<アプリ>.css`、画像は `images/apps/<アプリ>/`（アイコン、言語ごとの画面 `screens/<名前>-<ja|en>.webp`、リンクのプレビュー `og-<ja|en>.png`、Solutions のカード `card-<ja|en>.webp`）。画面は、一番上の時刻・電池などの表示（上から 60px ほど）をアプリの上部と同じ色で塗りつぶしてから置く（スマホの枠の角で見切れるため。iPhone・Android のどちらかの表示にも寄せない）。ストアのバッジは `images/apps/badges/`（Apple・Google の公式の画像。加工しない）。
+- 文面・ストアのリンクは `scripts/app_pages/<アプリ>.py`、見た目は `assets/css/apps/<アプリ>.css`、画像は `images/apps/<アプリ>/`（アイコン、言語ごとの画面 `screens/<名前>-<ja|en>.webp`、リンクのプレビュー `og-<ja|en>.png`、Solutions のカード `card-<ja|en>.webp`）。画面は 900×2000 の webp。時刻・電池の帯と画面上部の見出しは入れず、スクロールした画面をつなげた縦長の画像から、カードの上端の少し上で切り出す（上の余白と、見切れた情報を出さないため。iPhone・Android のどちらかの表示にも寄せない）。画像を差し替えたら `build.py` の `CSS_VERSION` を上げる（画像の URL に版が付き、古い画像が残らない）。ストアのバッジは `images/apps/badges/`（Apple・Google の公式の画像。加工しない）。
 - 直したら、リポジトリのルートで次を実行し、生成された HTML もコミットする。一覧ページは法務ページのヘッダー・フッターを使うため、法務ページの後に作る。
   ```bash
   python3 scripts/legal_pages/build.py . && python3 scripts/app_pages/build.py . && python3 scripts/check_lang_links.py
