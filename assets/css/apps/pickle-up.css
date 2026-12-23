@@ -189,12 +189,18 @@ a.store:hover { transform: translateY(-1px); }
 .section-light { background: var(--soft); }
 /* The overview video: one large thumbnail; pressing it opens the player (assets/js/app-video.js), the same dialog
    as the Solutions demos on the top page, in the app's own colours. */
-.video-card { display: block; width: 100%; max-width: 960px; margin: 0 auto; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--paper); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.video-card { display: block; transition: transform .12s ease; width: 100%; max-width: 960px; margin: 0 auto; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--paper); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
 .video-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--tint); }
 .video-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* The video's first seconds, silent and looping, over the thumbnail while it is on screen: a moving picture says
+   "video" without a hover, which phones don't have. Shown once it really plays (the thumbnail stays till then). */
+.video-preview { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .4s ease; }
+.video-preview.is-playing { opacity: 1; }
+/* The preview has the phone in the middle (the thumbnail has it on the right): the mark moves to the centre with it. */
+.video-thumb:has(.video-preview.is-playing) .video-play { left: 50%; top: 50%; }
 /* The usual video play mark (a white disc) over the phone's dark 3D court, so it reads as the video's button and
    not as one of the app's own (orange) controls; the headline keeps the left half of the thumbnail. */
-.video-play { position: absolute; left: 74.2%; top: 47%; width: 5.5rem; height: 5.5rem; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--ink); font-size: 2.75rem; box-shadow: 0 6px 20px rgba(0,0,0,.35); transition: transform .2s ease; }
+.video-play { position: absolute; left: 74.2%; top: 47%; width: 5.5rem; height: 5.5rem; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--ink); font-size: 2.75rem; box-shadow: 0 6px 20px rgba(0,0,0,.35); transition: transform .2s ease, left .4s ease, top .4s ease; }
 .video-play i { margin-left: .3rem; }
 /* Under the picture, in words: what pressing does, and how long it takes. */
 .video-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.5rem; border-top: 1px solid var(--line); }
@@ -207,6 +213,8 @@ a.store:hover { transform: translateY(-1px); }
   .video-card:hover .video-watch i { background: var(--accent-hover); }
 }
 .video-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+/* A press shows at once, on a phone too. */
+.video-card:active { transform: scale(.985); }
 @media (max-width: 639px) {
   .video-play { width: 3.5rem; height: 3.5rem; font-size: 1.75rem; }
   .video-bar { padding: .75rem 1rem; }
@@ -229,7 +237,7 @@ html.video-open { overflow: hidden; }
   .video-dialog-frame { margin: auto 0; }
   .video-dialog-head { padding: 1rem 4rem 1rem 1rem; }
 }
-@media (prefers-reduced-motion: reduce) { .video-dialog[open] { animation: none; } .video-play { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .video-dialog[open] { animation: none; } .video-play, .video-card, .video-preview { transition: none; } .video-preview { display: none; } }
 .section-title { max-width: 44rem; margin: 0 auto 3rem; text-align: center; font-size: clamp(1.75rem, 3.6vw, 2.5rem); line-height: 1.3; font-weight: 800; letter-spacing: -.015em; }
 html[lang="ja"] .section-title { letter-spacing: 0; }
 .section-more { margin: 2.5rem 0 0; }

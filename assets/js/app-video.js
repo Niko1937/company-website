@@ -6,6 +6,25 @@
   if (!card) return;
   let dialog, frame;
 
+  // The silent preview in the thumbnail: loaded when the card comes near, playing only while it is on screen and
+  // the player is closed, never when the visitor prefers reduced motion (the thumbnail stays).
+  const preview = card.querySelector('.video-preview');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (preview && 'IntersectionObserver' in window) {
+    preview.muted = true;
+    preview.addEventListener('playing', () => preview.classList.add('is-playing'));
+    new IntersectionObserver(entries => {
+      entries.forEach(({ isIntersecting }) => {
+        if (isIntersecting && !still.matches && !(dialog && dialog.open)) {
+          if (!preview.src) preview.src = preview.getAttribute('data-src');
+          preview.play().catch(() => {});
+        } else {
+          preview.pause();
+        }
+      });
+    }, { threshold: 0.5 }).observe(preview);
+  }
+
   function el(tag, cls, attrs) {
     const node = document.createElement(tag);
     if (cls) node.className = cls;
@@ -35,6 +54,7 @@
       document.documentElement.classList.remove('video-open');
       frame.replaceChildren();
       card.focus({ preventScroll: true });
+      if (preview && preview.src && !still.matches) preview.play().catch(() => {});
     });
     document.body.appendChild(dialog);
   }
@@ -49,6 +69,7 @@
     });
     player.src = `https://www.youtube-nocookie.com/embed/${card.getAttribute('data-video')}?autoplay=1&rel=0&playsinline=1`;
     frame.replaceChildren(player);
+    if (preview) preview.pause();
     dialog.showModal();
     document.documentElement.classList.add('video-open');
     dialog.querySelector('.video-dialog-close').focus();

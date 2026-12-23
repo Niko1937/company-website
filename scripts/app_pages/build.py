@@ -16,7 +16,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 52
+CSS_VERSION = 53
 
 
 def read(path):
@@ -273,6 +273,7 @@ class App:
 <h2 class="section-title">{ph(v['title'])}</h2>
 <button type="button" class="video-card" data-video="{e(v['youtube'])}" data-video-title="{e(v['name'])}" data-video-close="{e(v['close'])}" aria-label="{e(v['play'])}: {e(v['name'])}{e(length)}">
 <span class="video-thumb"><img src="{thumb}.webp?v={CSS_VERSION}" srcset="{thumb}-640.webp?v={CSS_VERSION} 640w, {thumb}.webp?v={CSS_VERSION} 1280w" sizes="(min-width: 1008px) 960px, calc(100vw - 3rem)" alt="" width="1280" height="720" loading="lazy" decoding="async">
+<video class="video-preview" data-src="/videos/apps/{self.slug}/preview-{lang}.mp4?v={CSS_VERSION}" muted loop playsinline preload="none" aria-hidden="true"></video>
 <span class="video-play" aria-hidden="true"><i class="ri-play-fill"></i></span></span>
 <span class="video-bar" aria-hidden="true"><span class="video-watch"><i class="ri-play-fill"></i>{e(v['watch'])}</span><span class="video-length" lang="en">{e(v['length'])}</span></span>
 </button>
