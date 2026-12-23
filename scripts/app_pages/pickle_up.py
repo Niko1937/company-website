@@ -65,6 +65,7 @@ JA = {
                 'title': 'ラリーとポジションを|図で振り返る',
                 'body': 'どのショットで点を取り、どこで失ったか。キッチンラインに出られているか、パートナーとどう並んでいたかまで、図と数字で振り返れます。',
                 'slides': [
+                    ('flow', '試合のあとの得点の流れのグラフ。11対8で勝ち、42ラリー・19分'),
                     ('points', '得点と失点の内訳の画面。サーブ側・レシーブ側の勝ち負けと、決め球ごとの得点と失点の棒グラフ'),
                     ('outcomes', 'ラリーの決まり方の画面。取ったラリー23本と失ったラリー19本を、ミスと決め球に分けた棒グラフ'),
                     ('landing', '攻め方の画面。相手コートを9つに分け、自分たちの球が落ちた数を色の濃さで表示している'),
@@ -93,7 +94,6 @@ JA = {
                     ('recording', '試合を録画している画面。コート全体と4人が映った映像の上に 10-7 のスコアが出ていて、上の読み上げはオン'),
                     ('recording-settings', '録画中に開いた試合の設定。読み上げ・声で点数を直す・形式・何点マッチ・デュース・得点方式を、録画を続けたまま変えられる'),
                     ('voice-commands', '録画中に使える声の操作。「Correction, 4-2」で点数を直し、「Undo」で1点戻す'),
-                    ('flow', '試合のあとの得点の流れのグラフ。11対8で勝ち、42ラリー・19分'),
                 ],
             },
         ],
@@ -245,6 +245,7 @@ EN = {
                 'title': 'Rallies and positions, in diagrams',
                 'body': 'See which shots won and lost points, whether you got to the kitchen line, and how you and your partner lined up, all as diagrams and numbers.',
                 'slides': [
+                    ('flow', 'The score flow after the match: won 11–8, 42 rallies in 19 minutes'),
                     ('points', 'Points won and lost: wins and losses when serving and receiving, and bars of points won and lost by the shot that ended the rally'),
                     ('outcomes', 'How rallies ended: the 23 rallies won and 19 lost, split into errors and winners'),
                     ('landing', "Tactics: the opponents' side split into nine zones, shaded by how many of your team's balls landed in each"),
@@ -272,7 +273,6 @@ EN = {
                     ('recording', 'Recording a match: the whole court and all four players in view, the score 10–7 shown, with the score call switched on'),
                     ('recording-settings', 'Match settings opened while recording: score call, voice fixes, format, points to win, win by 2 and scoring, changed without stopping'),
                     ('voice-commands', 'Voice commands while recording: say "Correction, 4-2" to fix the score, or "Undo" to take back the last point'),
-                    ('flow', 'The score flow after the match: won 11–8, 42 rallies in 19 minutes'),
                 ],
             },
         ],
