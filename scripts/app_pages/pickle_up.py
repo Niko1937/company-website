@@ -35,9 +35,9 @@ JA = {
         'title': ['撮るだけで', '次の試合が変わる'],
         'lead': '失点したショットが分かれば、意識と練習が変わる。撮影動画から自分の得意や苦手を見つけ、次の練習に役立てることができます。',
         'screen': '3d-all',
-        'screenAlt': 'サンプルの試合の画面。45本の打球を立体のコートに描き、イン率82%、ネットからの高さの中央値 +19cm を表示している',
+        'screenAlt': 'サンプルの試合の画面。70本の打球の軌道を立体のコートに描き、アウトとネットのミスをオレンジの×で表示している',
         # Beside the phone (decorative: the same numbers as its screen).
-        'stats': [('イン率（ドロップ）', '86%'), ('ネットの上の高さ（中央値）', '+19 cm'), ('ミスの内訳', ('ネット', 5), ('アウト', 3))],
+        'stats': [('イン率（ドロップ）', '86%'), ('ネットの上の高さ（中央値）', '約15 cm'), ('ミスの内訳', ('ネット', 5), ('アウト', 5))],
     },
     'features': {
         'title': '機能',
@@ -56,17 +56,27 @@ JA = {
                 'title': '打った球を|コート上に描いて分析',
                 'body': '打球の軌道と着地点を、1本ずつコートに描きます。ショットの種類ごとに、得意な球と失点につながる球が数字で分かります。',
                 'slides': [
-                    ('flat-all', '45本の打球を上から見たコートに描いた画面。アウトとネットのミスがオレンジの×で表示されている'),
-                    ('3d-all', '45本の打球を立体のコートに描いた画面。イン率82%、ネットからの高さの中央値 +19cm'),
-                    ('3d-drop', 'ドロップだけを表示した立体の画面。イン率86%、キッチンに届いた割合100%'),
-                    ('3d-volley', 'ボレーだけを表示した立体の画面。ネットにかかった3本がオレンジの×で表示され、イン率63%'),
+                    ('flat-all', '70本の打球を上から見たコートに描いた画面。アウトとネットのミスがオレンジの×で表示されている'),
+                    ('3d-all', '70本の打球を立体のコートに描いた画面。球種・バウンド・結果で絞り込める'),
+                    ('3d-drop', 'ドロップだけを表示した立体の画面。7本のうち6本がネットを越えてキッチンに落ちている'),
+                    ('3d-volley', 'ノーバウンドで打った球だけを表示した立体の画面。ネットにかかった3本がオレンジの×で表示され、イン率63%'),
+                ],
+            },
+            {
+                'title': 'ラリーとポジションも|図で振り返る',
+                'body': 'どのショットで点を取り、どこで失ったか。キッチンラインに出られているか、パートナーとどう並んでいたかまで、図と数字で振り返れます。',
+                'slides': [
+                    ('points', '得点と失点の内訳の画面。サーブ側・レシーブ側の勝ち負けと、決め球ごとの得点と失点の棒グラフ'),
+                    ('landing', '攻め方の画面。相手コートを9つに分け、自分たちの球が落ちた数を色の濃さで表示している'),
+                    ('position', 'ポジションの画面。ラリー中に立っていた場所を色の濃さで表示し、キッチンライン際は54%'),
+                    ('partner', 'パートナーとの連携の画面。2人の並び方をコートの図で示し、横の間隔の中央値は2.91m'),
                 ],
             },
             {
                 'title': '次に何を練習すべきか、|AI コーチが|データからアドバイス',
                 'body': '試合の数字から、良かったところと次に直すことを AI コーチが提案。あなたのレベルに合うドリルもすぐに見つかります。',
                 'slides': [
-                    ('coach', 'AI コーチのアドバイスの例。ボレーのミスと、おすすめのドリル'),
+                    ('coach', 'AI コーチのアドバイスの例。試合のまとめと、良かった点3つ（レシーブ・キッチンラインへの前進・ペアの間隔）'),
                     ('drill', 'ドリル「ボレーの早打ち（ハンドバトル）」の画面。コートの図とレベル3.0〜4.0の表示'),
                     ('practice', '練習タブ。レベルに合わせたおすすめと、ショットごとの練習メニュー'),
                 ],
@@ -196,8 +206,8 @@ EN = {
         'title': ['Just film it.', 'Play better next game.'],
         'lead': 'See the shots that lose you points, and your game changes. Your video shows your strengths and weak spots to practise.',
         'screen': '3d-all',
-        'screenAlt': 'The sample match: 45 shots drawn on a 3D court, with an 82% in rate and a median height over the net of +19 cm',
-        'stats': [('In rate (drops)', '86%'), ('Height over the net (median)', '+19 cm'), ('Misses', ('Net', 5), ('Out', 3))],
+        'screenAlt': 'The sample match: the paths of 70 shots drawn on a 3D court, with outs and nets marked with orange ×s',
+        'stats': [('In rate (drops)', '86%'), ('Height over the net (median)', 'about 15 cm'), ('Misses', ('Net', 5), ('Out', 5))],
     },
     'features': {
         'title': 'Features',
@@ -215,17 +225,27 @@ EN = {
                 'title': 'Every shot you hit, analysed on the court',
                 'body': 'See the path and landing spot of every shot. Filter by shot to find the ones you win with, and the ones that cost you points.',
                 'slides': [
-                    ('flat-all', '45 shots drawn on the court from above, with outs and nets marked with orange ×s'),
-                    ('3d-all', '45 shots drawn on a 3D court, with an 82% in rate and a median height over the net of +19 cm'),
-                    ('3d-drop', 'Drops only, in 3D: 86% in, 100% reached the kitchen'),
+                    ('flat-all', '70 shots drawn on the court from above, with outs and nets marked with orange ×s'),
+                    ('3d-all', '70 shots drawn on a 3D court, filtered by shot type, bounce and result'),
+                    ('3d-drop', 'Drops only, in 3D: 6 of 7 cleared the net and landed in the kitchen'),
                     ('3d-volley', 'Volleys only, in 3D: three shots into the net marked with orange ×s, 63% in'),
+                ],
+            },
+            {
+                'title': 'Rallies and positions, in diagrams',
+                'body': 'See which shots won and lost points, whether you got to the kitchen line, and how you and your partner lined up, all as diagrams and numbers.',
+                'slides': [
+                    ('points', 'Points won and lost: wins and losses when serving and receiving, and bars of points won and lost by the shot that ended the rally'),
+                    ('landing', 'Tactics: the opponents\' side split into nine zones, shaded by how many of your team\'s balls landed in each'),
+                    ('position', 'Court position: where you stood during rallies, shaded by time, 54% at the kitchen line'),
+                    ('partner', 'Partner teamwork: how the two of you lined up on a court diagram, with a median side-to-side gap of 2.91 m'),
                 ],
             },
             {
                 'title': 'An AI coach that reads your numbers and tells you what to practise',
                 'body': 'From your match numbers, the AI coach points out what went well and what to fix, and finds drills for your level.',
                 'slides': [
-                    ('coach', 'An example of AI coach advice about volley errors, with a suggested drill'),
+                    ('coach', 'An example of AI coach advice: a match summary and three things that went well (returns, getting to the kitchen line, spacing with your partner)'),
                     ('drill', 'The Volley hands battle drill, with a court diagram and level 3.0–4.0'),
                     ('practice', 'The Practice tab, with drills suggested for your level and drills by shot'),
                 ],
