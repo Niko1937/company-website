@@ -60,7 +60,9 @@ JA = {
                     ('3d-opp', '相手①を選んだ立体の画面。相手①の75本の打球の軌道'),
                     ('flat-all', '70本の打球を上から見たコートに描いた画面。アウトとネットのミスがオレンジの×で表示されている'),
                     ('3d-drop', 'ドロップだけを表示した立体の画面。7本のうち6本がネットを越えてキッチンに落ちている'),
+                    ('drop-stats', 'ドロップの分析。イン86%、キッチンに届いた割合100%、ネットからの高さ約20cm、打球の速さ約35km/h'),
                     ('3d-volley', 'ノーバウンドで打った球だけを表示した立体の画面。ネットにかかった3本がオレンジの×で表示され、イン率63%'),
+                    ('out-stats', 'アウトした10本だけを表示した画面と分析。ネットにかかった球の高さ、打球の速さ、ボレーの割合'),
                 ],
             },
             {
@@ -78,7 +80,7 @@ JA = {
                 ],
             },
             {
-                'title': '次に何を練習すべきか、|AI コーチが|データからアドバイス',
+                'title': '苦手を得意に||AI コーチが|練習内容をアドバイス',
                 'body': '試合の数字から、良かったところと次に直すことを AI コーチが提案。あなたのレベルに合うドリルもすぐに見つかります。',
                 'slides': [
                     ('coach', 'AI コーチのアドバイスの例。試合のまとめ、良かった点3つ、改善点'),
@@ -242,7 +244,9 @@ EN = {
                     ('3d-opp', 'Opponent 1 selected, in 3D: the paths of their 75 shots'),
                     ('flat-all', '70 shots drawn on the court from above, with outs and nets marked with orange ×s'),
                     ('3d-drop', 'Drops only, in 3D: 6 of 7 cleared the net and landed in the kitchen'),
+                    ('drop-stats', 'Drop analysis: 86% in, 100% reached the kitchen, about 20 cm over the net, about 35 km/h'),
                     ('3d-volley', 'Volleys only, in 3D: three shots into the net marked with orange ×s, 63% in'),
+                    ('out-stats', 'Only the 10 outs, with their analysis: height at the net, shot speed and volley share'),
                 ],
             },
             {
@@ -260,7 +264,7 @@ EN = {
                 ],
             },
             {
-                'title': 'An AI coach that reads your numbers and tells you what to practise',
+                'title': 'Turn weak spots|into strengths||Your AI coach|picks the drills',
                 'body': 'From your match numbers, the AI coach points out what went well and what to fix, and finds drills for your level.',
                 'slides': [
                     ('coach', 'An example of AI coach advice: a match summary, three things that went well, and what to improve'),

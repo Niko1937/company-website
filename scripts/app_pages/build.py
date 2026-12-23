@@ -16,7 +16,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 55
+CSS_VERSION = 56
 
 
 def read(path):
@@ -38,9 +38,13 @@ e = html.escape
 def ph(text):
     # Headings, phrase by phrase: '|' marks where a Japanese line may break (each phrase stays whole, as
     # BudouX would cut it); text without it is escaped as it is.
+    # '||' always starts a new line (the phrases after it may still wrap on a narrow screen).
     if '|' not in text:
         return e(text)
-    return ''.join(f'<span class="phrase">{e(p)}</span>' for p in text.split('|'))
+    # Japanese phrases sit side by side; English ones keep the space between words.
+    gap = '' if re.search(r'[\u3040-\u30ff\u4e00-\u9fff]', text) else ' '
+    return '<br>'.join(gap.join(f'<span class="phrase">{e(p)}</span>' for p in line.split('|'))
+                       for line in text.split('||'))
 
 
 def remember_lang(lang):
