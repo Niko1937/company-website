@@ -187,6 +187,35 @@ a.store:hover { transform: translateY(-1px); }
 /* Sections */
 .section { padding: 5rem 0; }
 .section-light { background: var(--soft); }
+/* The overview video: one large thumbnail; pressing it opens the player (assets/js/app-video.js), the same dialog
+   as the Solutions demos on the top page, in the app's own colours. */
+.video-card { position: relative; display: block; width: 100%; max-width: 960px; margin: 0 auto; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--tint); cursor: pointer; aspect-ratio: 16 / 9; }
+.video-card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* Over the phone's 3D court, not the centre: the headline sits on the left half of the thumbnail. */
+.video-play { position: absolute; left: 74.2%; top: 47%; width: 5rem; height: 5rem; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; border-radius: 999px; background: var(--accent); color: var(--ink); font-size: 2.5rem; transition: transform .2s ease, background-color .2s; }
+.video-play i { margin-left: .25rem; }
+.video-length { position: absolute; right: 1rem; bottom: 1rem; padding: .125rem .625rem; border-radius: 8px; background: rgba(20,17,16,.82); color: var(--on-ink); font-size: .875rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (hover: hover) { .video-card:hover .video-play { transform: translate(-50%, -50%) scale(1.08); background: var(--accent-hover); } }
+.video-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 639px) { .video-play { width: 3rem; height: 3rem; font-size: 1.5rem; } .video-length { right: .5rem; bottom: .5rem; padding: 0 .5rem; font-size: .75rem; border-radius: 6px; } }
+html.video-open { overflow: hidden; }
+.video-dialog { width: min(64rem, calc(100% - 2rem), calc((100dvh - 10rem) * 16 / 9)); min-width: min(20rem, calc(100% - 2rem)); max-width: none; max-height: calc(100dvh - 2rem); padding: 0; border: 0; border-radius: 20px; background: var(--ink-2); color: var(--on-ink); overflow: hidden; }
+.video-dialog[open] { display: flex; flex-direction: column; animation: video-in .25s ease; }
+.video-dialog::backdrop { background: rgba(0,0,0,.8); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.video-dialog-head { min-height: 4.5rem; padding: 1rem 4.5rem 1rem 1.5rem; display: flex; align-items: center; }
+.video-dialog-title { margin: 0; font-size: 1.125rem; line-height: 1.4; font-weight: 700; }
+.video-dialog-frame { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.video-dialog-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-dialog-close { position: absolute; top: 1rem; right: 1rem; width: 2.5rem; height: 2.5rem; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 999px; background: rgba(255,255,255,.92); color: var(--ink); font-size: 1.25rem; cursor: pointer; transition: background-color .2s; }
+.video-dialog-close:hover { background: #fff; }
+.video-dialog-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@keyframes video-in { from { opacity: 0; transform: translateY(12px) scale(.98); } }
+@media (max-width: 639px) {
+  .video-dialog { width: 100%; min-width: 0; height: 100dvh; max-height: 100dvh; border-radius: 0; }
+  .video-dialog-frame { margin: auto 0; }
+  .video-dialog-head { padding: 1rem 4rem 1rem 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .video-dialog[open] { animation: none; } .video-play { transition: none; } }
 .section-title { max-width: 44rem; margin: 0 auto 3rem; text-align: center; font-size: clamp(1.75rem, 3.6vw, 2.5rem); line-height: 1.3; font-weight: 800; letter-spacing: -.015em; }
 html[lang="ja"] .section-title { letter-spacing: 0; }
 .section-more { margin: 2.5rem 0 0; }

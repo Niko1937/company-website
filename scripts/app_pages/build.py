@@ -16,7 +16,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 51
+CSS_VERSION = 52
 
 
 def read(path):
@@ -256,6 +256,31 @@ class App:
                 f'<div class="carousel-dots">{dots}</div>'
                 f'<button type="button" class="carousel-next" aria-label="{e(c["next"])}"><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button></div></div>')
 
+    def video(self, lang):
+        """The overview video: its thumbnail as a button that opens the player (assets/js/app-video.js), so
+        nothing loads from YouTube until it is pressed. The same dialog as the Solutions demos on the top page."""
+        v = self.text(lang).get('video')
+        if not v:
+            return ''
+        thumb = f'{self.img}/video/overview-{lang}'
+        meta = json.dumps({
+            '@context': 'https://schema.org', '@type': 'VideoObject', 'name': v['name'], 'description': v['description'],
+            'thumbnailUrl': f'{SITE}{thumb}.webp?v={CSS_VERSION}', 'uploadDate': v['uploaded'], 'duration': v['duration'],
+            'embedUrl': f'https://www.youtube.com/embed/{v["youtube"]}', 'inLanguage': lang,
+        }, ensure_ascii=False)
+        length = f'（{v["length"]}）' if lang == 'ja' else f' ({v["length"]})'
+        return f'''<section id="video" class="section section-video">
+<div class="wrap">
+<h2 class="section-title">{ph(v['title'])}</h2>
+<button type="button" class="video-card" data-video="{e(v['youtube'])}" data-video-title="{e(v['name'])}" data-video-close="{e(v['close'])}" aria-label="{e(v['play'])}: {e(v['name'])}{e(length)}">
+<img src="{thumb}.webp?v={CSS_VERSION}" srcset="{thumb}-640.webp?v={CSS_VERSION} 640w, {thumb}.webp?v={CSS_VERSION} 1280w" sizes="(min-width: 1008px) 960px, calc(100vw - 3rem)" alt="" width="1280" height="720" loading="lazy" decoding="async">
+<span class="video-play" aria-hidden="true"><i class="ri-play-fill"></i></span>
+<span class="video-length" lang="en" aria-hidden="true">{e(v['length'])}</span>
+</button>
+<script type="application/ld+json">{meta}</script>
+</div>
+</section>'''
+
     def home(self, lang):
         t = self.text(lang)
         path = self.base
@@ -319,6 +344,7 @@ class App:
 </div>
 </div>
 </section>
+{self.video(lang)}
 <section id="features" class="section section-light">
 <div class="wrap">
 <h2 class="section-title">{ph(t['features']['title'])}</h2>
@@ -367,6 +393,7 @@ class App:
 <script src="/assets/js/app-carousel.js?v={CSS_VERSION}" defer></script>
 <script src="/assets/js/app-audio.js?v={CSS_VERSION}" defer></script>
 <script src="/assets/js/app-swipe.js?v={CSS_VERSION}" defer></script>
+<script src="/assets/js/app-video.js?v={CSS_VERSION}" defer></script>
 </body>
 </html>
 '''

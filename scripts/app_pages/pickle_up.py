@@ -39,6 +39,15 @@ JA = {
         # Beside the phone (decorative: the same numbers as its screen).
         'stats': [('イン率（ドロップ）', '86%'), ('ネットの上の高さ（中央値）', '約15 cm'), ('ミスの内訳', ('ネット', 5), ('アウト', 5))],
     },
+    # The overview video (YouTube, the one on Google Play), between the hero and the features. One way to open it.
+    'video': {
+        'title': '紹介動画',
+        'youtube': 'L5ggYsBDjXY',
+        'name': 'Pickle Up の紹介',
+        'description': 'ピックルボールの試合を撮るだけで分析するアプリ Pickle Up の紹介動画。打球の分析、AIコーチとポジション、ラリーとスコアのコール。',
+        'length': '1:18', 'duration': 'PT1M18S', 'uploaded': '2026-12-23',
+        'play': '動画を再生', 'close': '閉じる',
+    },
     'features': {
         'title': '機能',
         'items': [
@@ -210,6 +219,14 @@ EN = {
         'screen': '3d-all',
         'screenAlt': 'The sample match: the paths of 70 shots drawn on a 3D court, with outs and nets marked with orange ×s',
         'stats': [('In rate (drops)', '86%'), ('Height over the net (median)', 'about 15 cm'), ('Misses', ('Net', 5), ('Out', 5))],
+    },
+    'video': {
+        'title': 'See it in action',
+        'youtube': 'kiaW3RBNYPo',
+        'name': 'Pickle Up overview',
+        'description': 'Pickle Up analyses your pickleball match from a single video: shot analysis, AI coach and position, rallies and score calls.',
+        'length': '1:18', 'duration': 'PT1M18S', 'uploaded': '2026-12-23',
+        'play': 'Play video', 'close': 'Close',
     },
     'features': {
         'title': 'Features',
