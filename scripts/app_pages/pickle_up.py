@@ -66,7 +66,7 @@ JA = {
                 ],
             },
             {
-                'title': 'ラリーとポジションを|図で振り返る',
+                'title': 'ラリーとポジションを|振り返る',
                 'body': 'どのショットで点を取り、どこで失ったか。キッチンラインに出られているか、パートナーとどう並んでいたかまで、図と数字で振り返れます。',
                 'slides': [
                     ('flow', '試合のあとの得点の流れのグラフ。11対8で勝ち、42ラリー・19分'),
@@ -250,7 +250,7 @@ EN = {
                 ],
             },
             {
-                'title': 'Rallies and positions, in diagrams',
+                'title': 'Look back on rallies and positions',
                 'body': 'See which shots won and lost points, whether you got to the kitchen line, and how you and your partner lined up, all as diagrams and numbers.',
                 'slides': [
                     ('flow', 'The score flow after the match: won 11–8, 42 rallies in 19 minutes'),
