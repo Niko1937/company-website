@@ -71,7 +71,7 @@ JA = {
                 'slides': [
                     ('coach', 'AI コーチのアドバイスの例。試合のまとめ、良かった点3つ、改善点'),
                     ('rewatch', '見直したいラリー3本と、おすすめの練習メニュー3つ'),
-                    ('drill', 'ドリル「クロスコート・ディンク」の画面。コートの図とレベル3.0〜4.5の表示'),
+                    ('drill', 'ドリル「3か所に打ち分けるディンク」の画面。相手のキッチンの左・真ん中・右へ順番に打ち分けるコートの図と、レベル3.0〜4.0の表示'),
                     ('practice', '練習タブ。レベルに合わせたおすすめと、ショットごとの練習メニュー'),
                 ],
             },
@@ -243,7 +243,7 @@ EN = {
                 'slides': [
                     ('coach', 'An example of AI coach advice: a match summary, three things that went well, and what to improve'),
                     ('rewatch', 'Three rallies to rewatch, and three suggested drills'),
-                    ('drill', 'The Cross-court dinking drill, with a court diagram and level 3.0–4.5'),
+                    ('drill', "The Three-target dinking drill: a court diagram of dinks to the left, middle and right of your partner's kitchen, level 3.0–4.0"),
                     ('practice', 'The Practice tab, with drills suggested for your level and drills by shot'),
                 ],
             },
