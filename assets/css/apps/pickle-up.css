@@ -202,23 +202,14 @@ a.store:hover { transform: translateY(-1px); }
    not as one of the app's own (orange) controls; the headline keeps the left half of the thumbnail. */
 .video-play { position: absolute; left: 74.2%; top: 47%; width: 5.5rem; height: 5.5rem; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--ink); font-size: 2.75rem; box-shadow: 0 6px 20px rgba(0,0,0,.35); transition: transform .2s ease, left .4s ease, top .4s ease; }
 .video-play i { margin-left: .3rem; }
-/* Under the picture, in words: what pressing does, and how long it takes. */
-.video-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.5rem; border-top: 1px solid var(--line); }
-.video-watch { display: inline-flex; align-items: center; gap: .5rem; font-size: 1.125rem; font-weight: 700; }
-.video-watch i { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 999px; background: var(--accent); color: var(--ink); font-size: 1.125rem; }
-.video-length { color: var(--muted); font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 @media (hover: hover) {
   .video-card:hover .video-play { transform: translate(-50%, -50%) scale(1.08); }
-  .video-card:hover .video-watch { text-decoration: underline; text-underline-offset: 4px; }
-  .video-card:hover .video-watch i { background: var(--accent-hover); }
 }
 .video-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 /* A press shows at once, on a phone too. */
 .video-card:active { transform: scale(.985); }
 @media (max-width: 639px) {
   .video-play { width: 3.5rem; height: 3.5rem; font-size: 1.75rem; }
-  .video-bar { padding: .75rem 1rem; }
-  .video-watch { font-size: 1rem; }
 }
 html.video-open { overflow: hidden; }
 .video-dialog { width: min(64rem, calc(100% - 2rem), calc((100dvh - 10rem) * 16 / 9)); min-width: min(20rem, calc(100% - 2rem)); max-width: none; max-height: calc(100dvh - 2rem); padding: 0; border: 0; border-radius: 20px; background: var(--ink-2); color: var(--on-ink); overflow: hidden; }

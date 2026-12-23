@@ -46,7 +46,7 @@ JA = {
         'name': 'Pickle Up の紹介',
         'description': 'ピックルボールの試合を撮るだけで分析するアプリ Pickle Up の紹介動画。打球の分析、AIコーチとポジション、ラリーとスコアのコール。',
         'length': '1:18', 'duration': 'PT1M18S', 'uploaded': '2026-12-23',
-        'play': '動画を再生', 'watch': '動画を見る', 'close': '閉じる',
+        'play': '動画を再生', 'close': '閉じる',
     },
     'features': {
         'title': '機能',
@@ -228,7 +228,7 @@ EN = {
         'name': 'Pickle Up overview',
         'description': 'Pickle Up analyses your pickleball match from a single video: shot analysis, AI coach and position, rallies and score calls.',
         'length': '1:18', 'duration': 'PT1M18S', 'uploaded': '2026-12-23',
-        'play': 'Play video', 'watch': 'Watch the video', 'close': 'Close',
+        'play': 'Play video', 'close': 'Close',
     },
     'features': {
         'title': 'Features',
