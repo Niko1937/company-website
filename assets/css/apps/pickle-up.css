@@ -193,14 +193,12 @@ a.store:hover { transform: translateY(-1px); }
 .video-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--tint); }
 .video-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 /* The video's first seconds, silent and looping, over the thumbnail while it is on screen: a moving picture says
-   "video" without a hover, which phones don't have. Shown once it really plays (the thumbnail stays till then). */
+   "video" without a hover, which phones don't have. Shown once it really plays; till then the still is its own first frame, so nothing jumps. */
 .video-preview { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .4s ease; }
 .video-preview.is-playing { opacity: 1; }
-/* The preview has the phone in the middle (the thumbnail has it on the right): the mark moves to the centre with it. */
-.video-thumb:has(.video-preview.is-playing) .video-play { left: 50%; top: 50%; }
 /* The usual video play mark (a white disc) over the phone's dark 3D court, so it reads as the video's button and
-   not as one of the app's own (orange) controls; the headline keeps the left half of the thumbnail. */
-.video-play { position: absolute; left: 74.2%; top: 47%; width: 5.5rem; height: 5.5rem; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--ink); font-size: 2.75rem; box-shadow: 0 6px 20px rgba(0,0,0,.35); transition: transform .2s ease, left .4s ease, top .4s ease; }
+   not as one of the app's own (orange) controls. In the middle, on the phone. */
+.video-play { position: absolute; left: 50%; top: 50%; width: 5.5rem; height: 5.5rem; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; border-radius: 999px; background: rgba(255,255,255,.94); color: var(--ink); font-size: 2.75rem; box-shadow: 0 6px 20px rgba(0,0,0,.35); transition: transform .2s ease; }
 .video-play i { margin-left: .3rem; }
 @media (hover: hover) {
   .video-card:hover .video-play { transform: translate(-50%, -50%) scale(1.08); }
