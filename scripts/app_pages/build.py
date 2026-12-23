@@ -126,7 +126,8 @@ class App:
         t = self.text(lang)
         n = t['nav']
         # On the app's own page the menu scrolls within it; elsewhere it leads back to that page's sections.
-        # The support page is not one of them: it is reached from the FAQ's link and the footer.
+        # Only what leads to getting the app (the video, features, how it works, pricing): the privacy and FAQ
+        # sections stay on the page, and the footer links the privacy policy and the support page.
         top = '' if home else f'/{lang}/{self.base}'
         other = OTHER[lang]
         # On the app's own page the bar lies over the dark hero, see-through until the page is scrolled.
@@ -134,11 +135,10 @@ class App:
 <div class="bar">
 <a class="app-brand" href="/{lang}/{self.base}"><img src="{self.img}/icon-128.png" alt="" width="32" height="32"><span lang="en">{self.m.NAME}</span></a>
 <nav class="app-nav" aria-label="{e(n['menu'])}">
+<a href="{top}#video">{e(n['video'])}</a>
 <a href="{top}#features">{e(n['features'])}</a>
 <a href="{top}#how">{e(n['how'])}</a>
 <a href="{top}#pricing">{e(n['pricing'])}</a>
-<a href="{top}#privacy">{e(n['privacy'])}</a>
-<a href="{top}#faq">{e(n['faq'])}</a>
 </nav>
 <div class="app-actions">
 {self.lang_switcher(lang, path, t)}
@@ -148,11 +148,10 @@ class App:
 </div>
 <div id="appMenu" class="app-menu" hidden>
 <nav class="wrap" aria-label="{e(n['menu'])}">
+<a href="{top}#video">{e(n['video'])}</a>
 <a href="{top}#features">{e(n['features'])}</a>
 <a href="{top}#how">{e(n['how'])}</a>
 <a href="{top}#pricing">{e(n['pricing'])}</a>
-<a href="{top}#privacy">{e(n['privacy'])}</a>
-<a href="{top}#faq">{e(n['faq'])}</a>
 <a class="app-menu-download" href="{top}#download">{e(n['download'])}</a>
 </nav>
 </div>
