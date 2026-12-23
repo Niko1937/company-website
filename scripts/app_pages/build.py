@@ -16,7 +16,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 49
+CSS_VERSION = 50
 
 
 def read(path):
@@ -211,7 +211,7 @@ class App:
         w, h = self.m.SCREEN_SIZE
         dh = round(300 * h / w)
         load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
-        return (f'<{tag} class="phone"><img src="{self.img}/screens/{screen}-{lang}.webp" alt="{e(alt)}" '
+        return (f'<{tag} class="phone"><img src="{self.img}/screens/{screen}-{lang}.webp?v={CSS_VERSION}" alt="{e(alt)}" '
                 f'width="300" height="{dh}" {load}></{tag}>')
 
     def faq_figures(self, figs=None):
@@ -445,8 +445,7 @@ class App:
     def privacy(self, lang):
         p = self.text(lang)['privacyPage']
         sections = ''.join(f'<section class="doc-section" id="{sid}"><h2>{e(title)}</h2>{body}</section>' for sid, title, body in p['sections'])
-        inner = f'''<p class="eyebrow" lang="en">{e(p['eyebrow'])}</p>
-<h1>{e(p['h1'])}</h1>
+        inner = f'''<h1>{e(p['h1'])}</h1>
 <p class="updated">{e(p['updated'])}: {e(self.m.UPDATED[lang])}</p>
 <p class="lead">{p['lead']}</p>
 {sections}'''
@@ -456,8 +455,7 @@ class App:
         # The app's terms of use (pickle_up_legal.py), laid out as the privacy policy.
         p = self.text(lang)['termsPage']
         sections = ''.join(f'<section class="doc-section" id="{sid}"><h2>{e(title)}</h2>{body}</section>' for sid, title, body in p['sections'])
-        inner = f'''<p class="eyebrow" lang="en">{e(p['eyebrow'])}</p>
-<h1>{e(p['h1'])}</h1>
+        inner = f'''<h1>{e(p['h1'])}</h1>
 <p class="updated">{e(p['updated'])}: {e(self.m.TERMS_UPDATED[lang])}</p>
 <p class="lead">{p['lead']}</p>
 {sections}'''
@@ -468,8 +466,7 @@ class App:
         # URL), laid out as the privacy policy.
         p = self.text(lang)['deletePage']
         sections = ''.join(f'<section class="doc-section" id="{sid}"><h2>{e(title)}</h2>{body}</section>' for sid, title, body in p['sections'])
-        inner = f'''<p class="eyebrow" lang="en">{e(p['eyebrow'])}</p>
-<h1>{e(p['h1'])}</h1>
+        inner = f'''<h1>{e(p['h1'])}</h1>
 <p class="updated">{e(p['updated'])}: {e(self.m.DELETE_UPDATED[lang])}</p>
 <p class="lead">{p['lead']}</p>
 {sections}'''

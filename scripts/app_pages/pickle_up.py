@@ -35,7 +35,7 @@ JA = {
         'title': ['撮るだけで', '次の試合が変わる'],
         'lead': '失点したショットが分かれば、意識と練習が変わる。撮影動画から自分の得意や苦手を見つけ、次の練習に役立てることができます。',
         'screen': '3d-all',
-        'screenAlt': 'サンプルの試合の画面。70本の打球の軌道を立体のコートに描き、アウトとネットのミスをオレンジの×で表示している',
+        'screenAlt': 'サンプルの試合の画面。70本の打球の軌道を立体のコートに描き、アウトとネットのミスをオレンジの×で表示している。イン率86%',
         # Beside the phone (decorative: the same numbers as its screen).
         'stats': [('イン率（ドロップ）', '86%'), ('ネットの上の高さ（中央値）', '約15 cm'), ('ミスの内訳', ('ネット', 5), ('アウト', 5))],
     },
@@ -43,32 +43,25 @@ JA = {
         'title': '機能',
         'items': [
             {
-                'title': 'スコアはアプリが数えて|自動音声でコール',
-                'body': 'ラリーが終わるたびに、アプリがスコアを音声でコール。数え間違いを気にせず、プレーに集中できます。',
-                # Heard on the page: the call the first screen shows (10-7, match point), in the app's own English voice.
-                'audio': {'src': 'score-call-en.mp3', 'label': 'スコア読み上げの例を聞く'},
-                'slides': [
-                    ('recording', '試合を録画している画面。コート全体と4人が映った映像の上に 10-7 のスコアが出ていて、右上の読み上げはオン'),
-                    ('recording-settings', '録画中に開いた試合の設定。得点方式・何点先取・デュース・ゲーム数を、録画を続けたまま変えられる'),
-                ],
-            },
-            {
                 'title': '打った球を|コート上に描いて分析',
                 'body': '打球の軌道と着地点を、1本ずつコートに描きます。ショットの種類ごとに、得意な球と失点につながる球が数字で分かります。',
                 'slides': [
+                    ('3d-all', '70本の打球の軌道を立体のコートに描いた画面。球種・バウンド・結果で絞り込め、イン率は86%'),
                     ('flat-all', '70本の打球を上から見たコートに描いた画面。アウトとネットのミスがオレンジの×で表示されている'),
-                    ('3d-all', '70本の打球を立体のコートに描いた画面。球種・バウンド・結果で絞り込める'),
                     ('3d-drop', 'ドロップだけを表示した立体の画面。7本のうち6本がネットを越えてキッチンに落ちている'),
                     ('3d-volley', 'ノーバウンドで打った球だけを表示した立体の画面。ネットにかかった3本がオレンジの×で表示され、イン率63%'),
                 ],
             },
             {
-                'title': 'ラリーとポジションも|図で振り返る',
+                'title': 'ラリーとポジションを|図で振り返る',
                 'body': 'どのショットで点を取り、どこで失ったか。キッチンラインに出られているか、パートナーとどう並んでいたかまで、図と数字で振り返れます。',
                 'slides': [
                     ('points', '得点と失点の内訳の画面。サーブ側・レシーブ側の勝ち負けと、決め球ごとの得点と失点の棒グラフ'),
+                    ('outcomes', 'ラリーの決まり方の画面。取ったラリー23本と失ったラリー19本を、ミスと決め球に分けた棒グラフ'),
                     ('landing', '攻め方の画面。相手コートを9つに分け、自分たちの球が落ちた数を色の濃さで表示している'),
+                    ('rallies', 'ラリーごとの分析の画面。各ラリーのスコア・時刻・打数・長さと、勝ち負けの一覧'),
                     ('position', 'ポジションの画面。ラリー中に立っていた場所を色の濃さで表示し、キッチンライン際は54%'),
+                    ('kitchen', 'キッチンラインへの前進の画面。サーブのあとキッチンラインまで出られたラリーの割合は、自分76%・パートナー78%'),
                     ('partner', 'パートナーとの連携の画面。2人の並び方をコートの図で示し、横の間隔の中央値は2.91m'),
                 ],
             },
@@ -76,9 +69,22 @@ JA = {
                 'title': '次に何を練習すべきか、|AI コーチが|データからアドバイス',
                 'body': '試合の数字から、良かったところと次に直すことを AI コーチが提案。あなたのレベルに合うドリルもすぐに見つかります。',
                 'slides': [
-                    ('coach', 'AI コーチのアドバイスの例。試合のまとめと、良かった点3つ（レシーブ・キッチンラインへの前進・ペアの間隔）'),
-                    ('drill', 'ドリル「ボレーの早打ち（ハンドバトル）」の画面。コートの図とレベル3.0〜4.0の表示'),
+                    ('coach', 'AI コーチのアドバイスの例。試合のまとめ、良かった点3つ、改善点'),
+                    ('rewatch', '見直したいラリー3本と、おすすめの練習メニュー3つ'),
+                    ('drill', 'ドリル「クロスコート・ディンク」の画面。コートの図とレベル3.0〜4.5の表示'),
                     ('practice', '練習タブ。レベルに合わせたおすすめと、ショットごとの練習メニュー'),
+                ],
+            },
+            {
+                'title': 'スコアはアプリが数えて|自動音声でコール',
+                'body': 'ラリーが終わるたびに、アプリがスコアを音声でコール。数え間違いを気にせず、プレーに集中できます。',
+                # Heard on the page: the call the first screen shows (10-7, match point), in the app's own English voice.
+                'audio': {'src': 'score-call-en.mp3', 'label': 'スコア読み上げの例を聞く'},
+                'slides': [
+                    ('recording', '試合を録画している画面。コート全体と4人が映った映像の上に 10-7 のスコアが出ていて、上の読み上げはオン'),
+                    ('recording-settings', '録画中に開いた試合の設定。読み上げ・声で点数を直す・形式・何点マッチ・デュース・得点方式を、録画を続けたまま変えられる'),
+                    ('voice-commands', '録画中に使える声の操作。「Correction, 4-2」で点数を直し、「Undo」で1点戻す'),
+                    ('flow', '試合のあとの得点の流れのグラフ。11対8で勝ち、42ラリー・19分'),
                 ],
             },
         ],
@@ -130,8 +136,7 @@ JA = {
     'support': {
         'title': 'サポート | Pickle Up',
         'description': 'Pickle Up の使い方、よくある質問、お問い合わせ。',
-        'eyebrow': 'サポート',
-        'h1': 'Pickle Up のサポート',
+        'h1': 'サポート',
         'lead': legal.SUPPORT_LEAD['ja'],
         'delete': ('アカウントとデータを削除したいときは、', 'アカウントとデータの削除', 'をご覧ください（アプリを削除したあとでも申し込めます）。'),
         'groups': legal.SUPPORT_GROUPS['ja'],
@@ -167,7 +172,6 @@ JA = {
     'privacyPage': {
         'title': 'プライバシーポリシー | Pickle Up',
         'description': 'Pickle Up における情報の取り扱いについて。',
-        'eyebrow': 'Pickle Up',
         'h1': 'プライバシーポリシー',
         'updated': '最終更新日',
         'lead': legal.PRIVACY_LEAD['ja'],
@@ -176,7 +180,6 @@ JA = {
     'termsPage': {
         'title': '利用規約 | Pickle Up',
         'description': 'Pickle Up の利用規約。',
-        'eyebrow': 'Pickle Up',
         'h1': '利用規約',
         'updated': '最終更新日',
         'lead': legal.TERMS_LEAD['ja'],
@@ -185,7 +188,6 @@ JA = {
     'deletePage': {
         'title': 'アカウントの削除 | Pickle Up',
         'description': 'Pickle Up のアカウントとデータを削除する方法。アプリを削除したあとの申し込み方も。',
-        'eyebrow': 'Pickle Up',
         'h1': 'アカウントとデータの削除',
         'updated': '最終更新日',
         'lead': legal.DELETE_LEAD['ja'],
@@ -213,20 +215,11 @@ EN = {
         'title': 'Features',
         'items': [
             {
-                'title': 'It keeps score and calls it out',
-                'body': 'After every rally, the app calls the score out loud. No miscounts. Just play.',
-                'audio': {'src': 'score-call-en.mp3', 'label': 'Hear a score call'},
-                'slides': [
-                    ('recording', 'Recording a match: the whole court and all four players in view, the score 10–7 shown, with the score call switched on'),
-                    ('recording-settings', 'Match settings opened while recording: scoring, points to win, win by 2 and games, changed without stopping'),
-                ],
-            },
-            {
                 'title': 'Every shot you hit, analysed on the court',
                 'body': 'See the path and landing spot of every shot. Filter by shot to find the ones you win with, and the ones that cost you points.',
                 'slides': [
+                    ('3d-all', 'The paths of 70 shots on a 3D court, filtered by shot type, bounce and result, 86% in'),
                     ('flat-all', '70 shots drawn on the court from above, with outs and nets marked with orange ×s'),
-                    ('3d-all', '70 shots drawn on a 3D court, filtered by shot type, bounce and result'),
                     ('3d-drop', 'Drops only, in 3D: 6 of 7 cleared the net and landed in the kitchen'),
                     ('3d-volley', 'Volleys only, in 3D: three shots into the net marked with orange ×s, 63% in'),
                 ],
@@ -236,8 +229,11 @@ EN = {
                 'body': 'See which shots won and lost points, whether you got to the kitchen line, and how you and your partner lined up, all as diagrams and numbers.',
                 'slides': [
                     ('points', 'Points won and lost: wins and losses when serving and receiving, and bars of points won and lost by the shot that ended the rally'),
-                    ('landing', 'Tactics: the opponents\' side split into nine zones, shaded by how many of your team\'s balls landed in each'),
+                    ('outcomes', 'How rallies ended: the 23 rallies won and 19 lost, split into errors and winners'),
+                    ('landing', "Tactics: the opponents' side split into nine zones, shaded by how many of your team's balls landed in each"),
+                    ('rallies', 'Rally by rally: the score, time, shots and length of each rally, and who won it'),
                     ('position', 'Court position: where you stood during rallies, shaded by time, 54% at the kitchen line'),
+                    ('kitchen', 'Getting to the kitchen line after the serve: you 76% of rallies, your partner 78%'),
                     ('partner', 'Partner teamwork: how the two of you lined up on a court diagram, with a median side-to-side gap of 2.91 m'),
                 ],
             },
@@ -245,9 +241,21 @@ EN = {
                 'title': 'An AI coach that reads your numbers and tells you what to practise',
                 'body': 'From your match numbers, the AI coach points out what went well and what to fix, and finds drills for your level.',
                 'slides': [
-                    ('coach', 'An example of AI coach advice: a match summary and three things that went well (returns, getting to the kitchen line, spacing with your partner)'),
-                    ('drill', 'The Volley hands battle drill, with a court diagram and level 3.0–4.0'),
+                    ('coach', 'An example of AI coach advice: a match summary, three things that went well, and what to improve'),
+                    ('rewatch', 'Three rallies to rewatch, and three suggested drills'),
+                    ('drill', 'The Cross-court dinking drill, with a court diagram and level 3.0–4.5'),
                     ('practice', 'The Practice tab, with drills suggested for your level and drills by shot'),
+                ],
+            },
+            {
+                'title': 'It keeps score and calls it out',
+                'body': 'After every rally, the app calls the score out loud. No miscounts. Just play.',
+                'audio': {'src': 'score-call-en.mp3', 'label': 'Hear a score call'},
+                'slides': [
+                    ('recording', 'Recording a match: the whole court and all four players in view, the score 10–7 shown, with the score call switched on'),
+                    ('recording-settings', 'Match settings opened while recording: score call, voice fixes, format, points to win, win by 2 and scoring, changed without stopping'),
+                    ('voice-commands', 'Voice commands while recording: say "Correction, 4-2" to fix the score, or "Undo" to take back the last point'),
+                    ('flow', 'The score flow after the match: won 11–8, 42 rallies in 19 minutes'),
                 ],
             },
         ],
@@ -298,8 +306,7 @@ EN = {
     'support': {
         'title': 'Support | Pickle Up',
         'description': 'How to use Pickle Up, answers to common questions, and how to reach us.',
-        'eyebrow': 'Support',
-        'h1': 'Pickle Up support',
+        'h1': 'Support',
         'lead': legal.SUPPORT_LEAD['en'],
         'delete': ('To delete your account and data, see ', 'Delete your account and data', ' (you can ask even after removing the app).'),
         'groups': legal.SUPPORT_GROUPS['en'],
@@ -335,7 +342,6 @@ EN = {
     'privacyPage': {
         'title': 'Privacy policy | Pickle Up',
         'description': 'How Pickle Up handles your information.',
-        'eyebrow': 'Pickle Up',
         'h1': 'Privacy policy',
         'updated': 'Last updated',
         'lead': legal.PRIVACY_LEAD['en'],
@@ -344,7 +350,6 @@ EN = {
     'termsPage': {
         'title': 'Terms of use | Pickle Up',
         'description': 'The terms of use of Pickle Up.',
-        'eyebrow': 'Pickle Up',
         'h1': 'Terms of use',
         'updated': 'Last updated',
         'lead': legal.TERMS_LEAD['en'],
@@ -353,7 +358,6 @@ EN = {
     'deletePage': {
         'title': 'Delete your account | Pickle Up',
         'description': 'How to delete your Pickle Up account and data, also after removing the app.',
-        'eyebrow': 'Pickle Up',
         'h1': 'Delete your account and data',
         'updated': 'Last updated',
         'lead': legal.DELETE_LEAD['en'],
