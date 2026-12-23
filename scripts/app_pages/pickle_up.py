@@ -24,7 +24,7 @@ CONTACT_TOPICS = ('bug', 'howto', 'plan', 'account', 'idea', 'other')
 
 JA = {
     'lang': 'ja',
-    'title': 'Pickle Up | 撮るだけで次の試合が変わるピックルボールのアプリ',
+    'title': 'Pickle Up | 撮るだけで次の試合が変わる。ピックルボールAIコーチ',
     'description': 'コートの後ろにスマホを置いて試合をすると、スコアを数えて読み上げ、あなたが打った球を1本ずつコートに描きます。ドロップは入っているのにボレーはネット、といった傾向が数字で分かり、AI コーチが次に練習することを教えます。',
     'nav': {'video': '紹介動画', 'features': '機能', 'how': '使い方', 'pricing': '料金', 'privacy': 'プライバシー', 'faq': 'よくある質問', 'support': 'サポート', 'download': 'ダウンロード', 'menu': 'メニュー', 'menuOpen': 'メニューを開く', 'menuClose': 'メニューを閉じる'},
     'langSwitch': '言語を切り替える',
@@ -206,7 +206,7 @@ JA = {
 
 EN = {
     'lang': 'en',
-    'title': 'Pickle Up | Just film your pickleball games, and play better the next one',
+    'title': 'Pickle Up | Just film it, play better next game. Pickleball AI coach',
     'description': 'Prop your phone behind the court and play. Pickle Up keeps and calls the score, draws each of your shots on the court, shows where they go wrong (your drops land, your volleys find the net), and its AI coach tells you what to practise.',
     'nav': {'video': 'Video', 'features': 'Features', 'how': 'How it works', 'pricing': 'Pricing', 'privacy': 'Privacy', 'faq': 'FAQ', 'support': 'Support', 'download': 'Download', 'menu': 'Menu', 'menuOpen': 'Open menu', 'menuClose': 'Close menu'},
     'langSwitch': 'Change language',
