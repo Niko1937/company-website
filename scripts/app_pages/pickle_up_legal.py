@@ -260,7 +260,7 @@ SUPPORT_GROUPS = {
             ('練習を記録できますか？', 'できます。「練習を記録」から、行ったドリルと練習した時間を記録できます。'),
         ]),
         ('アカウントとデータ', [
-            ('機種変更したときは？', '記録と解析の結果は、アカウントにバックアップしています。前のスマホで、設定タブの「アカウントを作成／ログイン」からアカウントを作ってください。新しいスマホで同じアカウントにログインすると、記録が戻ります。動画のファイルは引き継がれないので、残したい動画は写真アプリに保存してください。'),
+            ('機種変更したときは？', '今は、記録と解析の結果を新しいスマホに引き継ぐことはできません。動画のファイルも引き継がれないので、残したい動画は写真アプリに保存してください。'),
             SHARED_FAQ['ja']['videos'],
             ('スマホの容量を空けたい', '設定 › プライバシーとデータ › ストレージの「容量を空ける」で、大きい動画や古い動画をまとめて削除できます。分析のある動画は、動画のファイルだけを消して、分析と記録を残します。'),
             ('動画を削除するには？', '動画の画面から1本ずつ削除できます。分析タブの一覧やフォルダの「選択」で、まとめて削除もできます。分析のある動画は、動画を削除しても分析の結果が残ります。'),
@@ -272,7 +272,7 @@ SUPPORT_GROUPS = {
         ('プランと購入', [
             SHARED_FAQ['ja']['free'],
             ('プレミアムでは何ができますか？', '打球の分析を何本でも見られます。AI コーチは月100回まで使えます。月額と年額から選べます。'),
-            ('購入した内容を、新しいスマホで使うには？', '同じアカウントでログインしてください。設定 › プランの「購入を復元」でも、以前に購入したプランを使えるようにできます。'),
+            ('購入した内容を、新しいスマホで使うには？', '設定 › プランの「購入を復元」で、以前に購入したプランを使えるようにできます。購入に使った Apple アカウントまたは Google アカウントで、ストアにログインしておいてください。'),
             ('解約するには？', '設定 › プランの「サブスクリプションを管理・解約」から、App Store または Google Play で解約できます。アカウントを削除しても、自動では解約されません。'),
         ]),
     ],
@@ -308,7 +308,7 @@ SUPPORT_GROUPS = {
             ('Can I log my practice?', 'Yes. Use Log practice to record the drills you did and for how long.'),
         ]),
         ('Account and data', [
-            ('What happens when I change phones?', 'Your records and analysis results are backed up to your account. On your old phone, create an account with Create account / Sign in in the Settings tab. Sign in with it on your new phone and your records come back. Video files don’t move across, so save the ones you want to keep to your Photos app.'),
+            ('What happens when I change phones?', 'For now, records and analysis results can’t be moved to a new phone. Video files don’t move across either, so save the ones you want to keep to your Photos app.'),
             SHARED_FAQ['en']['videos'],
             ('How do I free up space?', 'Use Free up space in Settings › Privacy and data › Storage to delete large or old videos in one go. Videos with analysis lose only the video file; their analysis and records stay.'),
             ('How do I delete videos?', 'Delete one from its screen, or tap Select in the Insights tab’s list or in a folder to delete several at once. For a video with analysis, the analysis stays after the video is deleted.'),
@@ -320,7 +320,7 @@ SUPPORT_GROUPS = {
         ('Plans and purchases', [
             SHARED_FAQ['en']['free'],
             ('What does Premium add?', 'Shot analysis for every video, and the AI coach up to 100 times a month. Choose monthly or yearly.'),
-            ('How do I use my purchases on a new phone?', 'Sign in with the same account. You can also use Restore purchases in Settings › Plan to bring back a plan you bought before.'),
+            ('How do I use my purchases on a new phone?', 'Use Restore purchases in Settings › Plan to bring back a plan you bought before. Make sure you are signed in to the store with the Apple Account or Google account you bought it with.'),
             ('How do I cancel?', 'Use Manage or cancel subscription in Settings › Plan to cancel in the App Store or Google Play. Deleting your account doesn’t cancel it.'),
         ]),
     ],

@@ -127,7 +127,7 @@ JA = {
         'title': 'プライバシー',
         'items': [
             ('ri-lock-line', '動画は外に出ない', '動画はあなたの端末にしか保存されません。サーバー側で処理するのは、動画から判定された骨格や打球の動きの情報のみです。'),
-            ('ri-user-unfollow-line', 'ログインなしで使える', 'アカウント登録は不要です。機種変更などでデータを引き継ぎたい場合は、アカウントを作成して同期できます。'),
+            ('ri-user-unfollow-line', 'ログインなしで使える', 'アカウント登録は不要です。インストールしてすぐに使えます。'),
             ('ri-eye-off-line', '広告も追跡もなし', '行動を追跡するツールは組み込んでおらず、広告用途などであなたの情報が外に漏れることもありません。'),
         ],
         'link': 'プライバシーポリシーを読む',
@@ -308,7 +308,7 @@ EN = {
         'title': 'Privacy',
         'items': [
             ('ri-lock-line', 'Videos never leave it', 'Videos are saved only on your phone. Our servers only handle the body and ball movement worked out from the video.'),
-            ('ri-user-unfollow-line', 'No sign-up', 'No account needed. To move your data to a new phone, create an account and sync.'),
+            ('ri-user-unfollow-line', 'No sign-up', 'No account needed. Install it and start right away.'),
             ('ri-eye-off-line', 'No ads, no tracking', 'There are no tracking tools in the app, and your information never leaves it for advertising or anything like it.'),
         ],
         'link': 'Read the privacy policy',
