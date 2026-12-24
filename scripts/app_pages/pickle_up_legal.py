@@ -3,7 +3,7 @@
 # them together when the app changes how it handles information.
 
 
-UPDATED = {'ja': '2026年12月21日', 'en': 'December 21, 2026'}
+UPDATED = {'ja': '2026年12月25日', 'en': 'December 25, 2026'}
 
 PRIVACY_LEAD = {
     'ja': 'Quests Bay Pte. Ltd.（以下「当社」）は、スマートフォン向けアプリ「Pickle Up」（以下「本アプリ」）で扱う情報について、以下のとおり定めます。',
@@ -36,9 +36,9 @@ PRIVACY_SECTIONS = {
 <p>試合の録画中は、点数のコールと声の操作（英語の数字、「Correction」「Undo」「Switch sides」「What’s the score?」）を、この端末の中だけで聞き取ります。聞き取った音声や文字は保存も送信もせず、読み取った点数だけを試合の記録に使います。設定でオフにできます。</p>'''),
         ('server', '3. サーバーに送る情報と、その目的', '''<h3>アカウント</h3>
 <p>AI コーチ、購入、記録のバックアップなど、サーバーが必要な機能を初めて使うとき、本アプリが匿名のアカウントを自動で作ります。名前やメールアドレスは要りません。ログインに使う鍵は、端末のキーチェーン（キーストア）にだけ保存します。iPhone では、アプリを削除してもこの鍵が残り、入れ直すと同じアカウントを使います。</p>
-<p>設定 › アカウントの「アカウントを作成／ログイン」から、メールアドレス、Google、Apple、パスキーのいずれかで、いつでも任意にアカウントを作れます。そのとき、メールアドレスなど、ログインに必要な情報を受け取ります。メールアドレスは、確認コードやログインのために使います。</p>
+<p>メールアドレス、Google、Apple、パスキーでのアカウントの作成とログインは、現在は提供していません。提供を始めるときは、この方針を更新してお知らせします。</p>
 <h3>記録のバックアップと引き継ぎ</h3>
-<p>記録と解析の結果をアカウントに保存します。アカウントを作ってログインすれば、新しいスマートフォンにも引き継げます。保存するのは次の情報です。</p>
+<p>記録と解析の結果をアカウントに保存します。保存するのは次の情報です。</p>
 <ul>
 <li>動画の情報（撮影日、長さ、メモ、お気に入り、コートの四隅の位置など）。動画のファイルそのものは送りません</li>
 <li>解析の結果（ラリーの区切り、スコア、打球の位置と高さ、自分として選んだ人）</li>
@@ -66,7 +66,7 @@ PRIVACY_SECTIONS = {
 <tr><th>Amazon Web Services, Inc.</th><td>アカウント、記録のバックアップ、AI コーチの受け付け、利用状況の統計の保存と処理。シンガポール リージョンに保存します。確認コードのメールも AWS から送ります。</td></tr>
 <tr><th>Anthropic, PBC（Amazon Bedrock 経由）</th><td>AI コーチのアドバイスの作成。処理は、シンガポールに限らず、AWS の世界各地のリージョンで行われることがあります。</td></tr>
 <tr><th>RevenueCat, Inc.</th><td>App Store と Google Play での購入の状態の管理</td></tr>
-<tr><th>Apple Inc.・Google LLC</th><td>アプリの配信、購入と支払い、Apple または Google でのログイン（選んだ場合）</td></tr>
+<tr><th>Apple Inc.・Google LLC</th><td>アプリの配信、購入と支払い</td></tr>
 </table></div>
 <p>Apple、Google、RevenueCat が扱う情報は、それぞれのプライバシーポリシーに従って扱われます。</p>'''),
         ('retention', '5. 保存期間', '''<div class="table-wrap"><table>
@@ -97,10 +97,10 @@ PRIVACY_SECTIONS = {
 <li>フォルダ: フォルダを削除するとき、「フォルダだけ削除（動画は残す）」か「フォルダと中の動画を削除」を選べます。</li>
 </ul>
 <h3>アカウント</h3>
-<p>設定 › アカウントの「アカウントを削除」で、アカウントと、サーバーの記録、AI コーチの結果、残りの回数を削除できます。自動で作った匿名のアカウントも、同じように削除できます。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。アプリを削除したあとでも、<a href="../delete-account/">アカウントとデータの削除</a>から申し込めます。</p>
+<p>設定 › プライバシーとデータのいちばん下にある「アカウントを削除」で、自動で作った匿名のアカウントと、サーバーの記録、AI コーチの結果、残りの回数を削除できます。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。アプリを削除したあとでも、<a href="../delete-account/">アカウントとデータの削除</a>から申し込めます。</p>
 <ul>
 <li>サーバーのデータは、削除を受け付けたあと、まもなく削除します。</li>
-<li>解約の傾向などを分析するため、個人を特定できない形にした利用データを2年間保持します。保持するのは、試合と練習の数値、プランと利用回数などです。名前、メモ、入力した文章、メールアドレス、各種の ID は保持しません。同じメールアドレスなどで登録し直しても、新しいアカウントになり、保持したデータとは結び付きません。</li>
+<li>解約の傾向などを分析するため、個人を特定できない形にした利用データを2年間保持します。保持するのは、試合と練習の数値、プランと利用回数などです。名前、メモ、入力した文章、メールアドレス、各種の ID は保持しません。</li>
 <li>アカウントを削除したという記録（アカウントの番号と削除した日時だけ。名前やメールアドレスは含みません）を約400日残します。削除のあとに、ほかの端末からの同期や、解約していない有料プランの更新の知らせが届いても、削除したアカウントにデータが作り直されないようにするためです。</li>
 <li>有料プランは自動では解約されません。App Store または Google Play で解約してください。</li>
 <li>RevenueCat にある購入の記録の削除を希望する場合は、お問い合わせください。</li>
@@ -131,9 +131,9 @@ PRIVACY_SECTIONS = {
 <p>While a match is being recorded, score calls and voice commands (English numbers, “Correction”, “Undo”, “Switch sides” and “What’s the score?”) are recognised on this phone only. The audio and the words heard are never stored or sent anywhere; only the score read from them is used in the match record. You can turn this off in settings.</p>'''),
         ('server', '3. What we send, and why', '''<h3>Your account</h3>
 <p>The first time you use a feature that needs our servers, such as the AI coach, a purchase or backing up your records, the app quietly creates an anonymous account. No name or email address is needed. The key used to sign in is kept only in your phone’s keychain (keystore). On iPhone, the key stays even if you delete the app, so reinstalling picks up the same account.</p>
-<p>You can create a full account at any time, if you wish, with email, Google, Apple or a passkey: go to Settings › Account › Create account / Sign in. We then receive what is needed to sign you in, such as your email address. We use your email address for verification codes and signing in.</p>
+<p>Creating an account or signing in with email, Google, Apple or a passkey is not offered at the moment. If we start offering it, we will update this policy and let you know.</p>
 <h3>Backing up your records</h3>
-<p>Your records and analysis results are saved to your account. Create an account and sign in, and they move to a new phone with you. We save:</p>
+<p>Your records and analysis results are saved to your account. We save:</p>
 <ul>
 <li>Video details (date, length, notes, favourites, court corner positions and so on). The video files themselves are never sent</li>
 <li>Analysis results (rallies, the score, shot positions and heights, and which player is you)</li>
@@ -161,7 +161,7 @@ PRIVACY_SECTIONS = {
 <tr><th>Amazon Web Services, Inc.</th><td>Accounts, record backups, AI coach requests, and storing and processing usage statistics. Data is kept in the Singapore region. Verification emails are also sent through AWS.</td></tr>
 <tr><th>Anthropic, PBC (through Amazon Bedrock)</th><td>Writing AI coach advice. Processing may take place in any AWS region worldwide, not only Singapore.</td></tr>
 <tr><th>RevenueCat, Inc.</th><td>Managing purchases made on the App Store and Google Play</td></tr>
-<tr><th>Apple Inc. and Google LLC</th><td>Distributing the app, purchases and payment, and signing in with Apple or Google (if you choose to)</td></tr>
+<tr><th>Apple Inc. and Google LLC</th><td>Distributing the app, purchases and payment</td></tr>
 </table></div>
 <p>Information handled by Apple, Google and RevenueCat is subject to their own privacy policies.</p>'''),
         ('retention', '5. How long we keep it', '''<div class="table-wrap"><table>
@@ -192,10 +192,10 @@ PRIVACY_SECTIONS = {
 <li>Folders: when you delete a folder, choose Delete folder only (keep videos), or delete the folder and the videos in it.</li>
 </ul>
 <h3>Your account</h3>
-<p>Delete account, in Settings › Account, deletes your account with its records, AI coach results and remaining sessions on our servers. The anonymous account the app created for you can be deleted the same way. This account’s videos, records and settings on this phone are deleted too. After removing the app, you can still ask us through <a href="../delete-account/">Delete your account and data</a>.</p>
+<p>Delete account, at the bottom of Settings › Privacy and data, deletes the anonymous account the app created for you, with its records, AI coach results and remaining sessions on our servers. This account’s videos, records and settings on this phone are deleted too. After removing the app, you can still ask us through <a href="../delete-account/">Delete your account and data</a>.</p>
 <ul>
 <li>Your data on our servers is deleted shortly after we receive the request.</li>
-<li>To understand why people stop using the app, we keep usage data that can’t be traced to you for 2 years: match and practice figures, plan and usage counts and so on. We don’t keep names, notes, anything you typed, email addresses or IDs. If you sign up again, even with the same email address, you get a new account that isn’t linked to this data.</li>
+<li>To understand why people stop using the app, we keep usage data that can’t be traced to you for 2 years: match and practice figures, plan and usage counts and so on. We don’t keep names, notes, anything you typed, email addresses or IDs.</li>
 <li>We keep a record that the account was deleted (only its number and the time of deletion, with no name or email address) for about 400 days. This stops data from being created again for the deleted account if a sync from another phone, or a renewal notice for a paid plan that wasn’t cancelled, arrives after the deletion.</li>
 <li>A paid plan is not cancelled automatically. Cancel it in the App Store or Google Play.</li>
 <li>To have your purchase records deleted from RevenueCat, please contact us.</li>
@@ -265,7 +265,7 @@ SUPPORT_GROUPS = {
             ('スマホの容量を空けたい', '設定 › プライバシーとデータ › ストレージの「容量を空ける」で、大きい動画や古い動画をまとめて削除できます。分析のある動画は、動画のファイルだけを消して、分析と記録を残します。'),
             ('動画を削除するには？', '動画の画面から1本ずつ削除できます。分析タブの一覧やフォルダの「選択」で、まとめて削除もできます。分析のある動画は、動画を削除しても分析の結果が残ります。'),
             ('フォルダを削除すると、中の動画も消えますか？', '選べます。「フォルダだけ削除（動画は残す）」なら、中の動画は残ります。「フォルダと中の動画を削除」なら、動画も削除します。'),
-            ('アカウントを削除するには？', '設定 › アカウントの「アカウントを削除」を使ってください（アカウントを作っていないときは、設定 › プライバシーとデータのいちばん下にあります）。サーバーの記録も削除します。アプリを削除したあとでも、このページの上にある「アカウントとデータの削除」のページから申し込めます。有料プランは自動では解約されないので、App Store または Google Play で解約してください。'),
+            ('アカウントを削除するには？', '設定 › プライバシーとデータのいちばん下にある「アカウントを削除」を使ってください。サーバーの記録も削除します。アプリを削除したあとでも、このページの上にある「アカウントとデータの削除」のページから申し込めます。有料プランは自動では解約されないので、App Store または Google Play で解約してください。'),
             ('使い方の統計を止めたい', '設定 › プライバシーとデータの「使い方の統計を送る」をオフにしてください。送るのは、機能ごとの1日の利用回数などの匿名の数だけです。個人を特定できる情報は送りません。'),
             ('共有する動画の顔をぼかせますか？', 'はい。共有するときは、ほかの人の顔に自動でぼかしが入ります。自分の顔もぼかしたいときは、設定 › プライバシーとデータの「自分の顔もぼかす」をオンにしてください。小さく映った人など、ぼかされないことがあるので、共有の前にご確認ください。'),
         ]),
@@ -313,7 +313,7 @@ SUPPORT_GROUPS = {
             ('How do I free up space?', 'Use Free up space in Settings › Privacy and data › Storage to delete large or old videos in one go. Videos with analysis lose only the video file; their analysis and records stay.'),
             ('How do I delete videos?', 'Delete one from its screen, or tap Select in the Insights tab’s list or in a folder to delete several at once. For a video with analysis, the analysis stays after the video is deleted.'),
             ('Does deleting a folder delete its videos?', 'You choose. Delete folder only (keep videos) leaves the videos. Deleting the folder and its videos removes them too.'),
-            ('How do I delete my account?', 'Use Delete account in Settings › Account (if you haven’t created an account, it is at the bottom of Settings › Privacy and data). Your records on our servers are deleted too. After removing the app, you can still ask us through “Delete your account and data” at the top of this page. A paid plan isn’t cancelled automatically, so cancel it in the App Store or Google Play.'),
+            ('How do I delete my account?', 'Use Delete account at the bottom of Settings › Privacy and data. Your records on our servers are deleted too. After removing the app, you can still ask us through “Delete your account and data” at the top of this page. A paid plan isn’t cancelled automatically, so cancel it in the App Store or Google Play.'),
             ('How do I stop usage statistics?', 'Turn off Send usage statistics in Settings › Privacy and data. Only anonymous counts are sent, such as how many times a day each feature is used. Nothing that identifies you is sent.'),
             ('Can I blur faces in videos I share?', 'Yes. When you share, other people’s faces are blurred automatically. To blur your own face too, turn on Blur my face too in Settings › Privacy and data. Some faces, such as people far away, may not be blurred, so please check before you share.'),
         ]),
@@ -330,7 +330,7 @@ SUPPORT_GROUPS = {
 # The app's terms of use (2026-11-28 draft, to be reviewed before publishing). The website's own /terms/
 # covers the website; these cover the app, including what Apple asks of an app's own licence agreement
 # (Apple's "minimum terms": the store, support, warranty, claims, third parties, Apple as a beneficiary).
-TERMS_UPDATED = {'ja': '2026年11月28日', 'en': 'November 28, 2026'}
+TERMS_UPDATED = {'ja': '2026年12月25日', 'en': 'December 25, 2026'}
 
 TERMS_LEAD = {
     'ja': 'この利用規約（以下「本規約」）は、Quests Bay Pte. Ltd.（以下「当社」）が提供するスマートフォン向けアプリ「Pickle Up」（以下「本アプリ」）の利用条件を定めるものです。本アプリを利用するには、本規約と<a href="../privacy/">プライバシーポリシー</a>に同意していただく必要があります。',
@@ -344,8 +344,8 @@ TERMS_SECTIONS = {
         ('service', '2. 本アプリの内容', '''<p>本アプリは、ピックルボールの試合や練習を撮った動画から、スコアの自動カウントと読み上げ、ラリーの区切り、打球の分析などを行い、AI コーチの助言を表示するアプリです。</p>
 <p>撮った動画はお使いのスマートフォンの中だけに保存し、解析もスマートフォンの中で行います。情報の取り扱いは<a href="../privacy/">プライバシーポリシー</a>に定めます。</p>'''),
         ('license', '3. 利用の許諾', '''<p>当社は、本規約に従うことを条件に、ご自身が所有または管理するスマートフォンで、個人的かつ非商用の目的で本アプリを利用する、譲渡できない非独占的な権利を許諾します。ただし、コーチが受講者の動画を解析するなど、本アプリの機能の範囲での利用はこの限りではありません。</p>'''),
-        ('account', '4. アカウント', '''<p>AI コーチ、購入、記録のバックアップなどを初めて使うとき、本アプリが匿名のアカウントを自動で作ります。メールアドレスなどで任意にアカウントを作ることもできます。</p>
-<p>アカウントとログインの手段は、ご自身の責任で管理してください。アカウントは、設定 › アカウントの「アカウントを削除」からいつでも削除できます。削除すると、アカウントに保存した記録は元に戻せません。</p>'''),
+        ('account', '4. アカウント', '''<p>AI コーチ、購入、記録のバックアップなどを初めて使うとき、本アプリが匿名のアカウントを自動で作ります。</p>
+<p>アカウントとログインの手段は、ご自身の責任で管理してください。アカウントは、設定 › プライバシーとデータの「アカウントを削除」からいつでも削除できます。削除すると、アカウントに保存した記録は元に戻せません。</p>'''),
         ('premium', '5. 有料プラン（Pickle Up プレミアム）', '''<ul>
 <li>有料プランは、App Store または Google Play のアプリ内課金（自動更新のサブスクリプション）として、各ストアを通じて購入します。代金はストアのアカウントに請求されます。</li>
 <li>料金と期間（月額・年額）は、購入の画面に表示します。</li>
@@ -392,8 +392,8 @@ TERMS_SECTIONS = {
         ('service', '2. What the app does', '''<p>The app keeps and calls the score, cuts your pickleball games and practice into rallies, analyses your shots from the videos you film, and shows advice from an AI coach.</p>
 <p>Your videos are stored only on your phone, and they are analysed on your phone. How we handle information is set out in the <a href="../privacy/">privacy policy</a>.</p>'''),
         ('license', '3. Your licence to use the app', '''<p>Subject to these terms, we grant you a non-transferable, non-exclusive right to use the app on phones you own or control, for personal, non-commercial purposes. Using the app’s features as intended, such as a coach analysing a student’s videos, is allowed.</p>'''),
-        ('account', '4. Your account', '''<p>When you first use a feature that needs our servers (the AI coach, purchases, backing up your records), the app creates an anonymous account for you. You can also create an account with your email address or another sign-in method.</p>
-<p>You are responsible for keeping your account and sign-in methods safe. You can delete your account at any time from Settings › Account › Delete account. Records saved to a deleted account cannot be recovered.</p>'''),
+        ('account', '4. Your account', '''<p>When you first use a feature that needs our servers (the AI coach, purchases, backing up your records), the app creates an anonymous account for you.</p>
+<p>You are responsible for keeping your account and sign-in methods safe. You can delete your account at any time from Delete account in Settings › Privacy and data. Records saved to a deleted account cannot be recovered.</p>'''),
         ('premium', '5. Paid plan (Pickle Up Premium)', '''<ul>
 <li>The paid plan is an auto-renewing subscription bought in the app through the App Store or Google Play, and charged to your store account.</li>
 <li>The price and period (monthly or yearly) are shown on the purchase screen.</li>
@@ -437,27 +437,22 @@ TERMS_SECTIONS = {
 
 # Deleting the account and its data, also from outside the app (Google Play's account deletion URL: the
 # web page where people can ask for their account and data to be deleted, even after removing the app).
-DELETE_UPDATED = {'ja': '2026年11月28日', 'en': 'November 28, 2026'}
+DELETE_UPDATED = {'ja': '2026年12月25日', 'en': 'December 25, 2026'}
 
 DELETE_LEAD = {
-    'ja': 'Pickle Up（提供: Quests Bay Pte. Ltd.）のアカウントと、そのデータを削除する方法です。アプリから削除できるほか、アプリを削除したあとでも、このページから削除をお申し込みいただけます。',
-    'en': 'How to delete your Pickle Up account (by Quests Bay Pte. Ltd.) and its data. You can delete it in the app, or ask us here, even after you have removed the app.',
+    'ja': 'Pickle Up（提供: Quests Bay Pte. Ltd.）のアカウントと、そのデータを削除する方法です。アプリから削除できます。',
+    'en': 'How to delete your Pickle Up account (by Quests Bay Pte. Ltd.) and its data. You can delete it in the app.',
 }
 
 DELETE_SECTIONS = {
     'ja': [
         ('in-app', '1. アプリから削除する（すぐに削除されます）', '''<ol>
-<li>Pickle Up を開き、設定 › アカウントを開きます。</li>
-<li>「アカウントを削除」を選び、確認の画面で削除します。</li>
+<li>Pickle Up を開き、設定 › プライバシーとデータを開きます。</li>
+<li>いちばん下の「アカウントを削除」を選び、確認の画面で削除します。</li>
 </ol>
-<p>アカウントと、サーバーに保存した記録・AI コーチの結果・残りの回数を削除します。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。ログインせずに使っていた場合（アプリが自動で作った匿名のアカウント）も、同じ手順で削除できます。</p>'''),
-        ('request', '2. アプリを削除したあとに申し込む', '''<p>アプリを削除してしまった場合や、アプリを開けない場合は、<a href="../support/#contact">サポートページのお問い合わせフォーム</a>で「アカウントとデータ」を選び、「アカウントの削除を希望」と書いてお送りください。ご本人の確認のため、次のどれかを書いてください。</p>
-<ul>
-<li>アカウントに登録したメールアドレス</li>
-<li>Apple または Google でログインしていた場合は、その Apple ID または Google アカウントのメールアドレス</li>
-</ul>
-<p>確認ができ次第、通常 30 日以内に削除し、メールでお知らせします。</p>
-<p>ログインせずに使っていた場合（匿名のアカウント）は、どなたのアカウントかを確かめる手段がないため、このページからは削除できません。アプリを入れ直してもそのアカウントには戻れません。匿名のアカウントのデータは、名前やメールアドレスを含みません。動画のファイルはサーバーに送っていません。</p>'''),
+<p>アカウントと、サーバーに保存した記録・AI コーチの結果・残りの回数を削除します。この端末に入っていた、そのアカウントの動画・記録・設定も削除します。「アカウントを削除」が出ていないときは、サーバーにアカウントがまだ作られていません。</p>'''),
+        ('request', '2. アプリを削除したあとに申し込む', '''<p>アプリを削除してしまった場合や、アプリを開けない場合は、<a href="../support/#contact">サポートページのお問い合わせフォーム</a>で「アカウントとデータ」を選んでご相談ください。</p>
+<p>Pickle Up のアカウントは、名前やメールアドレスを持たない匿名のアカウントです。そのため、どなたのアカウントかを確かめられず、お申し込みだけでは削除できないことがあります。iPhone では、アプリを入れ直すと同じアカウントに戻るので、上の手順でアプリから削除できます。動画のファイルはサーバーに送っていません。</p>'''),
         ('what', '3. 削除されるデータと、残るデータ', '''<div class="table-wrap"><table>
 <tr><th>すぐに削除するもの</th><td>アカウント、記録のバックアップ（動画の情報、解析の結果、試合と練習の記録など）、プロフィール、AI コーチの答え、AI コーチの利用回数、プランの状態</td></tr>
 <tr><th>一定の期間だけ残るもの</th><td>
@@ -472,17 +467,12 @@ DELETE_SECTIONS = {
     ],
     'en': [
         ('in-app', '1. Delete it in the app (deleted at once)', '''<ol>
-<li>Open Pickle Up and go to Settings › Account.</li>
-<li>Choose Delete account and confirm.</li>
+<li>Open Pickle Up and go to Settings › Privacy and data.</li>
+<li>Choose Delete account at the bottom and confirm.</li>
 </ol>
-<p>This deletes your account and the records, AI coach results and remaining sessions on our servers, and this account’s videos, records and settings on the phone. If you used the app without signing in (the anonymous account the app made for you), you can delete it the same way.</p>'''),
-        ('request', '2. Ask us after removing the app', '''<p>If you have removed the app or can’t open it, use the <a href="../support/#contact">contact form on the support page</a>, choose “Account and data” and ask for your account to be deleted. So that we can check it’s you, include one of these:</p>
-<ul>
-<li>the email address of your account</li>
-<li>if you signed in with Apple or Google, the email address of that Apple ID or Google account</li>
-</ul>
-<p>Once we have checked, we delete it, usually within 30 days, and let you know by email.</p>
-<p>If you used the app without signing in (an anonymous account), we have no way to tell whose account it is, so it can’t be deleted from this page, and reinstalling the app doesn’t bring you back to it. Anonymous accounts hold no name or email address, and video files are never sent to our servers.</p>'''),
+<p>This deletes your account and the records, AI coach results and remaining sessions on our servers, and this account’s videos, records and settings on the phone. If Delete account isn’t shown, no account has been created on our servers yet.</p>'''),
+        ('request', '2. Ask us after removing the app', '''<p>If you have removed the app or can’t open it, contact us with the <a href="../support/#contact">contact form on the support page</a> and choose “Account and data”.</p>
+<p>Pickle Up accounts are anonymous and hold no name or email address, so we may not be able to tell whose account it is or delete it from a request alone. On iPhone, reinstalling the app brings you back to the same account, so you can delete it in the app as above. Video files are never sent to our servers.</p>'''),
         ('what', '3. What is deleted and what is kept', '''<div class="table-wrap"><table>
 <tr><th>Deleted at once</th><td>Your account, record backups (video details, analysis results, match and practice records and so on), profile, AI coach answers, AI coach usage and plan status</td></tr>
 <tr><th>Kept for a while</th><td>
