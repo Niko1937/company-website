@@ -51,8 +51,8 @@ window.SITE_CONFIG = {
       image: { en: "/images/apps/pickle-up/card-en.webp", ja: "/images/apps/pickle-up/card-ja.webp" },
       title: "Pickle Up",
       description: {
-        en: "Just film your games, and play better the next one. Your video shows which shots are your strengths and weak spots, so you know what to practise next.",
-        ja: "撮るだけで次の試合が変わる。撮影動画から自分のショットの得意と苦手を分析し、次の練習に役立てることができます。",
+        en: "Film your pickleball games and play better next time. Find your strong and weak shots and what to practise.",
+        ja: "撮るだけで次の試合が変わる。ピックルボールの試合動画から得意と苦手なショットを見つけ、次の練習につなげます。",
       },
       // リリース後に各ストアの URL を入れると、バッジからストアへ飛べる（scripts/app_pages/pickle_up.py の STORES も同じ URL に）
       stores: { appStore: null, googlePlay: null },
