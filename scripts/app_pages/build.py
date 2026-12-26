@@ -615,9 +615,9 @@ def redirect_page(path):
 # ------------------------------------------------------------------------------------------- the apps' list
 
 APPS_LIST = {
-    'ja': {'title': 'アプリ | Quests', 'description': 'Quests が開発・運営しているアプリ。', 'eyebrow': 'アプリ', 'h1': 'Quests のアプリ',
+    'ja': {'title': 'アプリ一覧 | Quests', 'description': 'Quests が開発・運営しているアプリ。', 'h1': 'アプリ一覧',
            'lead': 'Quests が開発・運営しているスマートフォン向けアプリです。'},
-    'en': {'title': 'Apps | Quests', 'description': 'Apps built and run by Quests.', 'eyebrow': 'Apps', 'h1': 'Apps by Quests',
+    'en': {'title': 'Apps | Quests', 'description': 'Apps built and run by Quests.', 'h1': 'Apps',
            'lead': 'Smartphone apps built and run by Quests.'},
 }
 
@@ -670,7 +670,6 @@ def apps_list(lang, apps):
 <body>
 {header}
 <main>
-<p class="eyebrow">{e(t['eyebrow'])}</p>
 <h1>{e(t['h1'])}</h1>
 <p class="lead">{e(t['lead'])}</p>
 <ul class="apps">{cards}</ul>
