@@ -89,7 +89,7 @@ class App:
     def text(self, lang):
         return self.m.JA if lang == 'ja' else self.m.EN
 
-    def head(self, lang, path, title, description, og=True):
+    def head(self, lang, path, title, description, og=True, banner=False):
         t = self.text(lang)
         meta = [
             '<!DOCTYPE html>', f'<html lang="{lang}">', '<head>', '<meta charset="UTF-8">',
@@ -109,6 +109,10 @@ class App:
                 '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">',
                 '<meta name="twitter:card" content="summary_large_image">',
             ]
+        # Safari on iPhone shows Apple's Smart App Banner (get / open the app) on the app's own page once it is out.
+        app_id = re.search(r'/id(\d+)', self.m.STORES['appStore'] or '')
+        if banner and app_id:
+            meta.append(f'<meta name="apple-itunes-app" content="app-id={app_id.group(1)}">')
         meta += [FONTS, f'<link rel="stylesheet" href="/assets/css/apps/{self.slug}.css?v={CSS_VERSION}">', '</head>']
         return '\n'.join(meta)
 
@@ -408,7 +412,7 @@ class App:
 </body>
 </html>
 '''
-        return self.head(lang, path, t['title'], t['description']) + '\n' + body
+        return self.head(lang, path, t['title'], t['description'], banner=True) + '\n' + body
 
     def document(self, lang, sub, page, inner):
         path = self.base + sub
