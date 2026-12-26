@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pickle_up
 
 SITE = 'https://quests.it.com'
+COMPANY = re.search(r'companyName:\s*"([^"]+)"', open(os.path.join(os.path.dirname(__file__), '..', '..', 'assets', 'js', 'site-config.js'), encoding='utf-8').read()).group(1)
 LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
@@ -54,9 +55,10 @@ def remember_lang(lang):
 
 def alternates(path):
     # path: the page's path without the language, e.g. 'apps/pickle-up/support/'.
-    return '\n'.join([f'<link rel="canonical" href="/{{lang}}/{path}">'] + [
-        f'<link rel="alternate" hreflang="{l}" href="/{l}/{path}">' for l in ('en', 'ja')
-    ] + [f'<link rel="alternate" hreflang="x-default" href="/en/{path}">'])
+    # Full URLs, as search engines ask for canonical and hreflang links.
+    return '\n'.join([f'<link rel="canonical" href="{SITE}/{{lang}}/{path}">'] + [
+        f'<link rel="alternate" hreflang="{l}" href="{SITE}/{l}/{path}">' for l in ('en', 'ja')
+    ] + [f'<link rel="alternate" hreflang="x-default" href="{SITE}/en/{path}">'])
 
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
@@ -113,8 +115,29 @@ class App:
         app_id = re.search(r'/id(\d+)', self.m.STORES['appStore'] or '')
         if banner and app_id:
             meta.append(f'<meta name="apple-itunes-app" content="app-id={app_id.group(1)}">')
+        if banner:
+            meta.append(f'<script type="application/ld+json">{self.app_data(lang, path, description)}</script>')
         meta += [FONTS, f'<link rel="stylesheet" href="/assets/css/apps/{self.slug}.css?v={CSS_VERSION}">', '</head>']
         return '\n'.join(meta)
+
+    def app_data(self, lang, path, description):
+        """The app for search engines and AI answers (schema.org MobileApplication): what it is, which phones,
+        free to get, where to get it, and who makes it. Stores are listed once the app is out there."""
+        stores = [u for u in self.m.STORES.values() if u]
+        systems = [os for os, s in (('iOS', 'appStore'), ('Android', 'googlePlay')) if self.m.STORES[s]]
+        data = {
+            '@context': 'https://schema.org', '@type': 'MobileApplication', 'name': self.m.NAME,
+            'description': description, 'url': f'{SITE}/{lang}/{path}', 'image': f'{SITE}{self.img}/icon-512.png',
+            'applicationCategory': 'SportsApplication', 'inLanguage': ['ja', 'en'],
+            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'JPY' if lang == 'ja' else 'USD'},
+            'publisher': {'@type': 'Organization', 'name': COMPANY, 'url': SITE, 'logo': f'{SITE}/images/brand/icon-512.png'},
+        }
+        if systems:
+            data['operatingSystem'] = ', '.join(systems)
+        if stores:
+            data['installUrl'] = stores[0] if len(stores) == 1 else stores
+            data['sameAs'] = stores
+        return json.dumps(data, ensure_ascii=False)
 
     def badges(self, lang, where):
         t = self.text(lang)

@@ -262,12 +262,18 @@ Quests が出すアプリのページ。URL は言語を先頭に付ける（サ
 - 文面・ストアのリンクは `scripts/app_pages/<アプリ>.py`、見た目は `assets/css/apps/<アプリ>.css`、画像は `images/apps/<アプリ>/`（アイコン、言語ごとの画面 `screens/<名前>-<ja|en>.webp`、リンクのプレビュー `og-<ja|en>.png`、Solutions のカード `card-<ja|en>.webp`、紹介動画の止まった絵 `video/start-<ja|en>.webp` と幅 640 の `-640.webp`（下の音なしの動画の最初の1コマ。動き出しても絵が飛ばない）、検索向けのサムネイル `video/overview-<ja|en>.webp`（YouTube のサムネイルと同じ。ページには出さない））。画面は 900×2000 の webp。時刻・電池の帯と画面上部の見出しは入れず、スクロールした画面をつなげた縦長の画像から、カードの上端の少し上で切り出す（上の余白と、見切れた情報を出さないため。iPhone・Android のどちらかの表示にも寄せない）。ただし、カードの下の方の分析を見せる画面（`drop-stats`・`out-stats`）は、カードの下端に合わせて切り出し、上のコートが見切れてもよい。見出しの `|` は日本語で改行してよい区切り、`||` は必ず改行する位置。画像を差し替えたら `build.py` の `CSS_VERSION` を上げる（画像の URL に版が付き、古い画像が残らない）。ストアのバッジは `images/apps/badges/`（Apple・Google の公式の画像。加工しない）。
 - 直したら、リポジトリのルートで次を実行し、生成された HTML もコミットする。一覧ページは法務ページのヘッダー・フッターを使うため、法務ページの後に作る。
   ```bash
-  python3 scripts/legal_pages/build.py . && python3 scripts/app_pages/build.py . && python3 scripts/check_lang_links.py
+  python3 scripts/legal_pages/build.py . && python3 scripts/app_pages/build.py . && python3 scripts/check_lang_links.py && python3 scripts/sitemap.py .
   ```
 - ストアに公開したら、`<アプリ>.py` の `STORES` に URL を入れて作り直す（それまではバッジをリンクなしで表示し、「近日公開」と添える）。トップページの Solutions のカードにも同じ URL を入れる（`site-config.js` の `stores`。前述「アプリのカード」）。
 - アプリの URL の名前（`pickle-up` など）は、ストアに登録するので後から変えない。
 - 紹介動画は `<アプリ>.py` の `video`（YouTube の ID・題・長さ・公開日）で、ヒーローのすぐ下に出す。サムネイルを押すと、トップページの Solutions と同じダイアログで再生する（`assets/js/app-video.js`）。押すまで YouTube は読み込まない。サムネイルの上では、動画の冒頭の数秒を音なしでくり返し流す（`videos/apps/<アプリ>/preview-<ja|en>.mp4`、1280×720・音なし。画面に入ったときだけ再生し、視差効果を減らす設定では流さない）。`video` がないアプリでは欄を出さない。
 - 新しいアプリは、`<アプリ>.py` と CSS を足し、`build.py` の `main()` の `apps` に加える。
+
+### 検索エンジン向け
+
+- `sitemap.xml` と `robots.txt` は `scripts/sitemap.py` が作る（日本語と英語のページの組を、互いを指す形で載せる。言語なしの振り分けのページは載せない）。ページを足したり直したりしたら、上のコマンドの最後で作り直してコミットする。
+- 各ページの `canonical` と `hreflang` は `https://quests.it.com/...` の完全な URL で書く。
+- 構造化データ（JSON-LD）：トップページに会社（`Organization`）、アプリのページにアプリ（`MobileApplication`。ストアの URL を入れると、対応する OS と入手先が自動で入る）と紹介動画（`VideoObject`）。
 
 ### 表示言語の維持
 

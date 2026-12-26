@@ -16,6 +16,7 @@ def read(path):
         return f.read()
 
 
+SITE = 'https://quests.it.com'  # full URLs for canonical and hreflang
 COMPANY = re.search(r'companyName:\s*"([^"]+)"', read('assets/js/site-config.js')).group(1)
 HOME = read('en/index.html')
 # Same script versions as the home page, so the Solutions menu item hides itself the same way (no demos, no item).
@@ -327,10 +328,10 @@ try {{ localStorage.setItem('preferredLang', '{lang}'); }} catch (_) {{}}
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/images/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="canonical" href="/{lang}/{kind}/">
-<link rel="alternate" hreflang="en" href="/en/{kind}/">
-<link rel="alternate" hreflang="ja" href="/ja/{kind}/">
-<link rel="alternate" hreflang="x-default" href="/en/{kind}/">
+<link rel="canonical" href="{SITE}/{lang}/{kind}/">
+<link rel="alternate" hreflang="en" href="{SITE}/en/{kind}/">
+<link rel="alternate" hreflang="ja" href="{SITE}/ja/{kind}/">
+<link rel="alternate" hreflang="x-default" href="{SITE}/en/{kind}/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
