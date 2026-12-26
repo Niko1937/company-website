@@ -7,7 +7,7 @@ SLUG = 'pickle-up'
 NAME = 'Pickle Up'
 STORES = {
     # e.g. 'https://apps.apple.com/app/id0000000000'
-    'appStore': None,
+    'appStore': 'https://apps.apple.com/app/id6840292086',
     # 'https://play.google.com/store/apps/details?id=com.it.quests.pickleup'
     'googlePlay': None,
 }
@@ -29,6 +29,7 @@ JA = {
     'nav': {'video': '紹介動画', 'features': '機能', 'how': '使い方', 'pricing': '料金', 'privacy': 'プライバシー', 'faq': 'よくある質問', 'support': 'サポート', 'download': 'ダウンロード', 'menu': 'メニュー', 'menuOpen': 'メニューを開く', 'menuClose': 'メニューを閉じる'},
     'langSwitch': '言語を切り替える',
     'soon': '近日公開',
+    'soonOne': {'appStore': 'iPhone 版は近日公開', 'googlePlay': 'Android 版は近日公開'},
     'storeAlt': {'appStore': 'App Store からダウンロード', 'googlePlay': 'Google Play で手に入れよう'},
     'carousel': {'prev': '前の画面', 'next': '次の画面', 'slide': '{n}枚目'},
     'hero': {
@@ -214,6 +215,7 @@ EN = {
     'nav': {'video': 'Video', 'features': 'Features', 'how': 'How it works', 'pricing': 'Pricing', 'privacy': 'Privacy', 'faq': 'FAQ', 'support': 'Support', 'download': 'Download', 'menu': 'Menu', 'menuOpen': 'Open menu', 'menuClose': 'Close menu'},
     'langSwitch': 'Change language',
     'soon': 'Coming soon',
+    'soonOne': {'appStore': 'iPhone version coming soon', 'googlePlay': 'Android version coming soon'},
     'storeAlt': {'appStore': 'Download on the App Store', 'googlePlay': 'Get it on Google Play'},
     'carousel': {'prev': 'Previous screen', 'next': 'Next screen', 'slide': 'Screen {n}'},
     'hero': {

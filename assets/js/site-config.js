@@ -55,7 +55,7 @@ window.SITE_CONFIG = {
         ja: "撮るだけで次の試合が変わる。ピックルボールの試合動画から得意と苦手なショットを見つけ、次の練習につなげます。",
       },
       // リリース後に各ストアの URL を入れると、バッジからストアへ飛べる（scripts/app_pages/pickle_up.py の STORES も同じ URL に）
-      stores: { appStore: null, googlePlay: null },
+      stores: { appStore: "https://apps.apple.com/app/id6840292086", googlePlay: null },
     },
     // ▼ ローカル確認用のテスト動画（使うときはコメントを外す。本番に出さないこと）
     // { id: "test-business-1", category: "business", show: true,

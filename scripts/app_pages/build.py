@@ -115,15 +115,21 @@ class App:
     def badges(self, lang, where):
         t = self.text(lang)
         out = []
+        # Once one store has the app, only its badge shows, and a note names the one still to come.
+        released = [s for s, u in self.m.STORES.items() if u]
         for store, file in (('appStore', f'app-store-{lang}.svg'), ('googlePlay', f'google-play-{lang}.png')):
             url = self.m.STORES[store]
+            if released and not url:
+                continue
             w = badge_width(file)  # both 48 px high, as the stores ask
             img = f'<img src="/images/apps/badges/{file}" alt="{e(t["storeAlt"][store])}" width="{w}" height="48">'
             if url:
                 out.append(f'<a class="store" href="{e(url)}" target="_blank" rel="noopener">{img}</a>')
             else:
                 out.append(f'<span class="store">{img}</span>')
-        soon = '' if all(self.m.STORES.values()) else f'<p class="stores-note">{e(t["soon"])}</p>'
+        missing = [s for s, u in self.m.STORES.items() if not u]
+        note = t['soon'] if not released else (t['soonOne'][missing[0]] if missing else '')
+        soon = f'<p class="stores-note">{e(note)}</p>' if note else ''
         return f'<div class="stores stores-{where}">{"".join(out)}</div>{soon}'
 
     def header(self, lang, path, home):

@@ -215,7 +215,10 @@
       body.appendChild(desc);
     }
     const stores = el('div', 'solution-stores');
+    // Once one store has the app, only its badge shows, and the note names the one still to come.
+    const released = Object.keys(STORES).filter(s => item.stores[s]);
     Object.entries(STORES).forEach(([store, { badge }]) => {
+      if (released.length && !item.stores[store]) return;
       const alt = tr(`solutions.${store}`, store === 'appStore' ? 'Download on the App Store' : 'Get it on Google Play');
       const img = el('img', '', { src: badge(lang), alt, height: '40', loading: 'lazy', decoding: 'async' });
       const url = item.stores[store];
@@ -227,7 +230,10 @@
     });
     if (!Object.values(item.stores).every(Boolean)) {
       const soon = el('span', 'solution-stores-note');
-      soon.textContent = tr('solutions.soon', 'Coming soon');
+      const missing = Object.keys(STORES).find(s => !item.stores[s]);
+      soon.textContent = released.length
+        ? tr(`solutions.soon_${missing}`, missing === 'googlePlay' ? 'Android version coming soon' : 'iPhone version coming soon')
+        : tr('solutions.soon', 'Coming soon');
       stores.appendChild(soon);
     }
     body.appendChild(stores);

@@ -104,6 +104,8 @@
     "watchDemo": "Watch demo",
     "viewApp": "View app",
     "soon": "Coming soon",
+    "soon_appStore": "iPhone version coming soon",
+    "soon_googlePlay": "Android version coming soon",
     "appStore": "Download on the App Store",
     "googlePlay": "Get it on Google Play",
     "prev": "Previous",
