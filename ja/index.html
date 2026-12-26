@@ -67,8 +67,6 @@ margin: 0;
 .hero-cta { display: inline-flex; align-items: center; gap: .5rem; padding: .75rem 1.5rem; border-radius: 9999px; font-weight: 600; transition: background-color .2s, border-color .2s; }
 .hero-cta-primary { background: #0047AB; color: #fff; }
 .hero-cta-primary:hover { background: #003a8c; }
-.hero-cta-primary i { transition: transform .2s ease; }
-.hero-cta-primary:hover i { transform: translateX(3px); }
 .hero-cta-secondary { border: 1px solid rgba(255,255,255,.3); color: #fff; }
 .hero-cta-secondary:hover { border-color: rgba(255,255,255,.6); background: rgba(255,255,255,.06); }
 /* Phones: Services and Case Studies become swipeable rows like Solutions (next card peeking in, "1 / 4" and
@@ -408,7 +406,7 @@ html.case-dialog-open { overflow: hidden; }
 </h1>
 <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl" data-phrase data-i18n-html="hero.subtitle">Engineers with experience at AWS, Google, and Microsoft take your AI, data, and cloud initiatives from business strategy to development and operations. Flexible terms, fast results.</p>
 <div class="flex flex-wrap gap-3">
-<a href="#contact" class="hero-cta hero-cta-primary"><span data-i18n="hero.ctaPrimary">Talk to us</span><i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+<a href="#contact" class="hero-cta hero-cta-primary" data-i18n="hero.ctaPrimary">Talk to us</a>
 <a href="#solutions" class="hero-cta hero-cta-secondary" data-solutions data-i18n="hero.ctaSolutions">See our solutions</a>
 </div>
 </div>
