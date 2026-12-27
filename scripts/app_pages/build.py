@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 75
+CSS_VERSION = 76
 
 
 def read(path):
@@ -164,11 +164,14 @@ class App:
         # "Free to start" heads the badges and the code, as it is about getting the app either way.
         stores = f'<div class="stores stores-{where}">{"".join(out)}</div>'
         # On a computer, a QR code to scan with the phone, in the same row and at the same height as the badges (as
-        # PayPay's download section): one tidy row under one heading. Pointing at it enlarges it for the camera.
+        # PayPay's download section): one tidy row under one heading. Pressing it opens it large in a dialog for the
+        # camera (assets/js/app-menu.js).
         # The badges open their stores everywhere, as the stores ask; the code opens /apps/<app>/get/, which sends
         # each phone to its own store. Hidden on phones and tablets (CSS).
-        qr = (f'<figure class="get-qr" tabindex="0" title="{e(t["qr"]["caption"])}">'
-              f'<img src="{self.img}/qr.svg" alt="{e(t["qr"]["alt"])}" width="40" height="40"></figure>')
+        q = t['qr']
+        qr = (f'<button type="button" class="get-qr" aria-label="{e(q["open"])}" aria-haspopup="dialog" '
+              f'data-qr-title="{e(q["caption"])}" data-qr-close="{e(q["close"])}">'
+              f'<img src="{self.img}/qr.svg" alt="" width="40" height="40"></button>')
         return f'<div class="get get-{where}">{free}<div class="get-row">{stores}{qr}</div>{soon}</div>'
 
     def header(self, lang, path, home):

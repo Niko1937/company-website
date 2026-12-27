@@ -46,3 +46,38 @@
     window.quickScrollTo(target.getBoundingClientRect().top + window.scrollY - pad);
   });
 })();
+
+// The QR code beside the store badges (computers only): pressing it opens it large in a dialog, rising out of the
+// page, so a phone's camera reads it easily. Esc, the close button or a click outside closes it.
+(function () {
+  const buttons = document.querySelectorAll('.get-qr');
+  if (!buttons.length) return;
+  let dialog;
+  function build(btn) {
+    dialog = document.createElement('dialog');
+    dialog.className = 'qr-dialog';
+    dialog.setAttribute('aria-labelledby', 'qr-dialog-title');
+    const code = document.createElement('img');
+    code.className = 'qr-dialog-code';
+    code.src = btn.querySelector('img').getAttribute('src');
+    code.alt = '';
+    code.width = code.height = 224;
+    const title = document.createElement('p');
+    title.className = 'qr-dialog-title';
+    title.id = 'qr-dialog-title';
+    title.textContent = btn.getAttribute('data-qr-title');
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'video-dialog-close';
+    close.setAttribute('aria-label', btn.getAttribute('data-qr-close'));
+    close.innerHTML = '<i class="ri-close-line" aria-hidden="true"></i>';
+    close.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+    dialog.append(close, code, title);
+    document.body.appendChild(dialog);
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => {
+    if (!dialog) build(btn);
+    if (typeof dialog.showModal === 'function') dialog.showModal(); else dialog.setAttribute('open', '');
+  }));
+})();
