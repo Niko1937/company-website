@@ -59,7 +59,7 @@ JA = {
                     ('3d-me', '自分を選んだ立体の画面。70本の打球の軌道を立体のコートに描き、球種・バウンド・結果で絞り込める'),
                     ('drop-stats', 'ドロップだけを横から見た立体の画面と分析。7本の山の頂点が自陣側にあり、イン86%、キッチンに届いた割合100%、ネットからの高さ約20cm、頂点が自陣側の割合100%'),
                     ('out-stats', 'アウトした10本だけを表示した画面と分析。ネットにかかった球の高さ、打球の速さ、ボレーの割合'),
-                    ('3d-opp-dink', '相手②のディンク38本だけを表示した立体の画面。ネットを越えてキッチンに落ちる短い軌道'),
+                    ('flat-opp-dink', '相手②のディンク38本だけを上から見たコートに描いた画面。ほとんどがネットを越えてこちらのキッチンに落ち、ミスはオレンジの×で表示されている'),
                 ],
             },
             {
@@ -243,7 +243,7 @@ EN = {
                     ('3d-me', 'You selected, in 3D: the paths of your 70 shots, filtered by shot type, bounce and result'),
                     ('drop-stats', 'Drops only, seen from the side in 3D, with their analysis: all 7 peaked on your side, 86% in, 100% reached the kitchen, about 20 cm over the net'),
                     ('out-stats', 'Only the 10 outs, with their analysis: height at the net, shot speed and volley share'),
-                    ('3d-opp-dink', "Opponent 2's 38 dinks only, in 3D: short arcs over the net into the kitchen"),
+                    ('flat-opp-dink', "Opponent 2's 38 dinks only, drawn on the court from above: most land in your kitchen, with misses marked with orange ×s"),
                 ],
             },
             {
