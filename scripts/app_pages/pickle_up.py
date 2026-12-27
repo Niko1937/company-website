@@ -32,6 +32,14 @@ JA = {
     'soonOne': {'appStore': 'iPhone 版は近日公開', 'googlePlay': 'Android 版は近日公開'},
     'storeAlt': {'appStore': 'App Store からダウンロード', 'googlePlay': 'Google Play で手に入れよう'},
     'carousel': {'prev': '前の画面', 'next': '次の画面', 'slide': '{n}枚目'},
+    # The name on each screen's button under the phone: short enough that a feature's buttons fit one line on a phone.
+    'tabs': {
+        '3d-me': '全打球', 'drop-stats': 'ドロップ', 'out-stats': 'アウト', 'flat-opp-dink': '相手の球',
+        'rallies': '各ラリー', 'outcomes': '決まり方', 'flow': '得点の流れ',
+        'position': '立ち位置', 'partner': 'ペアの並び',
+        'coach': 'AIコーチ', 'rewatch': '見直し', 'drill': 'ドリル', 'practice': '練習',
+        'recording': 'スコア', 'recording-settings': '設定', 'voice-commands': '声で操作',
+    },
     'hero': {
         'title': ['撮るだけで', '次の試合が変わる'],
         'lead': '失点したショットが分かれば、意識と練習が変わる。撮影動画から自分の得意や苦手を見つけ、次の練習に役立てることができます。',
@@ -218,6 +226,13 @@ EN = {
     'soonOne': {'appStore': 'iPhone version coming soon', 'googlePlay': 'Android version coming soon'},
     'storeAlt': {'appStore': 'Download on the App Store', 'googlePlay': 'Get it on Google Play'},
     'carousel': {'prev': 'Previous screen', 'next': 'Next screen', 'slide': 'Screen {n}'},
+    'tabs': {
+        '3d-me': 'All', 'drop-stats': 'Drops', 'out-stats': 'Outs', 'flat-opp-dink': 'Opponent',
+        'rallies': 'Each rally', 'outcomes': 'Endings', 'flow': 'Score flow',
+        'position': 'Position', 'partner': 'Partner',
+        'coach': 'Coach', 'rewatch': 'Rewatch', 'drill': 'Drill', 'practice': 'Practice',
+        'recording': 'Score', 'recording-settings': 'Settings', 'voice-commands': 'Voice',
+    },
     'hero': {
         'title': ['Just film it.', 'Play better next game.'],
         'lead': 'See the shots that lose you points, and your game changes. Your video shows your strengths and weak spots to practise.',

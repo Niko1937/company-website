@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 62
+CSS_VERSION = 63
 
 
 def read(path):
@@ -277,20 +277,19 @@ class App:
                 f'<i class="ri-volume-up-line" aria-hidden="true"></i><span>{e(audio["label"])}</span></button>')
 
     def slides(self, slides, lang):
-        # One screen, or several to page through (‹ ›, the dots, or a swipe; assets/js/app-carousel.js).
+        # One screen, or several to page through (a named button per screen, or a swipe; assets/js/app-carousel.js).
+        # The buttons name what each screen shows, so nobody has to page through to find out.
         # Without the script they still scroll sideways, one screen at a time.
         # No caption under the screen: the feature's text says it, and on phones it was too much to read.
         figs = ''.join(f'<figure class="slide">{self.phone(screen, alt, lang, tag="div")}</figure>' for screen, alt in slides)
         if len(slides) == 1:
             return f'<div class="carousel carousel-single"><div class="carousel-track">{figs}</div></div>'
-        c = self.text(lang)['carousel']
+        tabs = self.text(lang)['tabs']
         current = ' aria-current="true"'
-        dots = ''.join(f'<button type="button" class="carousel-dot" aria-label="{e(c["slide"].format(n=i + 1))}"{current if i == 0 else ""}></button>'
-                       for i in range(len(slides)))
+        buttons = ''.join(f'<button type="button" class="carousel-tab"{current if i == 0 else ""}>{e(tabs[screen])}</button>'
+                          for i, (screen, _) in enumerate(slides))
         return (f'<div class="carousel" data-carousel><div class="carousel-track" tabindex="0">{figs}</div>'
-                f'<div class="carousel-nav"><button type="button" class="carousel-prev" aria-label="{e(c["prev"])}" disabled><i class="ri-arrow-left-s-line" aria-hidden="true"></i></button>'
-                f'<div class="carousel-dots">{dots}</div>'
-                f'<button type="button" class="carousel-next" aria-label="{e(c["next"])}"><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button></div></div>')
+                f'<div class="carousel-tabs">{buttons}</div></div>')
 
     def video(self, lang):
         """The overview video: its thumbnail as a button that opens the player (assets/js/app-video.js), so

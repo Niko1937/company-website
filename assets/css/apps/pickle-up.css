@@ -278,21 +278,19 @@ html[lang="ja"] .feature h3 { letter-spacing: 0; }
   .feature-flip .feature-media { order: 2; }
 }
 
-/* Screens to page through: a sideways scroll that stops at each screen; the arrows and dots move it */
+/* Screens to page through: a sideways scroll that stops at each screen; a named button per screen moves it */
 .carousel { display: grid; gap: 1rem; justify-items: center; }
 .carousel-track { display: flex; width: 100%; max-width: 420px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; overscroll-behavior-x: contain; }
 .carousel-track::-webkit-scrollbar { display: none; }
 .carousel-track:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 4px; border-radius: 12px; }
 .slide { flex: 0 0 100%; margin: 0; display: grid; justify-items: center; align-content: start; gap: 1.25rem; padding: 0 1rem 1.5rem; scroll-snap-align: center; }
 .slide .phone { box-shadow: 0 0 0 1px rgba(255,255,255,.06) inset, 0 20px 28px -20px rgba(14,16,20,.5); }
-.carousel-nav { display: flex; align-items: center; gap: 1rem; }
-.carousel-prev, .carousel-next { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font-size: 1.5rem; cursor: pointer; transition: background-color .2s, opacity .2s; }
-.carousel-prev:hover:not(:disabled), .carousel-next:hover:not(:disabled) { background: var(--accent); }
-.carousel-prev:disabled, .carousel-next:disabled { opacity: .35; cursor: default; }
-.carousel-dots { display: flex; gap: .25rem; }
-.carousel-dot { width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; position: relative; }
-.carousel-dot::before { content: ""; position: absolute; inset: 8px; border-radius: 999px; background: #D9CFC6; transition: background-color .2s, transform .2s; }
-.carousel-dot[aria-current="true"]::before { background: var(--ink); transform: scale(1.25); }
+.carousel-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .375rem; }
+/* The same look as the app's own filter buttons: the chosen one tinted with an orange edge */
+.carousel-tab { min-height: 40px; padding: .5rem .75rem; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--muted); font: inherit; font-size: .875rem; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+.carousel-tab:hover { color: var(--text); border-color: var(--tint-line); }
+.carousel-tab[aria-current="true"] { background: var(--tint); border-color: var(--accent); color: var(--brand-text); }
+.carousel-tab:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .carousel-track { scroll-behavior: auto; } }
 
 /* Privacy promises: three cards side by side, the first the one that matters most */
