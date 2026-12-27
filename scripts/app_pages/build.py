@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 64
+CSS_VERSION = 65
 
 
 def read(path):
@@ -258,6 +258,7 @@ class App:
 </div>
 </div>
 </footer>
+<script src="/assets/js/quick-scroll.js?v={CSS_VERSION}" defer></script>
 <script src="/assets/js/app-menu.js?v={CSS_VERSION}" defer></script>
 <script src="/assets/js/app-lang.js?v={CSS_VERSION}" defer></script>
 <script>document.querySelectorAll('[data-year]').forEach(function (el) {{ el.textContent = new Date().getFullYear(); }});</script>'''

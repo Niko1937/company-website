@@ -45,3 +45,21 @@
   // A click on the dimmed page around it closes it too.
   dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
 })();
+
+// Links to a section of this page scroll there in at most 0.6 s (quick-scroll.js), not the browser's own smooth
+// scroll, which takes over a second from the top to How it works. The offset under the bar is the page's
+// scroll-padding-top. The address still shows the section, and Back returns to where the visitor was.
+(function () {
+  if (!window.quickScrollTo) return;
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href^="#"]');
+    if (!link || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var hash = link.getAttribute('href');
+    var target = hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1)));
+    if (!target) return;
+    e.preventDefault();
+    var pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    if (location.hash !== hash) history.pushState(null, '', hash);
+    window.quickScrollTo(target.getBoundingClientRect().top + window.scrollY - pad);
+  });
+})();

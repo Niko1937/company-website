@@ -37,7 +37,10 @@
     if (!target) return false;
     let top = 0;
     for (let el = target; el; el = el.offsetParent) top += el.offsetTop;
-    window.scrollTo({ top: top - (parseFloat(getComputedStyle(target).scrollMarginTop) || 0), behavior });
+    top -= parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+    // Animated: at most 0.6 s however far it goes (quick-scroll.js).
+    if (behavior === 'smooth' && window.quickScrollTo) window.quickScrollTo(top);
+    else window.scrollTo({ top, behavior: 'instant' });
     const item = hash.match(ITEM);
     const section = item && window[item[1]];
     if (item && openItem && !(section && section.open(item[2]))) setHash('#' + item[1]);
