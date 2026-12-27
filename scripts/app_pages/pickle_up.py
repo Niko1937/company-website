@@ -48,7 +48,7 @@ JA = {
         'screen': '3d-all',
         'screenAlt': 'サンプルの試合の画面。70本の打球の軌道を立体のコートに描き、アウトとネットのミスをオレンジの×で表示している。イン率86%',
         # Beside the phone (decorative: the same numbers as its screen).
-        'stats': [('イン率（ドロップ）', '86%'), ('ネットの上の高さ（中央値）', '約15 cm'), ('ミスの内訳', ('ネット', 5), ('アウト', 5))],
+        'stats': [('イン率（ドロップ）', '86%'), ('ネットの上の高さ（中央値）', '約15 cm'), ('ミスの内訳', ('ネット', 5), ('アウト', 3))],
     },
     # The overview video (YouTube, the one on Google Play), between the hero and the features. One way to open it.
     'video': {
@@ -251,7 +251,7 @@ EN = {
         'lead': 'See the shots that lose you points, and your game changes. Your video shows your strengths and weak spots to practise.',
         'screen': '3d-all',
         'screenAlt': 'The sample match: the paths of 70 shots drawn on a 3D court, with outs and nets marked with orange ×s',
-        'stats': [('In rate (drops)', '86%'), ('Height over the net (median)', 'about 15 cm'), ('Misses', ('Net', 5), ('Out', 5))],
+        'stats': [('In rate (drops)', '86%'), ('Height over the net (median)', 'about 15 cm'), ('Misses', ('Net', 5), ('Out', 3))],
     },
     'video': {
         'title': 'See it in action',
