@@ -190,24 +190,18 @@ a.store:hover { transform: translateY(-1px); }
 .stores-free { margin: .75rem 0 0; color: var(--on-ink); font-size: .9375rem; font-weight: 700; }
 .stores-free + .stores-note { margin-top: .25rem; }
 
-/* Getting the app: "Free to start" on top, then the badges and, on computers, a QR code to scan with the phone
-   (phones and tablets go straight to the stores) */
+/* Getting the app: "Free to start" as the heading, then one row: the badges and, on computers, a QR code at the
+   same 48px height (as PayPay's download section). Phones and tablets go straight to the stores, so no code there. */
 .get .stores-free { margin: 0 0 .875rem; }
-.get-row { display: flex; align-items: center; gap: 1.5rem; }
+.get-row { display: flex; align-items: center; gap: .875rem; }
 .get-cta .get-row { justify-content: center; }
-.get-qr { display: none; position: relative; margin: 0; text-align: center; }
-.get-qr-tile { display: block; width: max-content; padding: 8px; border-radius: 12px; background: #fff; }
-.get-qr img { display: block; width: 92px; height: 92px; image-rendering: pixelated; }
-/* The words hang below the code, so the code itself lines up with the badges */
-.get-qr figcaption { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: .5rem; color: var(--on-ink-muted); font-size: .75rem; white-space: nowrap; }
-.get-row:has(.get-qr) { margin-bottom: 0; }
-@media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .get-row { padding-bottom: 1.5rem; } }
-@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
-  .get-qr { display: block; }
-  /* The hero: the two badges one above the other, the code beside them at the same height, as one block */
-  .get-hero .stores { flex-direction: column; align-items: flex-start; gap: 12px; }
-  .get-cta .get-qr { padding-left: 1.5rem; border-left: 1px solid rgba(255,255,255,.14); }
-}
+.get-qr { display: none; position: relative; margin: 0; cursor: zoom-in; outline: none; }
+.get-qr img { display: block; box-sizing: content-box; width: 40px; height: 40px; padding: 4px; border-radius: 8px; background: #fff;
+  image-rendering: pixelated; transform-origin: 0 100%; transition: transform .2s ease; }
+/* Pointing at it (or tabbing to it) enlarges it up and to the right, clear of the badges, big enough for any camera */
+.get-qr:hover img, .get-qr:focus-visible img { position: relative; z-index: 5; transform: scale(2.6); box-shadow: 0 0 0 1px rgba(20,17,16,.12); }
+@media (prefers-reduced-motion: reduce) { .get-qr img { transition: none; } }
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .get-qr { display: block; } }
 .cta .stores { justify-content: center; }
 
 /* Sections */

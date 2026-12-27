@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 74
+CSS_VERSION = 75
 
 
 def read(path):
@@ -163,11 +163,12 @@ class App:
             return f'<div class="stores stores-{where}">{"".join(out)}</div>{soon}'
         # "Free to start" heads the badges and the code, as it is about getting the app either way.
         stores = f'<div class="stores stores-{where}">{"".join(out)}</div>'
-        # On a computer, a QR code beside the badges to scan with the phone, there from the start (as TikTok's
-        # download page): the badges themselves open their stores everywhere, as the stores ask. The code opens
-        # /apps/<app>/get/, which sends each phone to its own store. Hidden on phones and tablets (CSS).
-        qr = (f'<figure class="get-qr"><span class="get-qr-tile"><img src="{self.img}/qr.svg" alt="{e(t["qr"]["alt"])}" width="88" height="88"></span>'
-              f'<figcaption>{e(t["qr"]["caption"])}</figcaption></figure>')
+        # On a computer, a QR code to scan with the phone, in the same row and at the same height as the badges (as
+        # PayPay's download section): one tidy row under one heading. Pointing at it enlarges it for the camera.
+        # The badges open their stores everywhere, as the stores ask; the code opens /apps/<app>/get/, which sends
+        # each phone to its own store. Hidden on phones and tablets (CSS).
+        qr = (f'<figure class="get-qr" tabindex="0" title="{e(t["qr"]["caption"])}">'
+              f'<img src="{self.img}/qr.svg" alt="{e(t["qr"]["alt"])}" width="40" height="40"></figure>')
         return f'<div class="get get-{where}">{free}<div class="get-row">{stores}{qr}</div>{soon}</div>'
 
     def header(self, lang, path, home):
