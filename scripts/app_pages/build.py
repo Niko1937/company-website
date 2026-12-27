@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 65
+CSS_VERSION = 66
 
 
 def read(path):
@@ -344,10 +344,16 @@ class App:
         h = t['hero']
         title = ''.join(f'<span class="phrase">{e(p)}</span>' for p in h['title'])
         feats = []
-        for i, it in enumerate(t['features']['items']):
-            feats.append(f'''<article class="feature{' feature-flip' if i % 2 else ''}">
+        items = t['features']['items']
+        # The row of buttons under the title shows at once how many features there are and leads to each; the number
+        # above each heading tells where the visitor is and how many are left.
+        index = ''.join(f'<a href="#feature-{it["id"]}">{e(it["nav"])}</a>' for it in items)
+        for i, it in enumerate(items):
+            count = t['features']['count'].format(n=i + 1, total=len(items))
+            feats.append(f'''<article class="feature{' feature-flip' if i % 2 else ''}" id="feature-{it['id']}">
 <div class="feature-media">{self.slides(it['slides'], lang)}</div>
 <div class="feature-copy">
+<p class="eyebrow feature-count">{e(count)}</p>
 <h3>{ph(it['title'])}</h3>
 <p>{e(it['body'])}</p>{self.audio_button(it.get('audio'))}
 </div>
@@ -405,6 +411,7 @@ class App:
 <section id="features" class="section section-light">
 <div class="wrap">
 <h2 class="section-title">{ph(t['features']['title'])}</h2>
+<nav class="feature-index" aria-label="{e(t['features']['title'])}">{index}</nav>
 {''.join(feats)}
 </div>
 </section>

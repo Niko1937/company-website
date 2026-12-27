@@ -302,6 +302,16 @@ html[lang="ja"] .feature h3 { letter-spacing: 0; }
 .slide .phone { box-shadow: 0 0 0 1px rgba(255,255,255,.06) inset, 0 20px 28px -20px rgba(14,16,20,.5); }
 .carousel-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .375rem; }
 /* The same look as the app's own filter buttons: the chosen one tinted with an orange edge */
+.feature-index { display: flex; flex-wrap: wrap; justify-content: center; gap: .375rem; margin: -1.5rem auto 3.5rem; }
+.feature-index a { display: inline-flex; align-items: center; min-height: 40px; padding: .5rem .875rem; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--text); font-size: .875rem; font-weight: 600; white-space: nowrap; text-decoration: none; transition: background-color .2s, border-color .2s; }
+.feature-index a:hover { background: var(--tint); border-color: var(--accent); color: var(--brand-text); }
+.feature-index a:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
+.feature-count { font-variant-numeric: tabular-nums; }
+/* Phones: all five on one line, reaching a little into the side margins */
+@media (max-width: 639px) {
+  .feature-index { gap: .25rem; margin-left: -1rem; margin-right: -1rem; }
+  .feature-index a { padding: .5rem .625rem; font-size: .8125rem; }
+}
 .carousel-tab { min-height: 40px; padding: .5rem .75rem; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--muted); font: inherit; font-size: .875rem; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
 .carousel-tab:hover { color: var(--text); border-color: var(--tint-line); }
 .carousel-tab[aria-current="true"] { background: var(--tint); border-color: var(--accent); color: var(--brand-text); }

@@ -61,8 +61,11 @@ JA = {
     },
     'features': {
         'title': '機能',
+        # Each feature's 'nav' is its button in the row under the title, and its number shows above its heading.
+        'count': '{n} / {total}',
         'items': [
             {
+                'id': 'shots', 'nav': '打球',
                 'title': '打った球を|コート上に描いて分析',
                 'body': '打球の軌道と着地点を、1本ずつコートに描きます。ショットの種類ごとに、得意な球と失点につながる球が数字で分かります。パートナーや相手の球にも切り替えられます。',
                 'slides': [
@@ -73,6 +76,7 @@ JA = {
                 ],
             },
             {
+                'id': 'rallies', 'nav': 'ラリー',
                 'title': 'ラリーを|1本ずつ振り返る',
                 'body': 'ラリーごとに、どちらのサーブで、どう終わったか、自分の打球のインとアウトまで分かります。どのショットで点を取り、どこで失ったかもひと目で分かります。',
                 'slides': [
@@ -82,6 +86,7 @@ JA = {
                 ],
             },
             {
+                'id': 'position', 'nav': 'ポジション',
                 'title': 'ポジションを|振り返る',
                 'body': 'キッチンラインに出られているか、パートナーとどう並んでいたかを、コートの図と数字で振り返れます。',
                 'slides': [
@@ -90,6 +95,7 @@ JA = {
                 ],
             },
             {
+                'id': 'coach', 'nav': 'AIコーチ',
                 'title': '苦手を得意に||AI コーチが|練習内容をアドバイス',
                 'body': '試合の数字から、良かったところと次に直すことを AI コーチが提案。あなたのレベルに合うドリルもすぐに見つかります。',
                 'slides': [
@@ -100,6 +106,7 @@ JA = {
                 ],
             },
             {
+                'id': 'score', 'nav': 'スコア',
                 'title': 'スコアはアプリが数えて|自動音声でコール',
                 'body': 'ラリーが終わるたびに、アプリがスコアを音声でコール。数え間違いを気にせず、プレーに集中できます。',
                 # Heard on the page: the call the first screen shows (10-7, match point), in the app's own English voice.
@@ -254,8 +261,10 @@ EN = {
     },
     'features': {
         'title': 'Features',
+        'count': '{n} / {total}',
         'items': [
             {
+                'id': 'shots', 'nav': 'Shots',
                 'title': 'Every shot you hit, analysed on the court',
                 'body': 'See the path and landing spot of every shot. Filter by shot to find the ones you win with, and the ones that cost you points. Switch to your partner’s or opponents’ shots too.',
                 'slides': [
@@ -266,6 +275,7 @@ EN = {
                 ],
             },
             {
+                'id': 'rallies', 'nav': 'Rallies',
                 'title': 'Look back on|every rally',
                 'body': 'For each rally, see who served, how it ended and which of your shots went in or out. See at a glance which shots won and lost points.',
                 'slides': [
@@ -275,6 +285,7 @@ EN = {
                 ],
             },
             {
+                'id': 'position', 'nav': 'Position',
                 'title': 'See where|you stood',
                 'body': 'See whether you got to the kitchen line and how you and your partner lined up, on court diagrams with numbers.',
                 'slides': [
@@ -283,6 +294,7 @@ EN = {
                 ],
             },
             {
+                'id': 'coach', 'nav': 'Coach',
                 'title': 'Turn weak spots|into strengths||Your AI coach|picks the drills',
                 'body': 'From your match numbers, the AI coach points out what went well and what to fix, and finds drills for your level.',
                 'slides': [
@@ -293,6 +305,7 @@ EN = {
                 ],
             },
             {
+                'id': 'score', 'nav': 'Score',
                 'title': 'It keeps score and calls it out',
                 'body': 'After every rally, the app calls the score out loud. No miscounts. Just play.',
                 'audio': {'src': 'score-call-en.mp3', 'label': 'Hear a score call'},
