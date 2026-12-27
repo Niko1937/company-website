@@ -200,12 +200,13 @@ a.store:hover { transform: translateY(-1px); }
 .get-qr:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .get-qr img { display: block; box-sizing: content-box; width: 40px; height: 40px; padding: 4px; border-radius: 8px; background: #fff; image-rendering: pixelated; }
 /* Pressing the code opens it large, rising out of the page, with the words to scan it (assets/js/app-menu.js) */
-.qr-dialog { width: fit-content; max-width: calc(100% - 2rem); padding: 2.75rem 2.5rem 2rem; border: 0; border-radius: 24px; background: var(--ink-2); color: var(--on-ink); text-align: center; overflow: visible; }
+.qr-dialog { width: fit-content; max-width: calc(100% - 2rem); padding: 2.25rem 2.5rem 2rem; border: 0; border-radius: 24px; background: var(--ink-2); color: var(--on-ink); text-align: center; overflow: visible; }
 .qr-dialog[open] { animation: qr-in .22s cubic-bezier(.2, .8, .3, 1); }
 .qr-dialog::backdrop { background: rgba(0,0,0,.72); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
 @keyframes qr-in { from { opacity: 0; transform: scale(.88) translateY(8px); } to { opacity: 1; transform: none; } }
 .qr-dialog-code { display: block; box-sizing: content-box; width: 224px; height: 224px; margin: 0 auto; padding: 14px; border-radius: 18px; background: #fff; image-rendering: pixelated; }
-.qr-dialog-title { margin: 1.25rem 0 0; font-size: 1.0625rem; font-weight: 700; line-height: 1.4; }
+.qr-dialog-title { margin: 0 2rem 1.25rem; font-size: 1.25rem; font-weight: 800; line-height: 1.4; white-space: nowrap; }
+.qr-dialog-hint { margin: 1rem 0 0; color: var(--on-ink-muted); font-size: .875rem; line-height: 1.5; white-space: nowrap; }
 .qr-dialog .video-dialog-close { top: .75rem; right: .75rem; width: 2.25rem; height: 2.25rem; font-size: 1.125rem; }
 @media (prefers-reduced-motion: reduce) { .qr-dialog[open] { animation: none; } .get-qr { transition: none; } }
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .get-qr { display: block; } }

@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 76
+CSS_VERSION = 77
 
 
 def read(path):
@@ -170,7 +170,7 @@ class App:
         # each phone to its own store. Hidden on phones and tablets (CSS).
         q = t['qr']
         qr = (f'<button type="button" class="get-qr" aria-label="{e(q["open"])}" aria-haspopup="dialog" '
-              f'data-qr-title="{e(q["caption"])}" data-qr-close="{e(q["close"])}">'
+              f'data-qr-title="{e(q["title"])}" data-qr-hint="{e(q["hint"])}" data-qr-close="{e(q["close"])}">'
               f'<img src="{self.img}/qr.svg" alt="" width="40" height="40"></button>')
         return f'<div class="get get-{where}">{free}<div class="get-row">{stores}{qr}</div>{soon}</div>'
 

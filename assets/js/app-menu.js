@@ -62,10 +62,14 @@
     code.src = btn.querySelector('img').getAttribute('src');
     code.alt = '';
     code.width = code.height = 224;
-    const title = document.createElement('p');
+    // As TikTok's and Wise's: what it is for on top, how to use it under the code
+    const title = document.createElement('h2');
     title.className = 'qr-dialog-title';
     title.id = 'qr-dialog-title';
     title.textContent = btn.getAttribute('data-qr-title');
+    const hint = document.createElement('p');
+    hint.className = 'qr-dialog-hint';
+    hint.textContent = btn.getAttribute('data-qr-hint');
     const close = document.createElement('button');
     close.type = 'button';
     close.className = 'video-dialog-close';
@@ -73,7 +77,7 @@
     close.innerHTML = '<i class="ri-close-line" aria-hidden="true"></i>';
     close.addEventListener('click', () => dialog.close());
     dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
-    dialog.append(close, code, title);
+    dialog.append(close, title, code, hint);
     document.body.appendChild(dialog);
   }
   buttons.forEach(btn => btn.addEventListener('click', () => {
