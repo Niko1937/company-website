@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Pickle Up</title>
+<script>
+(function () {
+  var ua = navigator.userAgent;
+  var apple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var to = apple ? "https://apps.apple.com/app/id6840292086" : /Android/.test(ua) ? "https://play.google.com/store/apps/details?id=com.it.quests.pickleup" : null;
+  if (!to) {
+    var lang = 'en';
+    try {
+      var stored = localStorage.getItem('preferredLang');
+      if (stored === 'ja' || stored === 'en') lang = stored;
+      else if ((navigator.language || '').toLowerCase().indexOf('ja') === 0) lang = 'ja';
+    } catch (_) {}
+    to = '/' + lang + '/apps/pickle-up/#download';
+  }
+  location.replace(to);
+})();
+</script>
+</head>
+<body>
+<p><a href="https://apps.apple.com/app/id6840292086">App Store</a> <a href="https://play.google.com/store/apps/details?id=com.it.quests.pickleup">Google Play</a> </p>
+</body>
+</html>

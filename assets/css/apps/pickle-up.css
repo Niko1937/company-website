@@ -179,6 +179,8 @@ html[lang="en"] .hero h1 { font-size: min(4rem, 9.4cqi); }
 .stores { display: flex; flex-wrap: wrap; align-items: center; gap: .875rem; }
 .store { display: inline-flex; border-radius: 10px; }
 .store img { display: block; height: 48px; width: auto; }
+/* Narrow phones: both badges on one line, the two at the same height as the stores ask */
+@media (max-width: 389px) { .stores { gap: .625rem; } .store img { height: 44px; } }
 a.store { transition: transform .15s ease; }
 a.store:hover { transform: translateY(-1px); }
 .stores-note { margin: .75rem 0 0; color: var(--on-ink-muted); font-size: .875rem; }
@@ -191,7 +193,8 @@ a.store:hover { transform: translateY(-1px); }
 .qr-dialog::backdrop { background: rgba(0,0,0,.6); }
 .qr-title { margin: 0 0 1.25rem; font-size: 1.125rem; font-weight: 700; }
 .qr-code { width: 200px; height: 200px; image-rendering: pixelated; }
-.qr-dialog .stores { margin-top: 1.25rem; justify-content: center; }
+.qr-dialog .stores { margin-top: 1.25rem; justify-content: center; flex-wrap: nowrap; gap: .5rem; }
+.qr-dialog .store img { height: 40px; }
 .qr-dialog .stores-free { color: var(--text); }
 .qr-dialog .stores-note { color: var(--muted); }
 .qr-close { position: absolute; top: .75rem; right: .75rem; width: 2.5rem; height: 2.5rem; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 999px; background: var(--soft); color: var(--text); font-size: 1.25rem; cursor: pointer; }

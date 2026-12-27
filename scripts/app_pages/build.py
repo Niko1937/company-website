@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 68
+CSS_VERSION = 70
 
 
 def read(path):
@@ -162,19 +162,19 @@ class App:
         return f'<div class="stores stores-{where}">{"".join(out)}</div>{free}{soon}'
 
     def qr_dialog(self, lang):
-        """On a computer the header's Download and the App Store badges open this: a QR code to scan with the phone (as Flighty and TikTok
-        do), since a store link there leads nowhere to install. Phones and tablets keep going to #download
-        (assets/js/app-menu.js). Only the App Store for now: with Google Play too, point it at a page that sends
-        each phone to its store."""
-        url = self.m.STORES['appStore']
-        if not url:
+        """On a computer the header's Download and the App Store badges open this: a QR code to scan with the phone
+        (as Flighty and TikTok do), since the App Store on a computer cannot install the app. The code opens the
+        get page (get_page), which sends each phone to its own store. Google Play's badge keeps going to Google
+        Play, which can install on the visitor's Android phone from a computer. Phones and tablets keep going to
+        #download and the stores (assets/js/app-menu.js)."""
+        if not any(self.m.STORES.values()):
             return ''
         t = self.text(lang)
         q = t['qr']
         return (f'<dialog class="qr-dialog" id="qrDialog" aria-labelledby="qrTitle">'
                 f'<button type="button" class="qr-close" data-qr-close aria-label="{e(q["close"])}"><i class="ri-close-line" aria-hidden="true"></i></button>'
                 f'<p class="qr-title" id="qrTitle">{e(q["title"])}</p>'
-                f'<img class="qr-code" src="{self.img}/qr-app-store.svg" alt="{e(q["alt"])}" width="200" height="200">'
+                f'<img class="qr-code" src="{self.img}/qr.svg" alt="{e(q["alt"])}" width="200" height="200">'
                 f'{self.badges(lang, "qr")}</dialog>')
 
     def header(self, lang, path, home):
@@ -671,6 +671,42 @@ def redirect_page(path):
 '''
 
 
+def get_page(app):
+    """/apps/<app>/get/, what the QR code opens: each phone goes to its own store (an iPad too), anything else to the
+    app's page in the reader's language. Not for search engines; without script, links to both stores."""
+    s = app.m.STORES
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>{app.m.NAME}</title>
+<script>
+(function () {{
+  var ua = navigator.userAgent;
+  var apple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var to = apple ? {json.dumps(s['appStore'])} : /Android/.test(ua) ? {json.dumps(s['googlePlay'])} : null;
+  if (!to) {{
+    var lang = 'en';
+    try {{
+      var stored = localStorage.getItem('preferredLang');
+      if (stored === 'ja' || stored === 'en') lang = stored;
+      else if ((navigator.language || '').toLowerCase().indexOf('ja') === 0) lang = 'ja';
+    }} catch (_) {{}}
+    to = '/' + lang + '/{app.base}#download';
+  }}
+  location.replace(to);
+}})();
+</script>
+</head>
+<body>
+<p>{''.join(f'<a href="{e(u)}">{n}</a> ' for n, u in (('App Store', s['appStore']), ('Google Play', s['googlePlay'])) if u)}</p>
+</body>
+</html>
+'''
+
+
 # ------------------------------------------------------------------------------------------- the apps' list
 
 APPS_LIST = {
@@ -754,6 +790,8 @@ def main():
     for a in apps:
         for sub in ('', 'support/', 'privacy/', 'terms/', 'delete-account/'):
             write(f'{a.base}{sub}index.html', redirect_page(a.base + sub))
+        if any(a.m.STORES.values()):
+            write(f'{a.base}get/index.html', get_page(a))
 
 
 main()

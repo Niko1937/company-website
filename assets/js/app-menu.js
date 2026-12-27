@@ -30,8 +30,10 @@
 })();
 
 // On a computer the header's Download and the App Store badges on the page show a QR code to scan with the phone
-// (the QR dialog in build.py); the badge inside the dialog still opens the App Store. On phones and tablets, which
-// can install the app, Download goes on to the download section and the badges to the store.
+// (the QR dialog in build.py; it opens /apps/<app>/get/, which sends each phone to its store). The badges inside
+// the dialog still open the stores, and Google Play's badge always does: Google Play can install on the visitor's
+// Android phone from a computer. On phones and tablets Download goes on to the download section and the badges to
+// the stores.
 (function () {
   var dialog = document.getElementById('qrDialog');
   if (!dialog || typeof dialog.showModal !== 'function') return;

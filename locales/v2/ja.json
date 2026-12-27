@@ -110,7 +110,7 @@
     "googlePlay": "Google Play で手に入れよう",
     "qrTitle": "スマホで読み取って入手",
     "qrClose": "閉じる",
-    "qrAlt": "App Store のアプリのページを開く QR コード",
+    "qrAlt": "アプリを入手する QR コード（iPhone は App Store、Android は Google Play が開く）",
     "prev": "前へ",
     "next": "次へ",
     "close": "閉じる",

@@ -223,10 +223,11 @@
       const img = el('img', '', { src: badge(lang), alt, height: '40', loading: 'lazy', decoding: 'async' });
       const url = item.stores[store];
       // On a computer an App Store badge shows a QR code to scan with the phone instead (qrDialog below), from
-      // /images/apps/<id>/qr-app-store.svg (made with the app's page, scripts/app_pages).
+      // /images/apps/<id>/qr.svg: it opens /apps/<id>/get/, which sends each phone to its store (made with the
+      // app's page, scripts/app_pages). Google Play's badge goes to Google Play, which can install from a computer.
       const node = url
         ? el('a', 'solution-store', Object.assign({ href: url, target: '_blank', rel: 'noopener' },
-            store === 'appStore' ? { 'data-qr': `/images/apps/${item.id}/qr-app-store.svg` } : {}))
+            store === 'appStore' ? { 'data-qr': `/images/apps/${item.id}/qr.svg` } : {}))
         : el('span', 'solution-store');
       node.appendChild(img);
       stores.appendChild(node);
@@ -477,9 +478,9 @@
 
   // ---- QR code for computers ---------------------------------------------------------------------------------
 
-  // A store page opened on a computer cannot install the app, so there an App Store badge shows a QR code to scan
-  // with the phone (as on the app's own page, and as Flighty and TikTok do). The badge in the dialog still opens
-  // the store. Phones and tablets go to the store as before.
+  // The App Store on a computer cannot install the app, so there its badge shows a QR code to scan with the phone
+  // (as on the app's own page, and as Flighty and TikTok do); the code suits iPhone and Android alike. The card's
+  // badges in the dialog still open the stores. Phones and tablets go to the stores as before.
   const computer = window.matchMedia('(hover: hover) and (pointer: fine)');
   let qr = null;
   function qrDialog(link) {
@@ -497,9 +498,12 @@
     const img = qr.querySelector('.qr-code');
     img.src = link.getAttribute('data-qr');
     img.alt = tr('solutions.qrAlt', 'QR code that opens the app on the App Store');
-    const badge = link.cloneNode(true);
-    badge.removeAttribute('data-qr');
-    qr.querySelector('.qr-store').replaceChildren(badge);
+    const badges = [...link.closest('.solution-stores').querySelectorAll('a.solution-store')].map(a => {
+      const badge = a.cloneNode(true);
+      badge.removeAttribute('data-qr');
+      return badge;
+    });
+    qr.querySelector('.qr-store').replaceChildren(...badges);
     qr.showModal();
   }
   document.addEventListener('click', e => {

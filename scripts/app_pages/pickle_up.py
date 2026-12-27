@@ -8,8 +8,8 @@ NAME = 'Pickle Up'
 STORES = {
     # e.g. 'https://apps.apple.com/app/id0000000000'
     'appStore': 'https://apps.apple.com/app/id6840292086',
-    # 'https://play.google.com/store/apps/details?id=com.it.quests.pickleup'
-    'googlePlay': None,
+    # No hl=: Google Play shows the page in the reader's own language.
+    'googlePlay': 'https://play.google.com/store/apps/details?id=com.it.quests.pickleup',
 }
 UPDATED = legal.UPDATED
 TERMS_UPDATED = legal.TERMS_UPDATED
@@ -30,7 +30,7 @@ JA = {
     'langSwitch': '言語を切り替える',
     'soon': '近日公開',
     'free': '無料ではじめられます',
-    'qr': {'title': 'スマホで読み取って入手', 'close': '閉じる', 'alt': 'App Store の Pickle Up のページを開く QR コード'},
+    'qr': {'title': 'スマホで読み取って入手', 'close': '閉じる', 'alt': 'Pickle Up を入手する QR コード（iPhone は App Store、Android は Google Play が開く）'},
     'soonOne': {'appStore': 'iPhone 版は近日公開', 'googlePlay': 'Android 版は近日公開'},
     'storeAlt': {'appStore': 'App Store からダウンロード', 'googlePlay': 'Google Play で手に入れよう'},
     'carousel': {'prev': '前の画面', 'next': '次の画面', 'slide': '{n}枚目'},
@@ -235,7 +235,7 @@ EN = {
     'langSwitch': 'Change language',
     'soon': 'Coming soon',
     'free': 'Free to start',
-    'qr': {'title': 'Scan with your phone to get it', 'close': 'Close', 'alt': 'QR code that opens Pickle Up on the App Store'},
+    'qr': {'title': 'Scan with your phone to get it', 'close': 'Close', 'alt': 'QR code to get Pickle Up (opens the App Store on iPhone, Google Play on Android)'},
     'soonOne': {'appStore': 'iPhone version coming soon', 'googlePlay': 'Android version coming soon'},
     'storeAlt': {'appStore': 'Download on the App Store', 'googlePlay': 'Get it on Google Play'},
     'carousel': {'prev': 'Previous screen', 'next': 'Next screen', 'slide': 'Screen {n}'},
