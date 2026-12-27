@@ -182,6 +182,21 @@ html[lang="en"] .hero h1 { font-size: min(4rem, 9.4cqi); }
 a.store { transition: transform .15s ease; }
 a.store:hover { transform: translateY(-1px); }
 .stores-note { margin: .75rem 0 0; color: var(--on-ink-muted); font-size: .875rem; }
+.stores-free { margin: .75rem 0 0; color: var(--on-ink); font-size: .9375rem; font-weight: 700; }
+.stores-free + .stores-note { margin-top: .25rem; }
+
+/* The QR code a computer's Download opens: scan it with the phone */
+.qr-dialog { width: min(22rem, calc(100% - 2rem)); padding: 2rem 1.75rem 1.75rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); color: var(--text); text-align: center; }
+.qr-dialog[open] { display: grid; justify-items: center; animation: video-in .25s ease; }
+.qr-dialog::backdrop { background: rgba(0,0,0,.6); }
+.qr-title { margin: 0 0 1.25rem; font-size: 1.125rem; font-weight: 700; }
+.qr-code { width: 200px; height: 200px; image-rendering: pixelated; }
+.qr-dialog .stores { margin-top: 1.25rem; justify-content: center; }
+.qr-dialog .stores-free { color: var(--text); }
+.qr-dialog .stores-note { color: var(--muted); }
+.qr-close { position: absolute; top: .75rem; right: .75rem; width: 2.5rem; height: 2.5rem; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 999px; background: var(--soft); color: var(--text); font-size: 1.25rem; cursor: pointer; }
+.qr-close:hover { background: var(--line); }
+.qr-close:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
 .cta .stores { justify-content: center; }
 
 /* Sections */

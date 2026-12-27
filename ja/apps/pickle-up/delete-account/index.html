@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
-<link rel="stylesheet" href="/assets/css/apps/pickle-up.css?v=63">
+<link rel="stylesheet" href="/assets/css/apps/pickle-up.css?v=64">
 </head>
 <body class="page-doc">
 <header class="app-header">
@@ -54,6 +54,7 @@
 <a class="app-menu-download" href="/ja/apps/pickle-up/#download">ダウンロード</a>
 </nav>
 </div>
+<dialog class="qr-dialog" id="qrDialog" aria-labelledby="qrTitle"><button type="button" class="qr-close" data-qr-close aria-label="閉じる"><i class="ri-close-line" aria-hidden="true"></i></button><p class="qr-title" id="qrTitle">スマホで読み取って入手</p><img class="qr-code" src="/images/apps/pickle-up/qr-app-store.svg" alt="App Store の Pickle Up のページを開く QR コード" width="200" height="200"><div class="stores stores-qr"><a class="store" href="https://apps.apple.com/app/id6840292086" target="_blank" rel="noopener"><img src="/images/apps/badges/app-store-ja.svg" alt="App Store からダウンロード" width="131" height="48"></a></div><p class="stores-free">無料ではじめられます</p><p class="stores-note">Android 版は近日公開</p></dialog>
 </header>
 <main class="doc">
 <div class="wrap narrow">
@@ -106,8 +107,8 @@
 </div>
 </div>
 </footer>
-<script src="/assets/js/app-menu.js?v=63" defer></script>
-<script src="/assets/js/app-lang.js?v=63" defer></script>
+<script src="/assets/js/app-menu.js?v=64" defer></script>
+<script src="/assets/js/app-lang.js?v=64" defer></script>
 <script>document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
 </body>
 </html>

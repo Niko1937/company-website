@@ -28,3 +28,20 @@
   update();
   window.addEventListener('scroll', update, { passive: true });
 })();
+
+// On a computer the header's Download shows a QR code to scan with the phone (the QR dialog in build.py); on
+// phones and tablets, which can install the app, it goes on to the download section.
+(function () {
+  var dialog = document.getElementById('qrDialog');
+  var link = document.querySelector('.header-download');
+  if (!dialog || !link || typeof dialog.showModal !== 'function') return;
+  var computer = window.matchMedia('(hover: hover) and (pointer: fine)');
+  link.addEventListener('click', function (e) {
+    if (!computer.matches) return;
+    e.preventDefault();
+    dialog.showModal();
+  });
+  dialog.querySelector('[data-qr-close]').addEventListener('click', function () { dialog.close(); });
+  // A click on the dimmed page around it closes it too.
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+})();

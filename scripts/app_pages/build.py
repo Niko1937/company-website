@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 63
+CSS_VERSION = 64
 
 
 def read(path):
@@ -157,7 +157,25 @@ class App:
         missing = [s for s, u in self.m.STORES.items() if not u]
         note = t['soon'] if not released else (t['soonOne'][missing[0]] if missing else '')
         soon = f'<p class="stores-note">{e(note)}</p>' if note else ''
-        return f'<div class="stores stores-{where}">{"".join(out)}</div>{soon}'
+        # Once it can be got, say it costs nothing to start (the trial and prices are in the pricing section).
+        free = f'<p class="stores-free">{e(t["free"])}</p>' if released else ''
+        return f'<div class="stores stores-{where}">{"".join(out)}</div>{free}{soon}'
+
+    def qr_dialog(self, lang):
+        """On a computer the header's Download opens this: a QR code to scan with the phone (as Flighty and TikTok
+        do), since a store link there leads nowhere to install. Phones and tablets keep going to #download
+        (assets/js/app-menu.js). Only the App Store for now: with Google Play too, point it at a page that sends
+        each phone to its store."""
+        url = self.m.STORES['appStore']
+        if not url:
+            return ''
+        t = self.text(lang)
+        q = t['qr']
+        return (f'<dialog class="qr-dialog" id="qrDialog" aria-labelledby="qrTitle">'
+                f'<button type="button" class="qr-close" data-qr-close aria-label="{e(q["close"])}"><i class="ri-close-line" aria-hidden="true"></i></button>'
+                f'<p class="qr-title" id="qrTitle">{e(q["title"])}</p>'
+                f'<img class="qr-code" src="{self.img}/qr-app-store.svg" alt="{e(q["alt"])}" width="200" height="200">'
+                f'{self.badges(lang, "qr")}</dialog>')
 
     def header(self, lang, path, home):
         t = self.text(lang)
@@ -192,6 +210,7 @@ class App:
 <a class="app-menu-download" href="{top}#download">{e(n['download'])}</a>
 </nav>
 </div>
+{self.qr_dialog(lang)}
 </header>'''
 
     def lang_switcher(self, lang, path, t):
