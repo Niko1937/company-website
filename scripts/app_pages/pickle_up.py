@@ -109,6 +109,8 @@ JA = {
                 'id': 'score', 'nav': 'スコア',
                 'title': 'スコアはアプリが数えて|自動音声でコール',
                 'body': 'ラリーが終わるたびに、アプリがスコアを音声でコール。数え間違いを気にせず、プレーに集中できます。',
+                # A small note under the text: answers "what if the count is wrong?" (the third screen shows how).
+                'note': '※ スコアがずれたときは、声で直せます。',
                 # Heard on the page: the call the first screen shows (10-7, match point), in the app's own English voice.
                 'audio': {'src': 'score-call-en.mp3', 'label': 'スコア読み上げの例を聞く'},
                 'slides': [
@@ -308,6 +310,7 @@ EN = {
                 'id': 'score', 'nav': 'Score',
                 'title': 'It keeps score and calls it out',
                 'body': 'After every rally, the app calls the score out loud. No miscounts. Just play.',
+                'note': 'Score off? Fix it by voice.',
                 'audio': {'src': 'score-call-en.mp3', 'label': 'Hear a score call'},
                 'slides': [
                     ('recording', 'Recording a match: the whole court and all four players in view, the score 10–7 shown, with the score call switched on'),

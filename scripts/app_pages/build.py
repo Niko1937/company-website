@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 67
+CSS_VERSION = 68
 
 
 def read(path):
@@ -355,7 +355,7 @@ class App:
 <div class="feature-copy">
 <p class="eyebrow feature-count">{e(count)}</p>
 <h3>{ph(it['title'])}</h3>
-<p>{e(it['body'])}</p>{self.audio_button(it.get('audio'))}
+<p>{e(it['body'])}</p>{f'<p class="feature-note">{e(it["note"])}</p>' if it.get('note') else ''}{self.audio_button(it.get('audio'))}
 </div>
 </article>''')
         pv = t['privacy']

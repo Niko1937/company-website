@@ -307,6 +307,8 @@ html[lang="ja"] .feature h3 { letter-spacing: 0; }
 .feature-index a:hover { background: var(--tint); border-color: var(--accent); color: var(--brand-text); }
 .feature-index a:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
 .feature-count { font-variant-numeric: tabular-nums; }
+/* A short note under a feature's text (the score call: fixing the score by voice) */
+.feature-copy > .feature-note { margin: -.25rem 0 1rem; font-size: .9375rem; }
 /* Phones: all five on one line, reaching a little into the side margins */
 @media (max-width: 639px) {
   .feature-index { gap: .25rem; margin-left: -1rem; margin-right: -1rem; }
