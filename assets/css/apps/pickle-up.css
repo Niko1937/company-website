@@ -163,7 +163,10 @@ html[lang="en"] .hero h1 { font-size: min(4rem, 9.4cqi); }
 .hero h1 .phrase { display: block; }
 .hero .lead { max-width: 34rem; margin: 0 0 2rem; color: var(--on-ink-muted); font-size: 1.0625rem; line-height: 1.85; }
 @media (min-width: 900px) {
-  .hero-grid { grid-template-columns: 1.15fr 1fr; padding-top: 5rem; padding-bottom: 5.5rem; }
+  .hero-grid { grid-template-columns: 1.15fr 1fr; padding-top: 2.5rem; padding-bottom: 3rem; }
+  /* On a short screen the phone gets smaller, so the next section always shows below the hero and it is clear
+     the page goes on (the phone's screen is 2.14 times as tall as wide). */
+  .hero-media .phone { width: min(300px, max(240px, calc((100svh - 220px) / 2.14))); }
 }
 @media (min-width: 1180px) {
   /* The phone and its cards take their own width; the copy the rest. */
@@ -195,13 +198,13 @@ a.store:hover { transform: translateY(-1px); }
 .get-qr img { display: block; width: 88px; height: 88px; image-rendering: pixelated; }
 .get-qr figcaption { margin-top: .5rem; color: var(--on-ink-muted); font-size: .75rem; white-space: nowrap; }
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .get-qr { display: block; } }
-/* The hero's column is narrow (420px): a smaller code right beside the badges, no divider */
-.get-hero { gap: .875rem; align-items: flex-start; }
-.get-hero .stores { gap: .75rem; flex-wrap: nowrap; }
-.get-hero .get-qr { padding-left: 0; border-left: 0; }
+/* The hero: the badges on their own line, the code on a line below with its words beside it */
+.get-hero { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+.get-hero .get-qr { align-items: center; gap: .875rem; padding-left: 0; border-left: 0; text-align: left; }
 .get-hero .get-qr-tile { padding: 6px; border-radius: 10px; }
 .get-hero .get-qr img { width: 72px; height: 72px; }
-.get-hero .get-qr figcaption { font-size: .6875rem; }
+.get-hero .get-qr figcaption { margin: 0; font-size: .875rem; }
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .get-hero .get-qr { display: flex; } }
 .cta .stores { justify-content: center; }
 
 /* Sections */
