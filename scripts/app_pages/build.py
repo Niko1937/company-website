@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 66
+CSS_VERSION = 67
 
 
 def read(path):
@@ -162,7 +162,7 @@ class App:
         return f'<div class="stores stores-{where}">{"".join(out)}</div>{free}{soon}'
 
     def qr_dialog(self, lang):
-        """On a computer the header's Download opens this: a QR code to scan with the phone (as Flighty and TikTok
+        """On a computer the header's Download and the App Store badges open this: a QR code to scan with the phone (as Flighty and TikTok
         do), since a store link there leads nowhere to install. Phones and tablets keep going to #download
         (assets/js/app-menu.js). Only the App Store for now: with Google Play too, point it at a page that sends
         each phone to its store."""

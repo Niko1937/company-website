@@ -29,15 +29,17 @@
   window.addEventListener('scroll', update, { passive: true });
 })();
 
-// On a computer the header's Download shows a QR code to scan with the phone (the QR dialog in build.py); on
-// phones and tablets, which can install the app, it goes on to the download section.
+// On a computer the header's Download and the App Store badges on the page show a QR code to scan with the phone
+// (the QR dialog in build.py); the badge inside the dialog still opens the App Store. On phones and tablets, which
+// can install the app, Download goes on to the download section and the badges to the store.
 (function () {
   var dialog = document.getElementById('qrDialog');
-  var link = document.querySelector('.header-download');
-  if (!dialog || !link || typeof dialog.showModal !== 'function') return;
+  if (!dialog || typeof dialog.showModal !== 'function') return;
   var computer = window.matchMedia('(hover: hover) and (pointer: fine)');
-  link.addEventListener('click', function (e) {
-    if (!computer.matches) return;
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('.header-download, a.store[href*="apps.apple.com"]');
+    if (!link || dialog.contains(link) || !computer.matches) return;
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     dialog.showModal();
   });
