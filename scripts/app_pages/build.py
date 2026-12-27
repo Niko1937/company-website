@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 70
+CSS_VERSION = 71
 
 
 def read(path):
@@ -159,23 +159,15 @@ class App:
         soon = f'<p class="stores-note">{e(note)}</p>' if note else ''
         # Once it can be got, say it costs nothing to start (the trial and prices are in the pricing section).
         free = f'<p class="stores-free">{e(t["free"])}</p>' if released else ''
-        return f'<div class="stores stores-{where}">{"".join(out)}</div>{free}{soon}'
-
-    def qr_dialog(self, lang):
-        """On a computer the header's Download and the App Store badges open this: a QR code to scan with the phone
-        (as Flighty and TikTok do), since the App Store on a computer cannot install the app. The code opens the
-        get page (get_page), which sends each phone to its own store. Google Play's badge keeps going to Google
-        Play, which can install on the visitor's Android phone from a computer. Phones and tablets keep going to
-        #download and the stores (assets/js/app-menu.js)."""
-        if not any(self.m.STORES.values()):
-            return ''
-        t = self.text(lang)
-        q = t['qr']
-        return (f'<dialog class="qr-dialog" id="qrDialog" aria-labelledby="qrTitle">'
-                f'<button type="button" class="qr-close" data-qr-close aria-label="{e(q["close"])}"><i class="ri-close-line" aria-hidden="true"></i></button>'
-                f'<p class="qr-title" id="qrTitle">{e(q["title"])}</p>'
-                f'<img class="qr-code" src="{self.img}/qr.svg" alt="{e(q["alt"])}" width="200" height="200">'
-                f'{self.badges(lang, "qr")}</dialog>')
+        stores = f'<div class="stores stores-{where}">{"".join(out)}</div>{free}{soon}'
+        if not released:
+            return stores
+        # On a computer, a QR code beside the badges to scan with the phone, there from the start (as TikTok's
+        # download page): the badges themselves open their stores everywhere, as the stores ask. The code opens
+        # /apps/<app>/get/, which sends each phone to its own store. Hidden on phones and tablets (CSS).
+        qr = (f'<figure class="get-qr"><span class="get-qr-tile"><img src="{self.img}/qr.svg" alt="{e(t["qr"]["alt"])}" width="88" height="88"></span>'
+              f'<figcaption>{e(t["qr"]["caption"])}</figcaption></figure>')
+        return f'<div class="get get-{where}"><div class="get-main">{stores}</div>{qr}</div>'
 
     def header(self, lang, path, home):
         t = self.text(lang)
@@ -210,7 +202,6 @@ class App:
 <a class="app-menu-download" href="{top}#download">{e(n['download'])}</a>
 </nav>
 </div>
-{self.qr_dialog(lang)}
 </header>'''
 
     def lang_switcher(self, lang, path, t):

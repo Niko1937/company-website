@@ -29,27 +29,6 @@
   window.addEventListener('scroll', update, { passive: true });
 })();
 
-// On a computer the header's Download and the App Store badges on the page show a QR code to scan with the phone
-// (the QR dialog in build.py; it opens /apps/<app>/get/, which sends each phone to its store). The badges inside
-// the dialog still open the stores, and Google Play's badge always does: Google Play can install on the visitor's
-// Android phone from a computer. On phones and tablets Download goes on to the download section and the badges to
-// the stores.
-(function () {
-  var dialog = document.getElementById('qrDialog');
-  if (!dialog || typeof dialog.showModal !== 'function') return;
-  var computer = window.matchMedia('(hover: hover) and (pointer: fine)');
-  document.addEventListener('click', function (e) {
-    var link = e.target.closest('.header-download, a.store[href*="apps.apple.com"]');
-    if (!link || dialog.contains(link) || !computer.matches) return;
-    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    e.preventDefault();
-    dialog.showModal();
-  });
-  dialog.querySelector('[data-qr-close]').addEventListener('click', function () { dialog.close(); });
-  // A click on the dimmed page around it closes it too.
-  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
-})();
-
 // Links to a section of this page scroll there in at most 0.6 s (quick-scroll.js), not the browser's own smooth
 // scroll, which takes over a second from the top to How it works. The offset under the bar is the page's
 // scroll-padding-top. The address still shows the section, and Back returns to where the visitor was.

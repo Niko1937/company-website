@@ -187,19 +187,21 @@ a.store:hover { transform: translateY(-1px); }
 .stores-free { margin: .75rem 0 0; color: var(--on-ink); font-size: .9375rem; font-weight: 700; }
 .stores-free + .stores-note { margin-top: .25rem; }
 
-/* The QR code a computer's Download opens: scan it with the phone */
-.qr-dialog { width: min(22rem, calc(100% - 2rem)); padding: 2rem 1.75rem 1.75rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); color: var(--text); text-align: center; }
-.qr-dialog[open] { display: grid; justify-items: center; animation: video-in .25s ease; }
-.qr-dialog::backdrop { background: rgba(0,0,0,.6); }
-.qr-title { margin: 0 0 1.25rem; font-size: 1.125rem; font-weight: 700; }
-.qr-code { width: 200px; height: 200px; image-rendering: pixelated; }
-.qr-dialog .stores { margin-top: 1.25rem; justify-content: center; flex-wrap: nowrap; gap: .5rem; }
-.qr-dialog .store img { height: 40px; }
-.qr-dialog .stores-free { color: var(--text); }
-.qr-dialog .stores-note { color: var(--muted); }
-.qr-close { position: absolute; top: .75rem; right: .75rem; width: 2.5rem; height: 2.5rem; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 999px; background: var(--soft); color: var(--text); font-size: 1.25rem; cursor: pointer; }
-.qr-close:hover { background: var(--line); }
-.qr-close:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; }
+/* Computers: a QR code beside the badges, to scan with the phone (phones and tablets go straight to the stores) */
+.get { display: flex; align-items: center; gap: 1.75rem; }
+.get-cta { justify-content: center; }
+.get-qr { display: none; margin: 0; padding-left: 1.75rem; border-left: 1px solid rgba(255,255,255,.14); text-align: center; }
+.get-qr-tile { display: block; padding: 8px; border-radius: 12px; background: #fff; }
+.get-qr img { display: block; width: 88px; height: 88px; image-rendering: pixelated; }
+.get-qr figcaption { margin-top: .5rem; color: var(--on-ink-muted); font-size: .75rem; white-space: nowrap; }
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .get-qr { display: block; } }
+/* The hero's column is narrow (420px): a smaller code right beside the badges, no divider */
+.get-hero { gap: .875rem; align-items: flex-start; }
+.get-hero .stores { gap: .75rem; flex-wrap: nowrap; }
+.get-hero .get-qr { padding-left: 0; border-left: 0; }
+.get-hero .get-qr-tile { padding: 6px; border-radius: 10px; }
+.get-hero .get-qr img { width: 72px; height: 72px; }
+.get-hero .get-qr figcaption { font-size: .6875rem; }
 .cta .stores { justify-content: center; }
 
 /* Sections */

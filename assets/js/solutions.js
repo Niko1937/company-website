@@ -222,12 +222,10 @@
       const alt = tr(`solutions.${store}`, store === 'appStore' ? 'Download on the App Store' : 'Get it on Google Play');
       const img = el('img', '', { src: badge(lang), alt, height: '40', loading: 'lazy', decoding: 'async' });
       const url = item.stores[store];
-      // On a computer an App Store badge shows a QR code to scan with the phone instead (qrDialog below), from
-      // /images/apps/<id>/qr.svg: it opens /apps/<id>/get/, which sends each phone to its store (made with the
-      // app's page, scripts/app_pages). Google Play's badge goes to Google Play, which can install from a computer.
+      // Each badge opens its store, on a computer too, as the stores ask. The QR code to scan with the phone is on
+      // the app's own page ("View app").
       const node = url
-        ? el('a', 'solution-store', Object.assign({ href: url, target: '_blank', rel: 'noopener' },
-            store === 'appStore' ? { 'data-qr': `/images/apps/${item.id}/qr.svg` } : {}))
+        ? el('a', 'solution-store', { href: url, target: '_blank', rel: 'noopener' })
         : el('span', 'solution-store');
       node.appendChild(img);
       stores.appendChild(node);
@@ -475,44 +473,6 @@
     if (r.left < view.left || r.right > view.right) track.scrollLeft += r.left - view.left;
     button.focus({ preventScroll: true });
   }
-
-  // ---- QR code for computers ---------------------------------------------------------------------------------
-
-  // The App Store on a computer cannot install the app, so there its badge shows a QR code to scan with the phone
-  // (as on the app's own page, and as Flighty and TikTok do); the code suits iPhone and Android alike. The card's
-  // badges in the dialog still open the stores. Phones and tablets go to the stores as before.
-  const computer = window.matchMedia('(hover: hover) and (pointer: fine)');
-  let qr = null;
-  function qrDialog(link) {
-    if (!qr) {
-      qr = el('dialog', 'qr-dialog', { 'aria-labelledby': 'qrTitle' });
-      const close = el('button', 'qr-close', { type: 'button' });
-      close.appendChild(el('i', 'ri-close-line', { 'aria-hidden': 'true' }));
-      close.addEventListener('click', () => qr.close());
-      qr.addEventListener('click', e => { if (e.target === qr) qr.close(); });
-      qr.append(close, el('p', 'qr-title', { id: 'qrTitle' }), el('img', 'qr-code', { width: '200', height: '200' }), el('div', 'qr-store'));
-      document.body.appendChild(qr);
-    }
-    qr.querySelector('.qr-close').setAttribute('aria-label', tr('solutions.qrClose', 'Close'));
-    qr.querySelector('.qr-title').textContent = tr('solutions.qrTitle', 'Scan with your phone to get it');
-    const img = qr.querySelector('.qr-code');
-    img.src = link.getAttribute('data-qr');
-    img.alt = tr('solutions.qrAlt', 'QR code that opens the app on the App Store');
-    const badges = [...link.closest('.solution-stores').querySelectorAll('a.solution-store')].map(a => {
-      const badge = a.cloneNode(true);
-      badge.removeAttribute('data-qr');
-      return badge;
-    });
-    qr.querySelector('.qr-store').replaceChildren(...badges);
-    qr.showModal();
-  }
-  document.addEventListener('click', e => {
-    const link = e.target.closest('a[data-qr]');
-    if (!link || !computer.matches || typeof HTMLDialogElement !== 'function') return;
-    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    e.preventDefault();
-    qrDialog(link);
-  });
 
   // ---- Start --------------------------------------------------------------------------------------------------
 
