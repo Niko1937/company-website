@@ -221,7 +221,12 @@
       if (released.length && !item.stores[store]) return;
       const alt = tr(`solutions.${store}`, store === 'appStore' ? 'Download on the App Store' : 'Get it on Google Play');
       const img = el('img', '', { src: badge(lang), alt, height: '40', loading: 'lazy', decoding: 'async' });
-      const url = item.stores[store];
+      // The App Store's web page follows the store's country, not the reader's language (without one it opens the
+      // US store, in English): the Japanese page links the Japanese store, as the app's own page does. On an
+      // iPhone it opens in the reader's own account's country either way.
+      const url = store === 'appStore' && lang === 'ja' && item.stores[store]
+        ? item.stores[store].replace('https://apps.apple.com/app/', 'https://apps.apple.com/jp/app/')
+        : item.stores[store];
       // Each badge opens its store, on a computer too, as the stores ask. The QR code to scan with the phone is on
       // the app's own page ("View app").
       const node = url

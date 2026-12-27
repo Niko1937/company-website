@@ -145,7 +145,7 @@ class App:
         # Once one store has the app, only its badge shows, and a note names the one still to come.
         released = [s for s, u in self.m.STORES.items() if u]
         for store, file in (('appStore', f'app-store-{lang}.svg'), ('googlePlay', f'google-play-{lang}.png')):
-            url = self.m.STORES[store]
+            url = store_link(self.m.STORES[store], lang)
             if released and not url:
                 continue
             w = badge_width(file)  # both 48 px high, as the stores ask
@@ -639,6 +639,16 @@ def hero_court_svg(side=5.0, back=-3.0, up=6.5, x0=900, y0=240, scale=920, shots
     # point), so on a wide screen the court runs on to the edge instead of stopping at the frame's.
     return (f'<svg class="court-lines hero-court" viewBox="-700 -250 2600 1200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">'
             f'{"".join(out)}</svg>')
+
+
+def store_link(url, lang):
+    """A badge's link for a page in this language. The App Store's web page follows the store's country, not the
+    reader's language (without one it opens the US store, in English), so the Japanese pages link the Japanese
+    store. On an iPhone the App Store opens in the reader's own account's country either way. Google Play follows
+    the reader's language by itself."""
+    if url and lang == 'ja' and url.startswith('https://apps.apple.com/app/'):
+        return url.replace('https://apps.apple.com/app/', 'https://apps.apple.com/jp/app/', 1)
+    return url
 
 
 # --------------------------------------------------------------------------------------- language-neutral URLs
