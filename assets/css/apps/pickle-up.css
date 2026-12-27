@@ -190,21 +190,24 @@ a.store:hover { transform: translateY(-1px); }
 .stores-free { margin: .75rem 0 0; color: var(--on-ink); font-size: .9375rem; font-weight: 700; }
 .stores-free + .stores-note { margin-top: .25rem; }
 
-/* Computers: a QR code beside the badges, to scan with the phone (phones and tablets go straight to the stores) */
-.get { display: flex; align-items: center; gap: 1.75rem; }
-.get-cta { justify-content: center; }
-.get-qr { display: none; margin: 0; padding-left: 1.75rem; border-left: 1px solid rgba(255,255,255,.14); text-align: center; }
-.get-qr-tile { display: block; padding: 8px; border-radius: 12px; background: #fff; }
-.get-qr img { display: block; width: 88px; height: 88px; image-rendering: pixelated; }
-.get-qr figcaption { margin-top: .5rem; color: var(--on-ink-muted); font-size: .75rem; white-space: nowrap; }
-@media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .get-qr { display: block; } }
-/* The hero: the badges on their own line, the code on a line below with its words beside it */
-.get-hero { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
-.get-hero .get-qr { align-items: center; gap: .875rem; padding-left: 0; border-left: 0; text-align: left; }
-.get-hero .get-qr-tile { padding: 6px; border-radius: 10px; }
-.get-hero .get-qr img { width: 72px; height: 72px; }
-.get-hero .get-qr figcaption { margin: 0; font-size: .875rem; }
-@media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .get-hero .get-qr { display: flex; } }
+/* Getting the app: "Free to start" on top, then the badges and, on computers, a QR code to scan with the phone
+   (phones and tablets go straight to the stores) */
+.get .stores-free { margin: 0 0 .875rem; }
+.get-row { display: flex; align-items: center; gap: 1.5rem; }
+.get-cta .get-row { justify-content: center; }
+.get-qr { display: none; position: relative; margin: 0; text-align: center; }
+.get-qr-tile { display: block; width: max-content; padding: 8px; border-radius: 12px; background: #fff; }
+.get-qr img { display: block; width: 92px; height: 92px; image-rendering: pixelated; }
+/* The words hang below the code, so the code itself lines up with the badges */
+.get-qr figcaption { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: .5rem; color: var(--on-ink-muted); font-size: .75rem; white-space: nowrap; }
+.get-row:has(.get-qr) { margin-bottom: 0; }
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) { .get-row { padding-bottom: 1.5rem; } }
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  .get-qr { display: block; }
+  /* The hero: the two badges one above the other, the code beside them at the same height, as one block */
+  .get-hero .stores { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .get-cta .get-qr { padding-left: 1.5rem; border-left: 1px solid rgba(255,255,255,.14); }
+}
 .cta .stores { justify-content: center; }
 
 /* Sections */
