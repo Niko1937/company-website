@@ -37,7 +37,7 @@ JA = {
     # The name on each screen's button under the phone: short enough that a feature's buttons fit one line on a phone.
     'tabs': {
         '3d-me': '全打球', 'drop-stats': 'ドロップ', 'out-stats': 'アウト', 'flat-opp-dink': '相手の球',
-        'rallies': '各ラリー', 'outcomes': '決まり方', 'flow': '得点の流れ',
+        'flow': '得点の流れ', 'outcomes': '決まり方', 'rallies': '各ラリー',
         'position': '立ち位置', 'partner': 'ペアの並び',
         'coach': 'AIコーチ', 'rewatch': '見直し', 'drill': 'ドリル', 'practice': '練習',
         'recording': 'スコア', 'recording-settings': '設定', 'voice-commands': '声で操作',
@@ -76,9 +76,9 @@ JA = {
                 'title': 'ラリーを|1本ずつ振り返る',
                 'body': 'ラリーごとに、どちらのサーブで、どう終わったか、自分の打球のインとアウトまで分かります。どのショットで点を取り、どこで失ったかもひと目で分かります。',
                 'slides': [
-                    ('rallies', 'ラリーごとの分析の画面。6–5 のサイドアウトのラリーを開くと、サーブ・終わり方・自分の打球のインとアウト・最後の球・ポジション・キッチンに着いた打数・ペアの間隔が分かる'),
-                    ('outcomes', 'ラリーの決まり方の画面。取ったラリー23本と失ったラリー19本を、ミスと決め球に分けた棒グラフ'),
                     ('flow', '試合のあとの得点の流れのグラフ。11対8で勝ち、42ラリー・19分'),
+                    ('outcomes', 'ラリーの決まり方の画面。取ったラリー23本と失ったラリー19本を、ミスと決め球に分けた棒グラフ'),
+                    ('rallies', 'ラリーごとの分析の画面。6–5 のサイドアウトのラリーを開くと、サーブ・終わり方・自分の打球のインとアウト・最後の球・ポジション・キッチンに着いた打数・ペアの間隔が分かる'),
                 ],
             },
             {
@@ -232,7 +232,7 @@ EN = {
     'carousel': {'prev': 'Previous screen', 'next': 'Next screen', 'slide': 'Screen {n}'},
     'tabs': {
         '3d-me': 'All', 'drop-stats': 'Drops', 'out-stats': 'Outs', 'flat-opp-dink': 'Opponent',
-        'rallies': 'Each rally', 'outcomes': 'Endings', 'flow': 'Score flow',
+        'flow': 'Score flow', 'outcomes': 'Endings', 'rallies': 'Each rally',
         'position': 'Position', 'partner': 'Partner',
         'coach': 'Coach', 'rewatch': 'Rewatch', 'drill': 'Drill', 'practice': 'Practice',
         'recording': 'Score', 'recording-settings': 'Settings', 'voice-commands': 'Voice',
@@ -269,9 +269,9 @@ EN = {
                 'title': 'Look back on|every rally',
                 'body': 'For each rally, see who served, how it ended and which of your shots went in or out. See at a glance which shots won and lost points.',
                 'slides': [
-                    ('rallies', 'Rally by rally: the 6–5 side-out rally opened, showing the serve, how it ended, your shots in and out, the last shot, position, when you reached the kitchen and the gap to your partner'),
-                    ('outcomes', 'How rallies ended: the 23 rallies won and 19 lost, split into errors and winners'),
                     ('flow', 'The score flow after the match: won 11–8, 42 rallies in 19 minutes'),
+                    ('outcomes', 'How rallies ended: the 23 rallies won and 19 lost, split into errors and winners'),
+                    ('rallies', 'Rally by rally: the 6–5 side-out rally opened, showing the serve, how it ended, your shots in and out, the last shot, position, when you reached the kitchen and the gap to your partner'),
                 ],
             },
             {
