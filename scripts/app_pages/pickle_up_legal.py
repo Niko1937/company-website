@@ -216,14 +216,14 @@ SHARED_FAQ = {
         'videos': ('撮った動画はどこに保存されますか？', 'スマホの中の、アプリ専用の場所です。動画をサーバーに送ることはありません。アカウントに保存するのは、記録と解析の結果だけです。'),
         'accuracy': ('分析はどれくらい正確ですか？', 'スマホ1台の映像から求めているので、奥のコートの着地点や球の高さには誤差があります。判定に自信がない球は図に描かず、「判定不能」として数えます。'),
         'free': ('無料で使えますか？', 'はい。録画、スコアの自動カウントと読み上げ、ラリーの区切り、練習メニューと練習の記録は無料です。打球の分析は毎月60分まで、AI コーチは月2回まで無料で、プレミアムにすると打球の分析は無制限、AI コーチは月100回まで使えます。'),
-        'devices': ('対応している機種は？', 'iPhone 版と Android 版を準備しています。公開したら、このサイトでお知らせします。'),
+        'devices': ('対応している機種は？', 'iPhone と Android のスマホで使えます。App Store と Google Play から入手できます。'),
     },
     'en': {
         'where': ('Where do I put my phone?', 'Behind the court and as high as you can. Frame it a little wide, with all four corners and the server on your side in view. A corner or the side works too, as long as all four corners are in view. A tripod or a fence mount helps.', [{'file': 'placement/good.webp', 'w': 960, 'h': 640, 'alt': 'Good: from high behind the court, all four corners and both near players in view', 'caption': 'All four corners, and the players waiting to serve behind the baseline, in view', 'good': True, 'wide': True}, {'legend': [('corners', 'All four corners in view'), ('players', 'Near players fully in view')]}, {'file': 'placement/corner.webp', 'w': 640, 'h': 427, 'alt': 'Good: filmed from a corner of the court', 'caption': 'From a corner: all four corners in view', 'good': True}, {'file': 'placement/side.webp', 'w': 640, 'h': 427, 'alt': 'Good: filmed from the side of the court', 'caption': 'From the side: both baselines in view', 'good': True}, {'file': 'placement/near-cut.webp', 'w': 640, 'h': 285, 'alt': 'Bad: too close, the near corners cut off', 'caption': 'Too close: the near corners and the server are cut off', 'good': False}, {'file': 'placement/far-cut.webp', 'w': 640, 'h': 285, 'alt': 'Bad: tilted down, the far baseline cut off', 'caption': 'Tilted down: the far baseline is cut off', 'good': False}]),
         'videos': ('Where are my videos kept?', 'In the app’s own storage on your phone. Videos are never sent to our servers. Only your records and analysis results are saved to your account.'),
         'accuracy': ('How accurate is the analysis?', 'It is worked out from one phone’s video, so landings on the far side and ball heights are off by a little. Shots it cannot judge with confidence are not drawn; they are counted as unclear.'),
         'free': ('Is it free?', 'Yes. Recording, automatic scoring and calls, rally splitting, the drills and practice logs are free. Shot analysis is free for 60 minutes of video a month and the AI coach twice a month; Premium makes shot analysis unlimited and the AI coach available up to 100 times a month.'),
-        'devices': ('Which phones does it run on?', 'iPhone and Android versions are on the way. We will post on this site when they are out.'),
+        'devices': ('Which phones does it run on?', 'iPhone and Android phones. Get it on the App Store or Google Play.'),
     },
 }
 
@@ -242,7 +242,7 @@ SUPPORT_GROUPS = {
         ('スコアと読み上げ', [
             ('スコアは自動で数えますか？', 'はい。録画した試合をラリーごとに区切り、スコアを数えます。試合中は、ラリーが終わるたびにスコアを読み上げます。'),
             ('読み上げは何語ですか？', '英語です。ピックルボールのコールは、どこのコートでも英語が基本のためです。'),
-            ('声で点数を直せますか？', 'できます。録画中に、英語で言ってください。“Correction, four two” で点数を直し、“Undo” で1点戻し、“Switch sides” でコートを入れ替え、“What’s the score?” で今の点数を読み上げます。録画タブの「声で点数を直す」でオン・オフできます（使えない端末もあります）。声はスマホの中だけで聞き取り、サーバーには送りません。'),
+            ('声で点数を直せますか？', 'できます。録画中に、英語で言ってください。“Correction, 4-2” で点数を直し、“Undo” で1点戻し、“Switch sides” でコートを入れ替え、“What’s the score?” で今の点数を読み上げます。録画タブの「声で点数を直す」でオン・オフできます（使えない端末もあります）。声はスマホの中だけで聞き取り、サーバーには送りません。'),
             ('読み上げを止めたいときは？', '録画タブの「スコアを読み上げる」をオフにしてください。スコアは、読み上げなしでも数えます。'),
         ]),
         ('分析', [
@@ -290,7 +290,7 @@ SUPPORT_GROUPS = {
         ('Score and calls', [
             ('Does the app keep the score?', 'Yes. It splits your recorded match into rallies and keeps the score. During a match, it calls the score after each rally.'),
             ('What language are the calls in?', 'English, as pickleball calls are in English on any court.'),
-            ('Can I fix the score by voice?', 'Yes. Say these in English while recording: “Correction, four two” fixes the score, “Undo” takes back the last point, “Switch sides” swaps ends and “What’s the score?” reads out the score. Turn it on or off with Fix the score by voice in the Record tab (not every phone supports it). Your voice is heard on your phone only and never sent to our servers.'),
+            ('Can I fix the score by voice?', 'Yes. Say these in English while recording: “Correction, 4-2” fixes the score, “Undo” takes back the last point, “Switch sides” swaps ends and “What’s the score?” reads out the score. Turn it on or off with Fix the score by voice in the Record tab (not every phone supports it). Your voice is heard on your phone only and never sent to our servers.'),
             ('How do I turn the calls off?', 'Turn off Call the score aloud in the Record tab. The score is still kept without them.'),
         ]),
         ('Analysis', [
