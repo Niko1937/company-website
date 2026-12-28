@@ -252,7 +252,7 @@ SUPPORT_GROUPS = {
             ('「判定不能」とは何ですか？', '着地点やイン・アウトを判断できるほど確かでない打球です。図には描かず、本数だけを数えます。'),
             ('ネットからの高さはどう測っていますか？', '映像から打球の軌道を立体で求め、ネットの真上を通った位置で、球の下端からネットの上端までの高さを出しています。ネットにかかった球は、ネットに当たった位置の高さをマイナスで表します。'),
             ('コートの位置がずれています', '動画の画面の「⋯」の「コートの位置を直す」から、四隅を直せます。直すと、打球を分析し直します（ラリーはそのままです）。'),
-            ('分析中にほかのアプリを開いても大丈夫ですか？', '大丈夫です。試合の分析はいったん止まり、アプリに戻ると続きから再開します。打球の分析などがアプリを離れている間に終わったときは、通知でお知らせします（設定 › 通知と振動でオン・オフできます）。'),
+            ('分析中にほかのアプリを開いても大丈夫ですか？', '大丈夫です。試合の分析はいったん止まり、アプリに戻ると続きから再開します。打球の分析などがアプリを離れている間に終わったときは、通知でお知らせします（設定 › 通知でオン・オフできます）。'),
             ('AI コーチには何が送られますか？', '端末で計算した数値（打球・ラリー・スコアなど）だけです。動画や画像は送りません。'),
         ]),
         ('練習メニュー', [
@@ -300,7 +300,7 @@ SUPPORT_GROUPS = {
             ('What does “Unclear” mean?', 'A shot whose landing, or whether it was in or out, can’t be judged with enough certainty. It is counted but not drawn.'),
             ('How is the height over the net measured?', 'The shot’s flight is worked out in 3D from the video. Where it passes over the net, we measure from the bottom of the ball to the top of the net. For a ball that hits the net, the height where it met the net is shown as a negative number.'),
             ('The court is in the wrong place', 'On the video’s screen, tap ⋯ › Fix court position and move the corners. Your shots are analysed again; rallies stay as they are.'),
-            ('Can I switch to another app while a video is analysed?', 'Yes. A match’s analysis pauses and picks up again when you come back. If an analysis finishes while you are away, a notification tells you (turn it on or off under Settings › Notifications and vibration).'),
+            ('Can I switch to another app while a video is analysed?', 'Yes. A match’s analysis pauses and picks up again when you come back. If an analysis finishes while you are away, a notification tells you (turn it on or off under Settings › Notifications).'),
             ('What does the AI coach send?', 'Only numbers worked out on your phone (your shots, rallies, score and so on). No videos or images are sent.'),
         ]),
         ('Practice', [
