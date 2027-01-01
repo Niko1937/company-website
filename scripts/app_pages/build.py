@@ -17,7 +17,7 @@ LANGS = ('ja', 'en')
 OTHER = {'ja': 'en', 'en': 'ja'}
 LANG_LABEL = {'ja': '日本語', 'en': 'English'}
 OG_LOCALE = {'ja': 'ja_JP', 'en': 'en_US'}
-CSS_VERSION = 77
+CSS_VERSION = 78
 
 
 def read(path):
@@ -266,6 +266,11 @@ class App:
         return (f'<{tag} class="phone"><img src="{self.img}/screens/{screen}-{lang}.webp?v={CSS_VERSION}" alt="{e(alt)}" '
                 f'width="300" height="{dh}" {load}></{tag}>')
 
+    def watch(self, screen, alt, lang):
+        # An Apple Watch screen (watch-*.webp, the Ultra's 422 x 514) in a watch case, in the same carousel as the phones.
+        return (f'<div class="watch"><img src="{self.img}/screens/{screen}-{lang}.webp?v={CSS_VERSION}" alt="{e(alt)}" '
+                f'width="260" height="317" loading="lazy" decoding="async"></div>')
+
     def faq_figures(self, figs=None):
         # Pictures under an answer (the app's own examples): {'file', 'w', 'h', 'alt', 'caption', 'good',
         # 'wide'}, plus {'legend': [(kind, text)]} for the marks drawn on a picture ('corners' rings,
@@ -297,7 +302,9 @@ class App:
         # The buttons name what each screen shows, so nobody has to page through to find out.
         # Without the script they still scroll sideways, one screen at a time.
         # No caption under the screen: the feature's text says it, and on phones it was too much to read.
-        figs = ''.join(f'<figure class="slide">{self.phone(screen, alt, lang, tag="div")}</figure>' for screen, alt in slides)
+        figs = ''.join(f'<figure class="slide{" slide-watch" if screen.startswith("watch-") else ""}">'
+                       f'{self.watch(screen, alt, lang) if screen.startswith("watch-") else self.phone(screen, alt, lang, tag="div")}'
+                       f'</figure>' for screen, alt in slides)
         if len(slides) == 1:
             return f'<div class="carousel carousel-single"><div class="carousel-track">{figs}</div></div>'
         tabs = self.text(lang)['tabs']

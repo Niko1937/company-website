@@ -40,7 +40,7 @@ JA = {
         'flow': '得点の流れ', 'outcomes': '決まり方', 'rallies': '各ラリー',
         'position': '立ち位置', 'partner': 'ペアの並び',
         'coach': 'AIコーチ', 'rewatch': '見直し', 'drill': 'ドリル', 'practice': '練習',
-        'recording': 'スコア', 'recording-settings': '設定', 'voice-commands': '声で操作',
+        'recording': 'スコア', 'watch-score': 'Watch', 'recording-settings': '設定', 'voice-commands': '声で操作',
     },
     'hero': {
         'title': ['撮るだけで', '次の試合が変わる'],
@@ -108,13 +108,14 @@ JA = {
             {
                 'id': 'score', 'nav': 'スコア',
                 'title': 'スコアはアプリが数えて|自動音声でコール',
-                'body': 'ラリーが終わるたびに、アプリがスコアを音声でコール。数え間違いを気にせず、プレーに集中できます。',
+                'body': 'ラリーが終わるたびに、アプリがスコアを音声でコール。数え間違いを気にせず、プレーに集中できます。Apple Watch なら、スコアとどちらのサーブかを手元でひと目で確認できます。',
                 # A small note under the text: answers "what if the count is wrong?" (the third screen shows how).
-                'note': '※ スコアがずれたときは、声で直せます。',
+                'note': '※ スコアがずれたときは、声か Apple Watch で直せます。',
                 # Heard on the page: the call the first screen shows (10-7, match point), in the app's own English voice.
                 'audio': {'src': 'score-call-en.mp3', 'label': 'スコア読み上げの例を聞く'},
                 'slides': [
                     ('recording', '試合を録画している画面。コート全体と4人が映った映像の上に 10-7 のスコアが出ていて、上の読み上げはオン'),
+                    ('watch-score', 'Apple Watch のスコアの画面。相手 7、自分 10 で、自分たちの側にサーブの印'),
                     ('recording-settings', '録画中に開いた試合の設定。読み上げ・声で点数を直す・形式・何点マッチ・デュース・得点方式を、録画を続けたまま変えられる'),
                     ('voice-commands', '録画中に使える声の操作。「Correction, 4-2」で点数を直し、「Undo」で1点戻す'),
                 ],
@@ -244,7 +245,7 @@ EN = {
         'flow': 'Score flow', 'outcomes': 'Endings', 'rallies': 'Each rally',
         'position': 'Position', 'partner': 'Partner',
         'coach': 'Coach', 'rewatch': 'Rewatch', 'drill': 'Drill', 'practice': 'Practice',
-        'recording': 'Score', 'recording-settings': 'Settings', 'voice-commands': 'Voice',
+        'recording': 'Score', 'watch-score': 'Watch', 'recording-settings': 'Settings', 'voice-commands': 'Voice',
     },
     'hero': {
         'title': ['Just film it.', 'Play better next game.'],
@@ -309,11 +310,12 @@ EN = {
             {
                 'id': 'score', 'nav': 'Score',
                 'title': 'It keeps score and calls it out',
-                'body': 'After every rally, the app calls the score out loud. No miscounts. Just play.',
-                'note': 'Score off? Fix it by voice.',
+                'body': 'After every rally, the app calls the score out loud. No miscounts. Just play. On Apple Watch, see the score and who is serving at a glance.',
+                'note': 'Score off? Fix it by voice or on Apple Watch.',
                 'audio': {'src': 'score-call-en.mp3', 'label': 'Hear a score call'},
                 'slides': [
                     ('recording', 'Recording a match: the whole court and all four players in view, the score 10–7 shown, with the score call switched on'),
+                    ('watch-score', 'The score on Apple Watch: opponents 7, you 10, with the serve marker on your side'),
                     ('recording-settings', 'Match settings opened while recording: score call, voice fixes, format, points to win, win by 2 and scoring, changed without stopping'),
                     ('voice-commands', 'Voice commands while recording: say "Correction, 4-2" to fix the score, or "Undo" to take back the last point'),
                 ],

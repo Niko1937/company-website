@@ -313,6 +313,10 @@ html[lang="ja"] .feature h3 { letter-spacing: 0; }
 .carousel-track:focus-visible { outline: 2px solid var(--brand-text); outline-offset: 4px; border-radius: 12px; }
 .slide { flex: 0 0 100%; margin: 0; display: grid; justify-items: center; align-content: start; gap: 1.25rem; padding: 0 1rem 1.5rem; scroll-snap-align: center; }
 .slide .phone { box-shadow: 0 0 0 1px rgba(255,255,255,.06) inset, 0 20px 28px -20px rgba(14,16,20,.5); }
+/* An Apple Watch screen among the phones: the same dark case, centred in the phone-tall slide. */
+.slide-watch { align-content: center; }
+.watch { margin: 0; width: min(260px, 64vw); padding: 14px; border-radius: 64px; background: #0B0908; box-shadow: 0 0 0 1px rgba(255,255,255,.06) inset, 0 20px 28px -20px rgba(14,16,20,.5); }
+.watch img { display: block; width: 100%; height: auto; border-radius: 50px; }
 .carousel-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .375rem; }
 /* The same look as the app's own filter buttons: the chosen one tinted with an orange edge */
 .feature-index { display: flex; flex-wrap: wrap; justify-content: center; gap: .375rem; margin: -1.5rem auto 3.5rem; }
