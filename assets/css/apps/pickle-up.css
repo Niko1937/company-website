@@ -140,7 +140,7 @@ img { max-width: 100%; height: auto; }
 }
 /* Wide: around the phone, clear of it, from the top: left, right, left. */
 @media (min-width: 1180px) {
-  .hero-media { display: grid; grid-template-columns: 9.5rem auto 9.5rem; grid-template-rows: repeat(3, 1fr); column-gap: 1.25rem; align-items: center; }
+  .hero-media { display: grid; grid-template-columns: 10.5rem auto 10.5rem; grid-template-rows: repeat(3, 1fr); column-gap: 1.25rem; align-items: center; }
   .hero-media .phone { grid-column: 2; grid-row: 1 / 4; }
   .hero-stats { display: contents; }
   .hero-stat-1 { grid-column: 1; grid-row: 1; align-self: end; }
